@@ -1,0 +1,6 @@
+stage,feature_positions,unique_human_symbols,source,fraction_of_raw
+Raw mouse features,32287,,raw_matrix,1.0
+Human orthologue mapped,18751,17096.0,mapping_audit,0.5807600582277697
+Expressed in ≥3 nuclei,16871,,mapping_audit,0.5225322885371821
+Inherited HVG selected,2516,2487.0,mapping_audit,0.07792610028804163
+Common model feature axis,2498,2471.0,common_feature_map,0.07736860036547218

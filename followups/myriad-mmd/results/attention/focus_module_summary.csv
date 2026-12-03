@@ -1,0 +1,1441 @@
+model,layer,contrast,cell_type,query_module,key_module,mean_delta,n_mice,total_nuclei,min_nuclei_per_mouse,mice_positive,mice_negative
+scgenept_mmd,0,1week_vs_24h,AC_like,Cell cycle,Cell cycle,-5.507314199348912e-06,4,18,3,0,4
+scgenept_mmd,0,1week_vs_24h,AC_like,Cell cycle,Interferon and PD-L1,-1.463454782424378e-05,4,18,3,0,4
+scgenept_mmd,0,1week_vs_24h,AC_like,Cell cycle,MES and AP-1,-3.817786193849315e-06,4,18,3,0,4
+scgenept_mmd,0,1week_vs_24h,AC_like,Cell cycle,NPC markers,-5.140915391166345e-06,4,18,3,0,4
+scgenept_mmd,0,1week_vs_24h,AC_like,Interferon and PD-L1,Cell cycle,-1.0159423936784151e-05,4,18,3,0,4
+scgenept_mmd,0,1week_vs_24h,AC_like,Interferon and PD-L1,Interferon and PD-L1,-2.350503837078577e-05,4,18,3,0,4
+scgenept_mmd,0,1week_vs_24h,AC_like,Interferon and PD-L1,MES and AP-1,-3.6788730426451366e-06,4,18,3,0,4
+scgenept_mmd,0,1week_vs_24h,AC_like,Interferon and PD-L1,NPC markers,-6.050884803698864e-05,4,18,3,0,4
+scgenept_mmd,0,1week_vs_24h,AC_like,MES and AP-1,Cell cycle,-2.734458774966697e-07,4,18,3,0,4
+scgenept_mmd,0,1week_vs_24h,AC_like,MES and AP-1,Interferon and PD-L1,-1.6012831167699915e-06,4,18,3,0,4
+scgenept_mmd,0,1week_vs_24h,AC_like,MES and AP-1,MES and AP-1,-9.87818282283115e-07,4,18,3,0,4
+scgenept_mmd,0,1week_vs_24h,AC_like,MES and AP-1,NPC markers,-9.662044021752081e-06,4,18,3,0,4
+scgenept_mmd,0,1week_vs_24h,AC_like,NPC markers,Cell cycle,-7.770722731947899e-07,4,18,3,0,4
+scgenept_mmd,0,1week_vs_24h,AC_like,NPC markers,Interferon and PD-L1,-5.31247349044861e-06,4,18,3,0,4
+scgenept_mmd,0,1week_vs_24h,AC_like,NPC markers,MES and AP-1,-9.77007275082542e-07,4,18,3,0,4
+scgenept_mmd,0,1week_vs_24h,AC_like,NPC markers,NPC markers,-7.3150541766153765e-06,4,18,3,0,4
+scgenept_mmd,0,1week_vs_24h,MES_like,Cell cycle,Cell cycle,-6.364421248387468e-06,3,24,6,0,3
+scgenept_mmd,0,1week_vs_24h,MES_like,Cell cycle,Interferon and PD-L1,-1.503286330262199e-05,3,24,6,0,3
+scgenept_mmd,0,1week_vs_24h,MES_like,Cell cycle,MES and AP-1,-4.3815014881450525e-06,3,24,6,0,3
+scgenept_mmd,0,1week_vs_24h,MES_like,Cell cycle,NPC markers,-3.983211020871143e-06,3,24,6,0,3
+scgenept_mmd,0,1week_vs_24h,MES_like,Interferon and PD-L1,Cell cycle,-9.73339804962355e-06,3,24,6,0,3
+scgenept_mmd,0,1week_vs_24h,MES_like,Interferon and PD-L1,Interferon and PD-L1,-2.461474893304209e-05,3,24,6,0,3
+scgenept_mmd,0,1week_vs_24h,MES_like,Interferon and PD-L1,MES and AP-1,-3.474349341558991e-06,3,24,6,0,3
+scgenept_mmd,0,1week_vs_24h,MES_like,Interferon and PD-L1,NPC markers,-5.228427835390903e-05,3,24,6,0,3
+scgenept_mmd,0,1week_vs_24h,MES_like,MES and AP-1,Cell cycle,-3.2043190382561687e-07,3,24,6,0,3
+scgenept_mmd,0,1week_vs_24h,MES_like,MES and AP-1,Interferon and PD-L1,-2.2385124414843935e-06,3,24,6,0,3
+scgenept_mmd,0,1week_vs_24h,MES_like,MES and AP-1,MES and AP-1,-1.0972285811779632e-06,3,24,6,0,3
+scgenept_mmd,0,1week_vs_24h,MES_like,MES and AP-1,NPC markers,-6.4059305865763845e-06,3,24,6,0,3
+scgenept_mmd,0,1week_vs_24h,MES_like,NPC markers,Cell cycle,-9.385739190292952e-07,3,24,6,0,3
+scgenept_mmd,0,1week_vs_24h,MES_like,NPC markers,Interferon and PD-L1,-5.772694445719632e-06,3,24,6,0,3
+scgenept_mmd,0,1week_vs_24h,MES_like,NPC markers,MES and AP-1,-1.0933924462127227e-06,3,24,6,0,3
+scgenept_mmd,0,1week_vs_24h,MES_like,NPC markers,NPC markers,-6.15566083676337e-06,3,24,6,0,3
+scgenept_mmd,0,1week_vs_24h,NPC_like,Cell cycle,Cell cycle,-5.357306690711994e-06,4,63,15,0,4
+scgenept_mmd,0,1week_vs_24h,NPC_like,Cell cycle,Interferon and PD-L1,-1.9195661025150912e-05,4,63,15,0,4
+scgenept_mmd,0,1week_vs_24h,NPC_like,Cell cycle,MES and AP-1,-4.200590637992718e-06,4,63,15,0,4
+scgenept_mmd,0,1week_vs_24h,NPC_like,Cell cycle,NPC markers,-5.118192177633318e-06,4,63,15,0,4
+scgenept_mmd,0,1week_vs_24h,NPC_like,Interferon and PD-L1,Cell cycle,-1.0378710612712894e-05,4,63,15,0,4
+scgenept_mmd,0,1week_vs_24h,NPC_like,Interferon and PD-L1,Interferon and PD-L1,-2.223597221018281e-05,4,63,15,0,4
+scgenept_mmd,0,1week_vs_24h,NPC_like,Interferon and PD-L1,MES and AP-1,-4.161444167039008e-06,4,63,15,0,4
+scgenept_mmd,0,1week_vs_24h,NPC_like,Interferon and PD-L1,NPC markers,-4.425280621944694e-05,4,63,15,0,4
+scgenept_mmd,0,1week_vs_24h,NPC_like,MES and AP-1,Cell cycle,-2.722745620076239e-07,4,63,15,0,4
+scgenept_mmd,0,1week_vs_24h,NPC_like,MES and AP-1,Interferon and PD-L1,-1.873918108685757e-06,4,63,15,0,4
+scgenept_mmd,0,1week_vs_24h,NPC_like,MES and AP-1,MES and AP-1,-1.1736915155324823e-06,4,63,15,0,4
+scgenept_mmd,0,1week_vs_24h,NPC_like,MES and AP-1,NPC markers,-7.767164561300888e-06,4,63,15,0,4
+scgenept_mmd,0,1week_vs_24h,NPC_like,NPC markers,Cell cycle,-4.159960695915288e-07,4,63,15,0,4
+scgenept_mmd,0,1week_vs_24h,NPC_like,NPC markers,Interferon and PD-L1,-3.830649518477003e-06,4,63,15,0,4
+scgenept_mmd,0,1week_vs_24h,NPC_like,NPC markers,MES and AP-1,-8.753649041182143e-07,4,63,15,0,4
+scgenept_mmd,0,1week_vs_24h,NPC_like,NPC markers,NPC markers,-5.0900787300633965e-06,4,63,15,0,4
+scgenept_mmd,0,1week_vs_24h,OPC_like,Cell cycle,Cell cycle,-5.157217913165368e-06,4,21,3,0,4
+scgenept_mmd,0,1week_vs_24h,OPC_like,Cell cycle,Interferon and PD-L1,-2.0027313439641148e-05,4,21,3,0,4
+scgenept_mmd,0,1week_vs_24h,OPC_like,Cell cycle,MES and AP-1,-3.9971720866560645e-06,4,21,3,0,4
+scgenept_mmd,0,1week_vs_24h,OPC_like,Cell cycle,NPC markers,-5.1006227295147255e-06,4,21,3,0,4
+scgenept_mmd,0,1week_vs_24h,OPC_like,Interferon and PD-L1,Cell cycle,-9.748319826030638e-06,4,21,3,0,4
+scgenept_mmd,0,1week_vs_24h,OPC_like,Interferon and PD-L1,Interferon and PD-L1,-2.3279080323845847e-05,4,21,3,0,4
+scgenept_mmd,0,1week_vs_24h,OPC_like,Interferon and PD-L1,MES and AP-1,-3.69744242334491e-06,4,21,3,0,4
+scgenept_mmd,0,1week_vs_24h,OPC_like,Interferon and PD-L1,NPC markers,-5.090182457934134e-05,4,21,3,0,4
+scgenept_mmd,0,1week_vs_24h,OPC_like,MES and AP-1,Cell cycle,-2.439740320880901e-07,4,21,3,0,4
+scgenept_mmd,0,1week_vs_24h,OPC_like,MES and AP-1,Interferon and PD-L1,-2.0254122432561417e-06,4,21,3,0,4
+scgenept_mmd,0,1week_vs_24h,OPC_like,MES and AP-1,MES and AP-1,-1.0592072356985227e-06,4,21,3,0,4
+scgenept_mmd,0,1week_vs_24h,OPC_like,MES and AP-1,NPC markers,-7.982469696798944e-06,4,21,3,0,4
+scgenept_mmd,0,1week_vs_24h,OPC_like,NPC markers,Cell cycle,-3.678718698552075e-07,4,21,3,0,4
+scgenept_mmd,0,1week_vs_24h,OPC_like,NPC markers,Interferon and PD-L1,-4.2556138168947655e-06,4,21,3,0,4
+scgenept_mmd,0,1week_vs_24h,OPC_like,NPC markers,MES and AP-1,-8.667575031040542e-07,4,21,3,0,4
+scgenept_mmd,0,1week_vs_24h,OPC_like,NPC markers,NPC markers,-4.94667415296135e-06,4,21,3,0,4
+scgenept_mmd,0,1week_vs_24h,all,Cell cycle,Cell cycle,-5.551981189455546e-06,4,128,32,0,4
+scgenept_mmd,0,1week_vs_24h,all,Cell cycle,Interferon and PD-L1,-1.788172767192009e-05,4,128,32,0,4
+scgenept_mmd,0,1week_vs_24h,all,Cell cycle,MES and AP-1,-4.122985615140351e-06,4,128,32,0,4
+scgenept_mmd,0,1week_vs_24h,all,Cell cycle,NPC markers,-4.827491011383245e-06,4,128,32,0,4
+scgenept_mmd,0,1week_vs_24h,all,Interferon and PD-L1,Cell cycle,-1.0122009598489967e-05,4,128,32,0,4
+scgenept_mmd,0,1week_vs_24h,all,Interferon and PD-L1,Interferon and PD-L1,-2.2941561837797053e-05,4,128,32,0,4
+scgenept_mmd,0,1week_vs_24h,all,Interferon and PD-L1,MES and AP-1,-3.87210991448228e-06,4,128,32,0,4
+scgenept_mmd,0,1week_vs_24h,all,Interferon and PD-L1,NPC markers,-4.8934506594378036e-05,4,128,32,0,4
+scgenept_mmd,0,1week_vs_24h,all,MES and AP-1,Cell cycle,-2.7559060100657007e-07,4,128,32,0,4
+scgenept_mmd,0,1week_vs_24h,all,MES and AP-1,Interferon and PD-L1,-1.9086527345280047e-06,4,128,32,0,4
+scgenept_mmd,0,1week_vs_24h,all,MES and AP-1,MES and AP-1,-1.1083753008733765e-06,4,128,32,0,4
+scgenept_mmd,0,1week_vs_24h,all,MES and AP-1,NPC markers,-7.702905463702336e-06,4,128,32,0,4
+scgenept_mmd,0,1week_vs_24h,all,NPC markers,Cell cycle,-5.629527848327598e-07,4,128,32,0,4
+scgenept_mmd,0,1week_vs_24h,all,NPC markers,Interferon and PD-L1,-4.4098109128754e-06,4,128,32,0,4
+scgenept_mmd,0,1week_vs_24h,all,NPC markers,MES and AP-1,-9.191077481318644e-07,4,128,32,0,4
+scgenept_mmd,0,1week_vs_24h,all,NPC markers,NPC markers,-5.47503975667496e-06,4,128,32,0,4
+scgenept_mmd,0,1week_vs_ctrl,AC_like,Cell cycle,Cell cycle,-5.507314483566006e-06,4,18,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,AC_like,Cell cycle,Interferon and PD-L1,-1.4634806120739086e-05,4,18,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,AC_like,Cell cycle,MES and AP-1,-3.81778545488487e-06,4,18,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,AC_like,Cell cycle,NPC markers,-5.1419694955257e-06,4,18,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,AC_like,Interferon and PD-L1,Cell cycle,-1.0156906000702293e-05,4,18,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,AC_like,Interferon and PD-L1,Interferon and PD-L1,-2.350654222027515e-05,4,18,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,AC_like,Interferon and PD-L1,MES and AP-1,-3.677309621252789e-06,4,18,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,AC_like,Interferon and PD-L1,NPC markers,-6.0566018873942085e-05,4,18,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,AC_like,MES and AP-1,Cell cycle,-2.734543897986441e-07,4,18,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,AC_like,MES and AP-1,Interferon and PD-L1,-1.6028004949930619e-06,4,18,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,AC_like,MES and AP-1,MES and AP-1,-9.878203570679034e-07,4,18,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,AC_like,MES and AP-1,NPC markers,-9.672299484009272e-06,4,18,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,AC_like,NPC markers,Cell cycle,-7.771017749291786e-07,4,18,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,AC_like,NPC markers,Interferon and PD-L1,-5.314880809237366e-06,4,18,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,AC_like,NPC markers,MES and AP-1,-9.77012717839898e-07,4,18,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,AC_like,NPC markers,NPC markers,-7.315204584301682e-06,4,18,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,MES_like,Cell cycle,Cell cycle,-6.364423370541772e-06,3,24,6,0,3
+scgenept_mmd,0,1week_vs_ctrl,MES_like,Cell cycle,Interferon and PD-L1,-1.5033385049415907e-05,3,24,6,0,3
+scgenept_mmd,0,1week_vs_ctrl,MES_like,Cell cycle,MES and AP-1,-4.381501791309954e-06,3,24,6,0,3
+scgenept_mmd,0,1week_vs_ctrl,MES_like,Cell cycle,NPC markers,-3.983428314313642e-06,3,24,6,0,3
+scgenept_mmd,0,1week_vs_ctrl,MES_like,Interferon and PD-L1,Cell cycle,-9.730660773736114e-06,3,24,6,0,3
+scgenept_mmd,0,1week_vs_ctrl,MES_like,Interferon and PD-L1,Interferon and PD-L1,-2.4615885195089504e-05,3,24,6,0,3
+scgenept_mmd,0,1week_vs_ctrl,MES_like,Interferon and PD-L1,MES and AP-1,-3.4725869682006305e-06,3,24,6,0,3
+scgenept_mmd,0,1week_vs_ctrl,MES_like,Interferon and PD-L1,NPC markers,-5.229895396041684e-05,3,24,6,0,3
+scgenept_mmd,0,1week_vs_ctrl,MES_like,MES and AP-1,Cell cycle,-3.204437935740619e-07,3,24,6,0,3
+scgenept_mmd,0,1week_vs_ctrl,MES_like,MES and AP-1,Interferon and PD-L1,-2.2411768062132373e-06,3,24,6,0,3
+scgenept_mmd,0,1week_vs_ctrl,MES_like,MES and AP-1,MES and AP-1,-1.097230551749817e-06,3,24,6,0,3
+scgenept_mmd,0,1week_vs_ctrl,MES_like,MES and AP-1,NPC markers,-6.4109961689003585e-06,3,24,6,0,3
+scgenept_mmd,0,1week_vs_ctrl,MES_like,NPC markers,Cell cycle,-9.386046902667052e-07,3,24,6,0,3
+scgenept_mmd,0,1week_vs_ctrl,MES_like,NPC markers,Interferon and PD-L1,-5.7756134689649725e-06,3,24,6,0,3
+scgenept_mmd,0,1week_vs_ctrl,MES_like,NPC markers,MES and AP-1,-1.093396159982755e-06,3,24,6,0,3
+scgenept_mmd,0,1week_vs_ctrl,MES_like,NPC markers,NPC markers,-6.155812873961016e-06,3,24,6,0,3
+scgenept_mmd,0,1week_vs_ctrl,NPC_like,Cell cycle,Cell cycle,-5.3573055538436165e-06,4,63,15,0,4
+scgenept_mmd,0,1week_vs_ctrl,NPC_like,Cell cycle,Interferon and PD-L1,-1.9195899767510127e-05,4,63,15,0,4
+scgenept_mmd,0,1week_vs_ctrl,NPC_like,Cell cycle,MES and AP-1,-4.200587909508613e-06,4,63,15,0,4
+scgenept_mmd,0,1week_vs_ctrl,NPC_like,Cell cycle,NPC markers,-5.118551598570775e-06,4,63,15,0,4
+scgenept_mmd,0,1week_vs_ctrl,NPC_like,Interferon and PD-L1,Cell cycle,-1.0377261105531943e-05,4,63,15,0,4
+scgenept_mmd,0,1week_vs_ctrl,NPC_like,Interferon and PD-L1,Interferon and PD-L1,-2.2236955373955425e-05,4,63,15,0,4
+scgenept_mmd,0,1week_vs_ctrl,NPC_like,Interferon and PD-L1,MES and AP-1,-4.160268758823804e-06,4,63,15,0,4
+scgenept_mmd,0,1week_vs_ctrl,NPC_like,Interferon and PD-L1,NPC markers,-4.4276997869019397e-05,4,63,15,0,4
+scgenept_mmd,0,1week_vs_ctrl,NPC_like,MES and AP-1,Cell cycle,-2.7228103860466035e-07,4,63,15,0,4
+scgenept_mmd,0,1week_vs_ctrl,NPC_like,MES and AP-1,Interferon and PD-L1,-1.8752951120859507e-06,4,63,15,0,4
+scgenept_mmd,0,1week_vs_ctrl,NPC_like,MES and AP-1,MES and AP-1,-1.1736933345218858e-06,4,63,15,0,4
+scgenept_mmd,0,1week_vs_ctrl,NPC_like,MES and AP-1,NPC markers,-7.77240177285421e-06,4,63,15,0,4
+scgenept_mmd,0,1week_vs_ctrl,NPC_like,NPC markers,Cell cycle,-4.1600642219918887e-07,4,63,15,0,4
+scgenept_mmd,0,1week_vs_ctrl,NPC_like,NPC markers,Interferon and PD-L1,-3.831611934401735e-06,4,63,15,0,4
+scgenept_mmd,0,1week_vs_ctrl,NPC_like,NPC markers,MES and AP-1,-8.753673057526612e-07,4,63,15,0,4
+scgenept_mmd,0,1week_vs_ctrl,NPC_like,NPC markers,NPC markers,-5.090155468678859e-06,4,63,15,0,4
+scgenept_mmd,0,1week_vs_ctrl,OPC_like,Cell cycle,Cell cycle,-5.157215468898357e-06,4,21,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,OPC_like,Cell cycle,Interferon and PD-L1,-2.0027729078719858e-05,4,21,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,OPC_like,Cell cycle,MES and AP-1,-3.997168619207514e-06,4,21,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,OPC_like,Cell cycle,NPC markers,-5.101141823615762e-06,4,21,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,OPC_like,Interferon and PD-L1,Cell cycle,-9.746607474880875e-06,4,21,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,OPC_like,Interferon and PD-L1,Interferon and PD-L1,-2.3280802452063654e-05,4,21,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,OPC_like,Interferon and PD-L1,MES and AP-1,-3.6962348985980498e-06,4,21,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,OPC_like,Interferon and PD-L1,NPC markers,-5.093014351587044e-05,4,21,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,OPC_like,MES and AP-1,Cell cycle,-2.439799651199337e-07,4,21,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,OPC_like,MES and AP-1,Interferon and PD-L1,-2.027070792109953e-06,4,21,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,OPC_like,MES and AP-1,MES and AP-1,-1.059208969422798e-06,4,21,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,OPC_like,MES and AP-1,NPC markers,-7.988272159309417e-06,4,21,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,OPC_like,NPC markers,Cell cycle,-3.678857929401147e-07,4,21,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,OPC_like,NPC markers,Interferon and PD-L1,-4.257214982317237e-06,4,21,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,OPC_like,NPC markers,MES and AP-1,-8.667604447509802e-07,4,21,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,OPC_like,NPC markers,NPC markers,-4.9467311100670486e-06,4,21,3,0,4
+scgenept_mmd,0,1week_vs_ctrl,all,Cell cycle,Cell cycle,-5.551979825213493e-06,4,128,32,0,4
+scgenept_mmd,0,1week_vs_ctrl,all,Cell cycle,Interferon and PD-L1,-1.7882038719108095e-05,4,128,32,0,4
+scgenept_mmd,0,1week_vs_ctrl,all,Cell cycle,MES and AP-1,-4.122983909837785e-06,4,128,32,0,4
+scgenept_mmd,0,1week_vs_ctrl,all,Cell cycle,NPC markers,-4.827928137274284e-06,4,128,32,0,4
+scgenept_mmd,0,1week_vs_ctrl,all,Interferon and PD-L1,Cell cycle,-1.0120163778992719e-05,4,128,32,0,4
+scgenept_mmd,0,1week_vs_ctrl,all,Interferon and PD-L1,Interferon and PD-L1,-2.294272462677327e-05,4,128,32,0,4
+scgenept_mmd,0,1week_vs_ctrl,all,Interferon and PD-L1,MES and AP-1,-3.870790976634453e-06,4,128,32,0,4
+scgenept_mmd,0,1week_vs_ctrl,all,Interferon and PD-L1,NPC markers,-4.896098835160956e-05,4,128,32,0,4
+scgenept_mmd,0,1week_vs_ctrl,all,MES and AP-1,Cell cycle,-2.755980545998682e-07,4,128,32,0,4
+scgenept_mmd,0,1week_vs_ctrl,all,MES and AP-1,Interferon and PD-L1,-1.9102773762824654e-06,4,128,32,0,4
+scgenept_mmd,0,1week_vs_ctrl,all,MES and AP-1,MES and AP-1,-1.10837711986278e-06,4,128,32,0,4
+scgenept_mmd,0,1week_vs_ctrl,all,MES and AP-1,NPC markers,-7.708829343755497e-06,4,128,32,0,4
+scgenept_mmd,0,1week_vs_ctrl,all,NPC markers,Cell cycle,-5.629693262676483e-07,4,128,32,0,4
+scgenept_mmd,0,1week_vs_ctrl,all,NPC markers,Interferon and PD-L1,-4.4113817239122e-06,4,128,32,0,4
+scgenept_mmd,0,1week_vs_ctrl,all,NPC markers,MES and AP-1,-9.191108176764828e-07,4,128,32,0,4
+scgenept_mmd,0,1week_vs_ctrl,all,NPC markers,NPC markers,-5.475132411447703e-06,4,128,32,0,4
+scgenept_mmd,0,24h_vs_ctrl,AC_like,Cell cycle,Cell cycle,-1.9363516053170364e-13,4,18,3,2,2
+scgenept_mmd,0,24h_vs_ctrl,AC_like,Cell cycle,Interferon and PD-L1,-2.5881114265602356e-10,4,18,3,0,4
+scgenept_mmd,0,24h_vs_ctrl,AC_like,Cell cycle,MES and AP-1,9.969260931098206e-13,4,18,3,2,2
+scgenept_mmd,0,24h_vs_ctrl,AC_like,Cell cycle,NPC markers,-1.0538075967403415e-09,4,18,3,0,4
+scgenept_mmd,0,24h_vs_ctrl,AC_like,Interferon and PD-L1,Cell cycle,2.5179643925454798e-09,4,18,3,4,0
+scgenept_mmd,0,24h_vs_ctrl,AC_like,Interferon and PD-L1,Interferon and PD-L1,-1.5028993605170626e-09,4,18,3,1,3
+scgenept_mmd,0,24h_vs_ctrl,AC_like,Interferon and PD-L1,MES and AP-1,1.5634786659779465e-09,4,18,3,4,0
+scgenept_mmd,0,24h_vs_ctrl,AC_like,Interferon and PD-L1,NPC markers,-5.7171940959221956e-08,4,18,3,0,4
+scgenept_mmd,0,24h_vs_ctrl,AC_like,MES and AP-1,Cell cycle,-8.511017845352908e-12,4,18,3,0,4
+scgenept_mmd,0,24h_vs_ctrl,AC_like,MES and AP-1,Interferon and PD-L1,-1.5173665657286506e-09,4,18,3,0,4
+scgenept_mmd,0,24h_vs_ctrl,AC_like,MES and AP-1,MES and AP-1,-2.0323114122578617e-12,4,18,3,0,4
+scgenept_mmd,0,24h_vs_ctrl,AC_like,MES and AP-1,NPC markers,-1.0255344795595533e-08,4,18,3,0,4
+scgenept_mmd,0,24h_vs_ctrl,AC_like,NPC markers,Cell cycle,-2.949110617170292e-11,4,18,3,0,4
+scgenept_mmd,0,24h_vs_ctrl,AC_like,NPC markers,Interferon and PD-L1,-2.4072613347136947e-09,4,18,3,0,4
+scgenept_mmd,0,24h_vs_ctrl,AC_like,NPC markers,MES and AP-1,-5.441605174273667e-12,4,18,3,0,4
+scgenept_mmd,0,24h_vs_ctrl,AC_like,NPC markers,NPC markers,-1.5061019098538964e-10,4,18,3,0,4
+scgenept_mmd,0,24h_vs_ctrl,MES_like,Cell cycle,Cell cycle,-1.940333129990072e-12,3,24,6,0,3
+scgenept_mmd,0,24h_vs_ctrl,MES_like,Cell cycle,Interferon and PD-L1,-5.207900684774577e-10,3,24,6,0,3
+scgenept_mmd,0,24h_vs_ctrl,MES_like,Cell cycle,MES and AP-1,-4.4543714645975976e-13,3,24,6,0,3
+scgenept_mmd,0,24h_vs_ctrl,MES_like,Cell cycle,NPC markers,-2.172323455377582e-10,3,24,6,0,3
+scgenept_mmd,0,24h_vs_ctrl,MES_like,Interferon and PD-L1,Cell cycle,2.7366022781194488e-09,3,24,6,3,0
+scgenept_mmd,0,24h_vs_ctrl,MES_like,Interferon and PD-L1,Interferon and PD-L1,-1.1359397866783638e-09,3,24,6,1,2
+scgenept_mmd,0,24h_vs_ctrl,MES_like,Interferon and PD-L1,MES and AP-1,1.7622558597570521e-09,3,24,6,3,0
+scgenept_mmd,0,24h_vs_ctrl,MES_like,Interferon and PD-L1,NPC markers,-1.468434440710098e-08,3,24,6,0,3
+scgenept_mmd,0,24h_vs_ctrl,MES_like,MES and AP-1,Cell cycle,-1.1896927164476804e-11,3,24,6,0,3
+scgenept_mmd,0,24h_vs_ctrl,MES_like,MES and AP-1,Interferon and PD-L1,-2.664517773087738e-09,3,24,6,0,3
+scgenept_mmd,0,24h_vs_ctrl,MES_like,MES and AP-1,MES and AP-1,-2.0457444332294683e-12,3,24,6,0,3
+scgenept_mmd,0,24h_vs_ctrl,MES_like,MES and AP-1,NPC markers,-5.0653222357273835e-09,3,24,6,0,3
+scgenept_mmd,0,24h_vs_ctrl,MES_like,NPC markers,Cell cycle,-3.077472564977368e-11,3,24,6,0,3
+scgenept_mmd,0,24h_vs_ctrl,MES_like,NPC markers,Interferon and PD-L1,-2.918966531447372e-09,3,24,6,0,3
+scgenept_mmd,0,24h_vs_ctrl,MES_like,NPC markers,MES and AP-1,-3.661973068530555e-12,3,24,6,0,3
+scgenept_mmd,0,24h_vs_ctrl,MES_like,NPC markers,NPC markers,-1.5170656744722952e-10,3,24,6,0,3
+scgenept_mmd,0,24h_vs_ctrl,NPC_like,Cell cycle,Cell cycle,1.5792330347618767e-12,4,63,15,2,2
+scgenept_mmd,0,24h_vs_ctrl,NPC_like,Cell cycle,Interferon and PD-L1,-2.385587630215902e-10,4,63,15,0,4
+scgenept_mmd,0,24h_vs_ctrl,NPC_like,Cell cycle,MES and AP-1,2.558926591537383e-12,4,63,15,4,0
+scgenept_mmd,0,24h_vs_ctrl,NPC_like,Cell cycle,NPC markers,-3.5935336650805283e-10,4,63,15,0,4
+scgenept_mmd,0,24h_vs_ctrl,NPC_like,Interferon and PD-L1,Cell cycle,1.4492202160543144e-09,4,63,15,4,0
+scgenept_mmd,0,24h_vs_ctrl,NPC_like,Interferon and PD-L1,Interferon and PD-L1,-9.830493086226966e-10,4,63,15,2,2
+scgenept_mmd,0,24h_vs_ctrl,NPC_like,Interferon and PD-L1,MES and AP-1,1.1756003392981995e-09,4,63,15,4,0
+scgenept_mmd,0,24h_vs_ctrl,NPC_like,Interferon and PD-L1,NPC markers,-2.4192072345385895e-08,4,63,15,0,4
+scgenept_mmd,0,24h_vs_ctrl,NPC_like,MES and AP-1,Cell cycle,-6.481079019814151e-12,4,63,15,0,4
+scgenept_mmd,0,24h_vs_ctrl,NPC_like,MES and AP-1,Interferon and PD-L1,-1.3768877149544778e-09,4,63,15,0,4
+scgenept_mmd,0,24h_vs_ctrl,NPC_like,MES and AP-1,MES and AP-1,-1.936231475716324e-12,4,63,15,0,4
+scgenept_mmd,0,24h_vs_ctrl,NPC_like,MES and AP-1,NPC markers,-5.237261069268584e-09,4,63,15,0,4
+scgenept_mmd,0,24h_vs_ctrl,NPC_like,NPC markers,Cell cycle,-1.0320584014136824e-11,4,63,15,0,4
+scgenept_mmd,0,24h_vs_ctrl,NPC_like,NPC markers,Interferon and PD-L1,-9.623683377979475e-10,4,63,15,0,4
+scgenept_mmd,0,24h_vs_ctrl,NPC_like,NPC markers,MES and AP-1,-2.3642511830668927e-12,4,63,15,0,4
+scgenept_mmd,0,24h_vs_ctrl,NPC_like,NPC markers,NPC markers,-7.604459249799245e-11,4,63,15,0,4
+scgenept_mmd,0,24h_vs_ctrl,OPC_like,Cell cycle,Cell cycle,2.2853546312318063e-12,4,21,3,3,1
+scgenept_mmd,0,24h_vs_ctrl,OPC_like,Cell cycle,Interferon and PD-L1,-4.159530359038044e-10,4,21,3,0,4
+scgenept_mmd,0,24h_vs_ctrl,OPC_like,Cell cycle,MES and AP-1,3.402285831538565e-12,4,21,3,3,1
+scgenept_mmd,0,24h_vs_ctrl,OPC_like,Cell cycle,NPC markers,-5.191079718858127e-10,4,21,3,0,4
+scgenept_mmd,0,24h_vs_ctrl,OPC_like,Interferon and PD-L1,Cell cycle,1.7123416434783323e-09,4,21,3,4,0
+scgenept_mmd,0,24h_vs_ctrl,OPC_like,Interferon and PD-L1,Interferon and PD-L1,-1.72204009385446e-09,4,21,3,0,4
+scgenept_mmd,0,24h_vs_ctrl,OPC_like,Interferon and PD-L1,MES and AP-1,1.2075757338525504e-09,4,21,3,4,0
+scgenept_mmd,0,24h_vs_ctrl,OPC_like,Interferon and PD-L1,NPC markers,-2.8319230516160587e-08,4,21,3,0,4
+scgenept_mmd,0,24h_vs_ctrl,OPC_like,MES and AP-1,Cell cycle,-5.930099835661784e-12,4,21,3,0,4
+scgenept_mmd,0,24h_vs_ctrl,OPC_like,MES and AP-1,Interferon and PD-L1,-1.6586047119071523e-09,4,21,3,0,4
+scgenept_mmd,0,24h_vs_ctrl,OPC_like,MES and AP-1,MES and AP-1,-1.724425371376834e-12,4,21,3,0,4
+scgenept_mmd,0,24h_vs_ctrl,OPC_like,MES and AP-1,NPC markers,-5.8022344706643025e-09,4,21,3,0,4
+scgenept_mmd,0,24h_vs_ctrl,OPC_like,NPC markers,Cell cycle,-1.3915789744481377e-11,4,21,3,0,4
+scgenept_mmd,0,24h_vs_ctrl,OPC_like,NPC markers,Interferon and PD-L1,-1.6009564229868545e-09,4,21,3,0,4
+scgenept_mmd,0,24h_vs_ctrl,OPC_like,NPC markers,MES and AP-1,-2.980948007966916e-12,4,21,3,0,4
+scgenept_mmd,0,24h_vs_ctrl,OPC_like,NPC markers,NPC markers,-5.700980399564459e-11,4,21,3,0,4
+scgenept_mmd,0,24h_vs_ctrl,all,Cell cycle,Cell cycle,8.533413233847986e-13,4,128,32,3,1
+scgenept_mmd,0,24h_vs_ctrl,all,Cell cycle,Interferon and PD-L1,-3.0936767037026414e-10,4,128,32,0,4
+scgenept_mmd,0,24h_vs_ctrl,all,Cell cycle,MES and AP-1,1.823261712370931e-12,4,128,32,4,0
+scgenept_mmd,0,24h_vs_ctrl,all,Cell cycle,NPC markers,-4.373491707676535e-10,4,128,32,0,4
+scgenept_mmd,0,24h_vs_ctrl,all,Interferon and PD-L1,Cell cycle,1.8460900030881078e-09,4,128,32,4,0
+scgenept_mmd,0,24h_vs_ctrl,all,Interferon and PD-L1,Interferon and PD-L1,-1.1618064843510467e-09,4,128,32,0,4
+scgenept_mmd,0,24h_vs_ctrl,all,Interferon and PD-L1,MES and AP-1,1.3190263603579666e-09,4,128,32,4,0
+scgenept_mmd,0,24h_vs_ctrl,all,Interferon and PD-L1,NPC markers,-2.648191221865659e-08,4,128,32,0,4
+scgenept_mmd,0,24h_vs_ctrl,all,MES and AP-1,Cell cycle,-7.433876864776368e-12,4,128,32,0,4
+scgenept_mmd,0,24h_vs_ctrl,all,MES and AP-1,Interferon and PD-L1,-1.6245117751001457e-09,4,128,32,0,4
+scgenept_mmd,0,24h_vs_ctrl,all,MES and AP-1,MES and AP-1,-1.8948810077447364e-12,4,128,32,0,4
+scgenept_mmd,0,24h_vs_ctrl,all,MES and AP-1,NPC markers,-5.924297052928296e-09,4,128,32,0,4
+scgenept_mmd,0,24h_vs_ctrl,all,NPC markers,Cell cycle,-1.6506775113445116e-11,4,128,32,0,4
+scgenept_mmd,0,24h_vs_ctrl,all,NPC markers,Interferon and PD-L1,-1.5713524093019515e-09,4,128,32,0,4
+scgenept_mmd,0,24h_vs_ctrl,all,NPC markers,MES and AP-1,-3.025686201151706e-12,4,128,32,0,4
+scgenept_mmd,0,24h_vs_ctrl,all,NPC markers,NPC markers,-9.295689218369317e-11,4,128,32,0,4
+scgenept_mmd,5,1week_vs_24h,AC_like,Cell cycle,Cell cycle,-7.318647385545773e-05,4,18,3,0,4
+scgenept_mmd,5,1week_vs_24h,AC_like,Cell cycle,Interferon and PD-L1,-0.0006231019942788,4,18,3,0,4
+scgenept_mmd,5,1week_vs_24h,AC_like,Cell cycle,MES and AP-1,-0.000153295819472925,4,18,3,0,4
+scgenept_mmd,5,1week_vs_24h,AC_like,Cell cycle,NPC markers,-0.000582822714932225,4,18,3,0,4
+scgenept_mmd,5,1week_vs_24h,AC_like,Interferon and PD-L1,Cell cycle,-6.79475442666444e-05,4,18,3,0,4
+scgenept_mmd,5,1week_vs_24h,AC_like,Interferon and PD-L1,Interferon and PD-L1,-0.0006291843310463751,4,18,3,0,4
+scgenept_mmd,5,1week_vs_24h,AC_like,Interferon and PD-L1,MES and AP-1,-0.00014993474542272502,4,18,3,0,4
+scgenept_mmd,5,1week_vs_24h,AC_like,Interferon and PD-L1,NPC markers,-0.000591850068303725,4,18,3,0,4
+scgenept_mmd,5,1week_vs_24h,AC_like,MES and AP-1,Cell cycle,-7.253190506162355e-05,4,18,3,0,4
+scgenept_mmd,5,1week_vs_24h,AC_like,MES and AP-1,Interferon and PD-L1,-0.000623547006398375,4,18,3,0,4
+scgenept_mmd,5,1week_vs_24h,AC_like,MES and AP-1,MES and AP-1,-0.000152487275045075,4,18,3,0,4
+scgenept_mmd,5,1week_vs_24h,AC_like,MES and AP-1,NPC markers,-0.00058313645422455,4,18,3,0,4
+scgenept_mmd,5,1week_vs_24h,AC_like,NPC markers,Cell cycle,-7.02313263900578e-05,4,18,3,0,4
+scgenept_mmd,5,1week_vs_24h,AC_like,NPC markers,Interferon and PD-L1,-0.0006278951768763,4,18,3,0,4
+scgenept_mmd,5,1week_vs_24h,AC_like,NPC markers,MES and AP-1,-0.000151676467794425,4,18,3,0,4
+scgenept_mmd,5,1week_vs_24h,AC_like,NPC markers,NPC markers,-0.00057868682779365,4,18,3,0,4
+scgenept_mmd,5,1week_vs_24h,MES_like,Cell cycle,Cell cycle,-6.354153932382663e-05,3,24,6,0,3
+scgenept_mmd,5,1week_vs_24h,MES_like,Cell cycle,Interferon and PD-L1,-0.0006219981393466,3,24,6,0,3
+scgenept_mmd,5,1week_vs_24h,MES_like,Cell cycle,MES and AP-1,-0.00015016575828966666,3,24,6,0,3
+scgenept_mmd,5,1week_vs_24h,MES_like,Cell cycle,NPC markers,-0.0005990798429896,3,24,6,0,3
+scgenept_mmd,5,1week_vs_24h,MES_like,Interferon and PD-L1,Cell cycle,-5.8330464526079595e-05,3,24,6,0,3
+scgenept_mmd,5,1week_vs_24h,MES_like,Interferon and PD-L1,Interferon and PD-L1,-0.0006278198561630666,3,24,6,0,3
+scgenept_mmd,5,1week_vs_24h,MES_like,Interferon and PD-L1,MES and AP-1,-0.00014671397608856667,3,24,6,0,3
+scgenept_mmd,5,1week_vs_24h,MES_like,Interferon and PD-L1,NPC markers,-0.0006090238457545333,3,24,6,0,3
+scgenept_mmd,5,1week_vs_24h,MES_like,MES and AP-1,Cell cycle,-6.260398852949341e-05,3,24,6,0,3
+scgenept_mmd,5,1week_vs_24h,MES_like,MES and AP-1,Interferon and PD-L1,-0.0006225057489548666,3,24,6,0,3
+scgenept_mmd,5,1week_vs_24h,MES_like,MES and AP-1,MES and AP-1,-0.00014927156250143332,3,24,6,0,3
+scgenept_mmd,5,1week_vs_24h,MES_like,MES and AP-1,NPC markers,-0.0005997353582642667,3,24,6,0,3
+scgenept_mmd,5,1week_vs_24h,MES_like,NPC markers,Cell cycle,-6.0213482356630266e-05,3,24,6,0,3
+scgenept_mmd,5,1week_vs_24h,MES_like,NPC markers,Interferon and PD-L1,-0.0006268430346001667,3,24,6,0,3
+scgenept_mmd,5,1week_vs_24h,MES_like,NPC markers,MES and AP-1,-0.0001482240380331,3,24,6,0,3
+scgenept_mmd,5,1week_vs_24h,MES_like,NPC markers,NPC markers,-0.0005959666256482,3,24,6,0,3
+scgenept_mmd,5,1week_vs_24h,NPC_like,Cell cycle,Cell cycle,-7.88703891885234e-05,4,63,15,0,4
+scgenept_mmd,5,1week_vs_24h,NPC_like,Cell cycle,Interferon and PD-L1,-0.000593567892792575,4,63,15,0,4
+scgenept_mmd,5,1week_vs_24h,NPC_like,Cell cycle,MES and AP-1,-0.00014461359023695,4,63,15,0,4
+scgenept_mmd,5,1week_vs_24h,NPC_like,Cell cycle,NPC markers,-0.000578039966057925,4,63,15,0,4
+scgenept_mmd,5,1week_vs_24h,NPC_like,Interferon and PD-L1,Cell cycle,-7.430533514707349e-05,4,63,15,0,4
+scgenept_mmd,5,1week_vs_24h,NPC_like,Interferon and PD-L1,Interferon and PD-L1,-0.0005975695385131499,4,63,15,0,4
+scgenept_mmd,5,1week_vs_24h,NPC_like,Interferon and PD-L1,MES and AP-1,-0.00014170002032182498,4,63,15,0,4
+scgenept_mmd,5,1week_vs_24h,NPC_like,Interferon and PD-L1,NPC markers,-0.000586103735258725,4,63,15,0,4
+scgenept_mmd,5,1week_vs_24h,NPC_like,MES and AP-1,Cell cycle,-7.870677472965326e-05,4,63,15,0,4
+scgenept_mmd,5,1week_vs_24h,NPC_like,MES and AP-1,Interferon and PD-L1,-0.000593499484239125,4,63,15,0,4
+scgenept_mmd,5,1week_vs_24h,NPC_like,MES and AP-1,MES and AP-1,-0.00014431426097865,4,63,15,0,4
+scgenept_mmd,5,1week_vs_24h,NPC_like,MES and AP-1,NPC markers,-0.000577534941839925,4,63,15,0,4
+scgenept_mmd,5,1week_vs_24h,NPC_like,NPC markers,Cell cycle,-7.572881622763816e-05,4,63,15,0,4
+scgenept_mmd,5,1week_vs_24h,NPC_like,NPC markers,Interferon and PD-L1,-0.00059725859318855,4,63,15,0,4
+scgenept_mmd,5,1week_vs_24h,NPC_like,NPC markers,MES and AP-1,-0.0001428258765372,4,63,15,0,4
+scgenept_mmd,5,1week_vs_24h,NPC_like,NPC markers,NPC markers,-0.0005752041615778,4,63,15,0,4
+scgenept_mmd,5,1week_vs_24h,OPC_like,Cell cycle,Cell cycle,-7.85553093010094e-05,4,21,3,0,4
+scgenept_mmd,5,1week_vs_24h,OPC_like,Cell cycle,Interferon and PD-L1,-0.000600989253143725,4,21,3,0,4
+scgenept_mmd,5,1week_vs_24h,OPC_like,Cell cycle,MES and AP-1,-0.0001441512285964,4,21,3,0,4
+scgenept_mmd,5,1week_vs_24h,OPC_like,Cell cycle,NPC markers,-0.000566606497159175,4,21,3,0,4
+scgenept_mmd,5,1week_vs_24h,OPC_like,Interferon and PD-L1,Cell cycle,-7.401650145766325e-05,4,21,3,0,4
+scgenept_mmd,5,1week_vs_24h,OPC_like,Interferon and PD-L1,Interferon and PD-L1,-0.0006054215773474,4,21,3,0,4
+scgenept_mmd,5,1week_vs_24h,OPC_like,Interferon and PD-L1,MES and AP-1,-0.0001410888071404,4,21,3,0,4
+scgenept_mmd,5,1week_vs_24h,OPC_like,Interferon and PD-L1,NPC markers,-0.000574502788367625,4,21,3,0,4
+scgenept_mmd,5,1week_vs_24h,OPC_like,MES and AP-1,Cell cycle,-7.825493594282307e-05,4,21,3,0,4
+scgenept_mmd,5,1week_vs_24h,OPC_like,MES and AP-1,Interferon and PD-L1,-0.0006009328499203,4,21,3,0,4
+scgenept_mmd,5,1week_vs_24h,OPC_like,MES and AP-1,MES and AP-1,-0.0001437271639588,4,21,3,0,4
+scgenept_mmd,5,1week_vs_24h,OPC_like,MES and AP-1,NPC markers,-0.000566128903301375,4,21,3,0,4
+scgenept_mmd,5,1week_vs_24h,OPC_like,NPC markers,Cell cycle,-7.573648508696351e-05,4,21,3,0,4
+scgenept_mmd,5,1week_vs_24h,OPC_like,NPC markers,Interferon and PD-L1,-0.000604869390372125,4,21,3,0,4
+scgenept_mmd,5,1week_vs_24h,OPC_like,NPC markers,MES and AP-1,-0.000142444539960675,4,21,3,0,4
+scgenept_mmd,5,1week_vs_24h,OPC_like,NPC markers,NPC markers,-0.000562900473596475,4,21,3,0,4
+scgenept_mmd,5,1week_vs_24h,all,Cell cycle,Cell cycle,-7.503075357817579e-05,4,128,32,0,4
+scgenept_mmd,5,1week_vs_24h,all,Cell cycle,Interferon and PD-L1,-0.000604761095019025,4,128,32,0,4
+scgenept_mmd,5,1week_vs_24h,all,Cell cycle,MES and AP-1,-0.000146664948260825,4,128,32,0,4
+scgenept_mmd,5,1week_vs_24h,all,Cell cycle,NPC markers,-0.000583144050324275,4,128,32,0,4
+scgenept_mmd,5,1week_vs_24h,all,Interferon and PD-L1,Cell cycle,-7.022148383839522e-05,4,128,32,0,4
+scgenept_mmd,5,1week_vs_24h,all,Interferon and PD-L1,Interferon and PD-L1,-0.0006095004209782251,4,128,32,0,4
+scgenept_mmd,5,1week_vs_24h,all,Interferon and PD-L1,MES and AP-1,-0.0001435156264051,4,128,32,0,4
+scgenept_mmd,5,1week_vs_24h,all,Interferon and PD-L1,NPC markers,-0.000591759482631425,4,128,32,0,4
+scgenept_mmd,5,1week_vs_24h,all,MES and AP-1,Cell cycle,-7.46146197343478e-05,4,128,32,0,4
+scgenept_mmd,5,1week_vs_24h,all,MES and AP-1,Interferon and PD-L1,-0.000604885004577175,4,128,32,0,4
+scgenept_mmd,5,1week_vs_24h,all,MES and AP-1,MES and AP-1,-0.0001461425345041,4,128,32,0,4
+scgenept_mmd,5,1week_vs_24h,all,MES and AP-1,NPC markers,-0.0005829965375596,4,128,32,0,4
+scgenept_mmd,5,1week_vs_24h,all,NPC markers,Cell cycle,-7.188974268501624e-05,4,128,32,0,4
+scgenept_mmd,5,1week_vs_24h,all,NPC markers,Interferon and PD-L1,-0.000608887392445425,4,128,32,0,4
+scgenept_mmd,5,1week_vs_24h,all,NPC markers,MES and AP-1,-0.000144836823892475,4,128,32,0,4
+scgenept_mmd,5,1week_vs_24h,all,NPC markers,NPC markers,-0.000579979532631075,4,128,32,0,4
+scgenept_mmd,5,1week_vs_ctrl,AC_like,Cell cycle,Cell cycle,-7.318251755350502e-05,4,18,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,AC_like,Cell cycle,Interferon and PD-L1,-0.000623102314420925,4,18,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,AC_like,Cell cycle,MES and AP-1,-0.000153298329678325,4,18,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,AC_like,Cell cycle,NPC markers,-0.000582931083044925,4,18,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,AC_like,Interferon and PD-L1,Cell cycle,-6.794375894969562e-05,4,18,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,AC_like,Interferon and PD-L1,Interferon and PD-L1,-0.00062918364710635,4,18,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,AC_like,Interferon and PD-L1,MES and AP-1,-0.00014993748845875,4,18,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,AC_like,Interferon and PD-L1,NPC markers,-0.000591959978919425,4,18,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,AC_like,MES and AP-1,Cell cycle,-7.252780687849736e-05,4,18,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,AC_like,MES and AP-1,Interferon and PD-L1,-0.000623546016868175,4,18,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,AC_like,MES and AP-1,MES and AP-1,-0.000152490087202725,4,18,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,AC_like,MES and AP-1,NPC markers,-0.00058324642304795,4,18,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,AC_like,NPC markers,Cell cycle,-7.022764475550503e-05,4,18,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,AC_like,NPC markers,Interferon and PD-L1,-0.000627897345111625,4,18,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,AC_like,NPC markers,MES and AP-1,-0.00015167984020075,4,18,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,AC_like,NPC markers,NPC markers,-0.0005787963309557751,4,18,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,MES_like,Cell cycle,Cell cycle,-6.353582405912069e-05,3,24,6,0,3
+scgenept_mmd,5,1week_vs_ctrl,MES_like,Cell cycle,Interferon and PD-L1,-0.0006220157956704,3,24,6,0,3
+scgenept_mmd,5,1week_vs_ctrl,MES_like,Cell cycle,MES and AP-1,-0.00015016628700923333,3,24,6,0,3
+scgenept_mmd,5,1week_vs_ctrl,MES_like,Cell cycle,NPC markers,-0.0005991875465648334,3,24,6,0,3
+scgenept_mmd,5,1week_vs_ctrl,MES_like,Interferon and PD-L1,Cell cycle,-5.8325233112555e-05,3,24,6,0,3
+scgenept_mmd,5,1week_vs_ctrl,MES_like,Interferon and PD-L1,Interferon and PD-L1,-0.0006278378811354,3,24,6,0,3
+scgenept_mmd,5,1week_vs_ctrl,MES_like,Interferon and PD-L1,MES and AP-1,-0.00014671495591753333,3,24,6,0,3
+scgenept_mmd,5,1week_vs_ctrl,MES_like,Interferon and PD-L1,NPC markers,-0.0006091331597417,3,24,6,0,3
+scgenept_mmd,5,1week_vs_ctrl,MES_like,MES and AP-1,Cell cycle,-6.25983375357464e-05,3,24,6,0,3
+scgenept_mmd,5,1week_vs_ctrl,MES_like,MES and AP-1,Interferon and PD-L1,-0.0006225231336429,3,24,6,0,3
+scgenept_mmd,5,1week_vs_ctrl,MES_like,MES and AP-1,MES and AP-1,-0.00014927208151973334,3,24,6,0,3
+scgenept_mmd,5,1week_vs_ctrl,MES_like,MES and AP-1,NPC markers,-0.0005998424409578,3,24,6,0,3
+scgenept_mmd,5,1week_vs_ctrl,MES_like,NPC markers,Cell cycle,-6.020827519629771e-05,3,24,6,0,3
+scgenept_mmd,5,1week_vs_ctrl,MES_like,NPC markers,Interferon and PD-L1,-0.0006268610401699667,3,24,6,0,3
+scgenept_mmd,5,1week_vs_ctrl,MES_like,NPC markers,MES and AP-1,-0.00014822559993863334,3,24,6,0,3
+scgenept_mmd,5,1week_vs_ctrl,MES_like,NPC markers,NPC markers,-0.0005960738635621333,3,24,6,0,3
+scgenept_mmd,5,1week_vs_ctrl,NPC_like,Cell cycle,Cell cycle,-7.886848470661789e-05,4,63,15,0,4
+scgenept_mmd,5,1week_vs_ctrl,NPC_like,Cell cycle,Interferon and PD-L1,-0.000593582255532925,4,63,15,0,4
+scgenept_mmd,5,1week_vs_ctrl,NPC_like,Cell cycle,MES and AP-1,-0.000144614954479,4,63,15,0,4
+scgenept_mmd,5,1week_vs_ctrl,NPC_like,Cell cycle,NPC markers,-0.000578144637984175,4,63,15,0,4
+scgenept_mmd,5,1week_vs_ctrl,NPC_like,Interferon and PD-L1,Cell cycle,-7.430354708048981e-05,4,63,15,0,4
+scgenept_mmd,5,1week_vs_ctrl,NPC_like,Interferon and PD-L1,Interferon and PD-L1,-0.000597582155023675,4,63,15,0,4
+scgenept_mmd,5,1week_vs_ctrl,NPC_like,Interferon and PD-L1,MES and AP-1,-0.0001417017774656,4,63,15,0,4
+scgenept_mmd,5,1week_vs_ctrl,NPC_like,Interferon and PD-L1,NPC markers,-0.000586209425819025,4,63,15,0,4
+scgenept_mmd,5,1week_vs_ctrl,NPC_like,MES and AP-1,Cell cycle,-7.87046919867862e-05,4,63,15,0,4
+scgenept_mmd,5,1week_vs_ctrl,NPC_like,MES and AP-1,Interferon and PD-L1,-0.0005935138324275,4,63,15,0,4
+scgenept_mmd,5,1week_vs_ctrl,NPC_like,MES and AP-1,MES and AP-1,-0.000144315647048625,4,63,15,0,4
+scgenept_mmd,5,1week_vs_ctrl,NPC_like,MES and AP-1,NPC markers,-0.0005776402977062,4,63,15,0,4
+scgenept_mmd,5,1week_vs_ctrl,NPC_like,NPC markers,Cell cycle,-7.572705180791672e-05,4,63,15,0,4
+scgenept_mmd,5,1week_vs_ctrl,NPC_like,NPC markers,Interferon and PD-L1,-0.000597272766753975,4,63,15,0,4
+scgenept_mmd,5,1week_vs_ctrl,NPC_like,NPC markers,MES and AP-1,-0.0001428276955266,4,63,15,0,4
+scgenept_mmd,5,1week_vs_ctrl,NPC_like,NPC markers,NPC markers,-0.00057530963385935,4,63,15,0,4
+scgenept_mmd,5,1week_vs_ctrl,OPC_like,Cell cycle,Cell cycle,-7.855178955651354e-05,4,21,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,OPC_like,Cell cycle,Interferon and PD-L1,-0.0006009811186231001,4,21,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,OPC_like,Cell cycle,MES and AP-1,-0.00014415201803782502,4,21,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,OPC_like,Cell cycle,NPC markers,-0.000566702510695875,4,21,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,OPC_like,Interferon and PD-L1,Cell cycle,-7.401306174870115e-05,4,21,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,OPC_like,Interferon and PD-L1,Interferon and PD-L1,-0.000605411347351,4,21,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,OPC_like,Interferon and PD-L1,MES and AP-1,-0.00014109005132917498,4,21,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,OPC_like,Interferon and PD-L1,NPC markers,-0.00057459989329795,4,21,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,OPC_like,MES and AP-1,Cell cycle,-7.825124703231268e-05,4,21,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,OPC_like,MES and AP-1,Interferon and PD-L1,-0.0006009249045746,4,21,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,OPC_like,MES and AP-1,MES and AP-1,-0.000143727982503975,4,21,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,OPC_like,MES and AP-1,NPC markers,-0.00056622507690915,4,21,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,OPC_like,NPC markers,Cell cycle,-7.573316179332323e-05,4,21,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,OPC_like,NPC markers,Interferon and PD-L1,-0.000604860950261275,4,21,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,OPC_like,NPC markers,MES and AP-1,-0.00014244570775185,4,21,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,OPC_like,NPC markers,NPC markers,-0.0005629984952974501,4,21,3,0,4
+scgenept_mmd,5,1week_vs_ctrl,all,Cell cycle,Cell cycle,-7.50275285099633e-05,4,128,32,0,4
+scgenept_mmd,5,1week_vs_ctrl,all,Cell cycle,Interferon and PD-L1,-0.0006047728238627,4,128,32,0,4
+scgenept_mmd,5,1week_vs_ctrl,all,Cell cycle,MES and AP-1,-0.000146666123328,4,128,32,0,4
+scgenept_mmd,5,1week_vs_ctrl,all,Cell cycle,NPC markers,-0.000583249842747975,4,128,32,0,4
+scgenept_mmd,5,1week_vs_ctrl,all,Interferon and PD-L1,Cell cycle,-7.021848250587936e-05,4,128,32,0,4
+scgenept_mmd,5,1week_vs_ctrl,all,Interferon and PD-L1,Interferon and PD-L1,-0.0006095110729802,4,128,32,0,4
+scgenept_mmd,5,1week_vs_ctrl,all,Interferon and PD-L1,MES and AP-1,-0.00014351720528787498,4,128,32,0,4
+scgenept_mmd,5,1week_vs_ctrl,all,Interferon and PD-L1,NPC markers,-0.000591866803006225,4,128,32,0,4
+scgenept_mmd,5,1week_vs_ctrl,all,MES and AP-1,Cell cycle,-7.461127461283468e-05,4,128,32,0,4
+scgenept_mmd,5,1week_vs_ctrl,all,MES and AP-1,Interferon and PD-L1,-0.0006048966897651,4,128,32,0,4
+scgenept_mmd,5,1week_vs_ctrl,all,MES and AP-1,MES and AP-1,-0.000146143793244775,4,128,32,0,4
+scgenept_mmd,5,1week_vs_ctrl,all,MES and AP-1,NPC markers,-0.00058310292661185,4,128,32,0,4
+scgenept_mmd,5,1week_vs_ctrl,all,NPC markers,Cell cycle,-7.18867922842037e-05,4,128,32,0,4
+scgenept_mmd,5,1week_vs_ctrl,all,NPC markers,Interferon and PD-L1,-0.00060889957239845,4,128,32,0,4
+scgenept_mmd,5,1week_vs_ctrl,all,NPC markers,MES and AP-1,-0.00014483865379582499,4,128,32,0,4
+scgenept_mmd,5,1week_vs_ctrl,all,NPC markers,NPC markers,-0.0005800863582407501,4,128,32,0,4
+scgenept_mmd,5,24h_vs_ctrl,AC_like,Cell cycle,Cell cycle,3.9542267238346085e-09,4,18,3,4,0
+scgenept_mmd,5,24h_vs_ctrl,AC_like,Cell cycle,Interferon and PD-L1,-3.692908201458067e-10,4,18,3,2,2
+scgenept_mmd,5,24h_vs_ctrl,AC_like,Cell cycle,MES and AP-1,-2.5134727632547538e-09,4,18,3,1,3
+scgenept_mmd,5,24h_vs_ctrl,AC_like,Cell cycle,NPC markers,-1.0836667740932171e-07,4,18,3,0,4
+scgenept_mmd,5,24h_vs_ctrl,AC_like,Interferon and PD-L1,Cell cycle,3.784948632290508e-09,4,18,3,4,0
+scgenept_mmd,5,24h_vs_ctrl,AC_like,Interferon and PD-L1,Interferon and PD-L1,6.331015711680282e-10,4,18,3,2,2
+scgenept_mmd,5,24h_vs_ctrl,AC_like,Interferon and PD-L1,MES and AP-1,-2.740062288175693e-09,4,18,3,1,3
+scgenept_mmd,5,24h_vs_ctrl,AC_like,Interferon and PD-L1,NPC markers,-1.0989692711405041e-07,4,18,3,0,4
+scgenept_mmd,5,24h_vs_ctrl,AC_like,MES and AP-1,Cell cycle,4.100957518016202e-09,4,18,3,4,0
+scgenept_mmd,5,24h_vs_ctrl,AC_like,MES and AP-1,Interferon and PD-L1,1.0147385154368757e-09,4,18,3,2,2
+scgenept_mmd,5,24h_vs_ctrl,AC_like,MES and AP-1,MES and AP-1,-2.8067118629238053e-09,4,18,3,0,4
+scgenept_mmd,5,24h_vs_ctrl,AC_like,MES and AP-1,NPC markers,-1.0996123300799354e-07,4,18,3,0,4
+scgenept_mmd,5,24h_vs_ctrl,AC_like,NPC markers,Cell cycle,3.6702662575827105e-09,4,18,3,4,0
+scgenept_mmd,5,24h_vs_ctrl,AC_like,NPC markers,Interferon and PD-L1,-2.165151613553462e-09,4,18,3,2,2
+scgenept_mmd,5,24h_vs_ctrl,AC_like,NPC markers,MES and AP-1,-3.375053569953934e-09,4,18,3,0,4
+scgenept_mmd,5,24h_vs_ctrl,AC_like,NPC markers,NPC markers,-1.0950803464027105e-07,4,18,3,0,4
+scgenept_mmd,5,24h_vs_ctrl,MES_like,Cell cycle,Cell cycle,5.719580957001351e-09,3,24,6,3,0
+scgenept_mmd,5,24h_vs_ctrl,MES_like,Cell cycle,Interferon and PD-L1,-1.761388723764412e-08,3,24,6,0,3
+scgenept_mmd,5,24h_vs_ctrl,MES_like,Cell cycle,MES and AP-1,-5.359791129440811e-10,3,24,6,1,2
+scgenept_mmd,5,24h_vs_ctrl,MES_like,Cell cycle,NPC markers,-1.0768006101595046e-07,3,24,6,0,3
+scgenept_mmd,5,24h_vs_ctrl,MES_like,Interferon and PD-L1,Cell cycle,5.22681216826489e-09,3,24,6,3,0
+scgenept_mmd,5,24h_vs_ctrl,MES_like,Interferon and PD-L1,Interferon and PD-L1,-1.800534121798592e-08,3,24,6,0,3
+scgenept_mmd,5,24h_vs_ctrl,MES_like,Interferon and PD-L1,MES and AP-1,-9.764441107525574e-10,3,24,6,1,2
+scgenept_mmd,5,24h_vs_ctrl,MES_like,Interferon and PD-L1,NPC markers,-1.0924288318392428e-07,3,24,6,0,3
+scgenept_mmd,5,24h_vs_ctrl,MES_like,MES and AP-1,Cell cycle,5.652796749207785e-09,3,24,6,3,0
+scgenept_mmd,5,24h_vs_ctrl,MES_like,MES and AP-1,Interferon and PD-L1,-1.7407169927707855e-08,3,24,6,0,3
+scgenept_mmd,5,24h_vs_ctrl,MES_like,MES and AP-1,MES and AP-1,-5.203343681851418e-10,3,24,6,1,2
+scgenept_mmd,5,24h_vs_ctrl,MES_like,MES and AP-1,NPC markers,-1.0711387214238736e-07,3,24,6,0,3
+scgenept_mmd,5,24h_vs_ctrl,MES_like,NPC markers,Cell cycle,5.206504338772788e-09,3,24,6,3,0
+scgenept_mmd,5,24h_vs_ctrl,MES_like,NPC markers,Interferon and PD-L1,-1.801276816593145e-08,3,24,6,0,3
+scgenept_mmd,5,24h_vs_ctrl,MES_like,NPC markers,MES and AP-1,-1.5564824984437564e-09,3,24,6,1,2
+scgenept_mmd,5,24h_vs_ctrl,MES_like,NPC markers,NPC markers,-1.072595310347424e-07,3,24,6,0,3
+scgenept_mmd,5,24h_vs_ctrl,NPC_like,Cell cycle,Cell cycle,1.9032989628797736e-09,4,63,15,4,0
+scgenept_mmd,5,24h_vs_ctrl,NPC_like,Cell cycle,Interferon and PD-L1,-1.4343389198590017e-08,4,63,15,0,4
+scgenept_mmd,5,24h_vs_ctrl,NPC_like,Cell cycle,MES and AP-1,-1.3658538744465434e-09,4,63,15,0,4
+scgenept_mmd,5,24h_vs_ctrl,NPC_like,Cell cycle,NPC markers,-1.0463895527834666e-07,4,63,15,0,4
+scgenept_mmd,5,24h_vs_ctrl,NPC_like,Interferon and PD-L1,Cell cycle,1.7841830235454381e-09,4,63,15,4,0
+scgenept_mmd,5,24h_vs_ctrl,NPC_like,Interferon and PD-L1,Interferon and PD-L1,-1.2618235178951664e-08,4,63,15,0,4
+scgenept_mmd,5,24h_vs_ctrl,NPC_like,Interferon and PD-L1,MES and AP-1,-1.7487219450273983e-09,4,63,15,0,4
+scgenept_mmd,5,24h_vs_ctrl,NPC_like,Interferon and PD-L1,NPC markers,-1.0568754582607198e-07,4,63,15,0,4
+scgenept_mmd,5,24h_vs_ctrl,NPC_like,MES and AP-1,Cell cycle,2.0784154397546217e-09,4,63,15,4,0
+scgenept_mmd,5,24h_vs_ctrl,NPC_like,MES and AP-1,Interferon and PD-L1,-1.437342173060685e-08,4,63,15,0,4
+scgenept_mmd,5,24h_vs_ctrl,NPC_like,MES and AP-1,MES and AP-1,-1.3893712846879678e-09,4,63,15,0,4
+scgenept_mmd,5,24h_vs_ctrl,NPC_like,MES and AP-1,NPC markers,-1.053500771064364e-07,4,63,15,0,4
+scgenept_mmd,5,24h_vs_ctrl,NPC_like,NPC markers,Cell cycle,1.7656075490535272e-09,4,63,15,4,0
+scgenept_mmd,5,24h_vs_ctrl,NPC_like,NPC markers,Interferon and PD-L1,-1.4182620189373552e-08,4,63,15,0,4
+scgenept_mmd,5,24h_vs_ctrl,NPC_like,NPC markers,MES and AP-1,-1.8203195617516599e-09,4,63,15,0,4
+scgenept_mmd,5,24h_vs_ctrl,NPC_like,NPC markers,NPC markers,-1.0546307827041801e-07,4,63,15,0,4
+scgenept_mmd,5,24h_vs_ctrl,OPC_like,Cell cycle,Cell cycle,3.5196023040473534e-09,4,21,3,4,0
+scgenept_mmd,5,24h_vs_ctrl,OPC_like,Cell cycle,Interferon and PD-L1,8.111170846092362e-09,4,21,3,1,3
+scgenept_mmd,5,24h_vs_ctrl,OPC_like,Cell cycle,MES and AP-1,-7.804422663681974e-10,4,21,3,1,3
+scgenept_mmd,5,24h_vs_ctrl,OPC_like,Cell cycle,NPC markers,-9.599716221941891e-08,4,21,3,0,4
+scgenept_mmd,5,24h_vs_ctrl,OPC_like,Interferon and PD-L1,Cell cycle,3.4385870539832553e-09,4,21,3,4,0
+scgenept_mmd,5,24h_vs_ctrl,OPC_like,Interferon and PD-L1,Interferon and PD-L1,1.0217569679227267e-08,4,21,3,1,3
+scgenept_mmd,5,24h_vs_ctrl,OPC_like,Interferon and PD-L1,MES and AP-1,-1.2482010980363611e-09,4,21,3,1,3
+scgenept_mmd,5,24h_vs_ctrl,OPC_like,Interferon and PD-L1,NPC markers,-9.707247095036564e-08,4,21,3,0,4
+scgenept_mmd,5,24h_vs_ctrl,OPC_like,MES and AP-1,Cell cycle,3.6894007016119446e-09,4,21,3,4,0
+scgenept_mmd,5,24h_vs_ctrl,OPC_like,MES and AP-1,Interferon and PD-L1,7.951982572418359e-09,4,21,3,1,3
+scgenept_mmd,5,24h_vs_ctrl,OPC_like,MES and AP-1,MES and AP-1,-8.208510537954793e-10,4,21,3,1,3
+scgenept_mmd,5,24h_vs_ctrl,OPC_like,MES and AP-1,NPC markers,-9.616121410260804e-08,4,21,3,0,4
+scgenept_mmd,5,24h_vs_ctrl,OPC_like,NPC markers,Cell cycle,3.3297972157342315e-09,4,21,3,4,0
+scgenept_mmd,5,24h_vs_ctrl,OPC_like,NPC markers,Interferon and PD-L1,8.49087433696383e-09,4,21,3,1,3
+scgenept_mmd,5,24h_vs_ctrl,OPC_like,NPC markers,MES and AP-1,-1.169466967709809e-09,4,21,3,1,3
+scgenept_mmd,5,24h_vs_ctrl,OPC_like,NPC markers,NPC markers,-9.803111744588477e-08,4,21,3,0,4
+scgenept_mmd,5,24h_vs_ctrl,all,Cell cycle,Cell cycle,3.220203159681745e-09,4,128,32,4,0
+scgenept_mmd,5,24h_vs_ctrl,all,Cell cycle,Interferon and PD-L1,-1.1752907480566678e-08,4,128,32,0,4
+scgenept_mmd,5,24h_vs_ctrl,all,Cell cycle,MES and AP-1,-1.187238085620379e-09,4,128,32,0,4
+scgenept_mmd,5,24h_vs_ctrl,all,Cell cycle,NPC markers,-1.0579951315037307e-07,4,128,32,0,4
+scgenept_mmd,5,24h_vs_ctrl,all,Interferon and PD-L1,Cell cycle,3.0030541386949494e-09,4,128,32,4,0
+scgenept_mmd,5,24h_vs_ctrl,all,Interferon and PD-L1,Interferon and PD-L1,-1.0682251305738077e-08,4,128,32,1,3
+scgenept_mmd,5,24h_vs_ctrl,all,Interferon and PD-L1,MES and AP-1,-1.5797315677801294e-09,4,128,32,0,4
+scgenept_mmd,5,24h_vs_ctrl,all,Interferon and PD-L1,NPC markers,-1.0727299226687138e-07,4,128,32,0,4
+scgenept_mmd,5,24h_vs_ctrl,all,MES and AP-1,Cell cycle,3.3433236734659033e-09,4,128,32,4,0
+scgenept_mmd,5,24h_vs_ctrl,all,MES and AP-1,Interferon and PD-L1,-1.1591608284344801e-08,4,128,32,0,4
+scgenept_mmd,5,24h_vs_ctrl,all,MES and AP-1,MES and AP-1,-1.2541184757353108e-09,4,128,32,0,4
+scgenept_mmd,5,24h_vs_ctrl,all,MES and AP-1,NPC markers,-1.0633726965636471e-07,4,128,32,0,4
+scgenept_mmd,5,24h_vs_ctrl,all,NPC markers,Cell cycle,2.9514618526960135e-09,4,128,32,4,0
+scgenept_mmd,5,24h_vs_ctrl,all,NPC markers,Interferon and PD-L1,-1.2191158804686353e-08,4,128,32,0,4
+scgenept_mmd,5,24h_vs_ctrl,all,NPC markers,MES and AP-1,-1.8345936991792655e-09,4,128,32,0,4
+scgenept_mmd,5,24h_vs_ctrl,all,NPC markers,NPC markers,-1.0685138640553761e-07,4,128,32,0,4
+scgenept_mmd,11,1week_vs_24h,AC_like,Cell cycle,Cell cycle,4.777679095013809e-06,4,18,3,4,0
+scgenept_mmd,11,1week_vs_24h,AC_like,Cell cycle,Interferon and PD-L1,-5.8477848341453864e-08,4,18,3,0,4
+scgenept_mmd,11,1week_vs_24h,AC_like,Cell cycle,MES and AP-1,-1.0140514064005401e-06,4,18,3,0,4
+scgenept_mmd,11,1week_vs_24h,AC_like,Cell cycle,NPC markers,-2.1955267826001548e-07,4,18,3,0,4
+scgenept_mmd,11,1week_vs_24h,AC_like,Interferon and PD-L1,Cell cycle,4.859633264686636e-06,4,18,3,4,0
+scgenept_mmd,11,1week_vs_24h,AC_like,Interferon and PD-L1,Interferon and PD-L1,-7.281463632047291e-08,4,18,3,0,4
+scgenept_mmd,11,1week_vs_24h,AC_like,Interferon and PD-L1,MES and AP-1,-1.2257176251750934e-06,4,18,3,0,4
+scgenept_mmd,11,1week_vs_24h,AC_like,Interferon and PD-L1,NPC markers,-2.667727869720693e-07,4,18,3,0,4
+scgenept_mmd,11,1week_vs_24h,AC_like,MES and AP-1,Cell cycle,4.8210509078217e-06,4,18,3,4,0
+scgenept_mmd,11,1week_vs_24h,AC_like,MES and AP-1,Interferon and PD-L1,-5.970615801764723e-08,4,18,3,0,4
+scgenept_mmd,11,1week_vs_24h,AC_like,MES and AP-1,MES and AP-1,-1.0273867303567386e-06,4,18,3,0,4
+scgenept_mmd,11,1week_vs_24h,AC_like,MES and AP-1,NPC markers,-2.2321936299363188e-07,4,18,3,0,4
+scgenept_mmd,11,1week_vs_24h,AC_like,NPC markers,Cell cycle,4.849577749155287e-06,4,18,3,4,0
+scgenept_mmd,11,1week_vs_24h,AC_like,NPC markers,Interferon and PD-L1,-6.72218614106157e-08,4,18,3,0,4
+scgenept_mmd,11,1week_vs_24h,AC_like,NPC markers,MES and AP-1,-1.1539190154508105e-06,4,18,3,0,4
+scgenept_mmd,11,1week_vs_24h,AC_like,NPC markers,NPC markers,-2.870122699505373e-07,4,18,3,0,4
+scgenept_mmd,11,1week_vs_24h,MES_like,Cell cycle,Cell cycle,5.671250088804906e-06,3,24,6,3,0
+scgenept_mmd,11,1week_vs_24h,MES_like,Cell cycle,Interferon and PD-L1,-6.234691933097262e-08,3,24,6,0,3
+scgenept_mmd,11,1week_vs_24h,MES_like,Cell cycle,MES and AP-1,-9.282020793458893e-07,3,24,6,1,2
+scgenept_mmd,11,1week_vs_24h,MES_like,Cell cycle,NPC markers,-1.875391480628726e-07,3,24,6,0,3
+scgenept_mmd,11,1week_vs_24h,MES_like,Interferon and PD-L1,Cell cycle,5.77069795326679e-06,3,24,6,3,0
+scgenept_mmd,11,1week_vs_24h,MES_like,Interferon and PD-L1,Interferon and PD-L1,-7.784616803026742e-08,3,24,6,0,3
+scgenept_mmd,11,1week_vs_24h,MES_like,Interferon and PD-L1,MES and AP-1,-1.1622046637664123e-06,3,24,6,0,3
+scgenept_mmd,11,1week_vs_24h,MES_like,Interferon and PD-L1,NPC markers,-2.3115732498505778e-07,3,24,6,0,3
+scgenept_mmd,11,1week_vs_24h,MES_like,MES and AP-1,Cell cycle,5.717059063196454e-06,3,24,6,3,0
+scgenept_mmd,11,1week_vs_24h,MES_like,MES and AP-1,Interferon and PD-L1,-6.362305763711144e-08,3,24,6,0,3
+scgenept_mmd,11,1week_vs_24h,MES_like,MES and AP-1,MES and AP-1,-9.56185087848856e-07,3,24,6,1,2
+scgenept_mmd,11,1week_vs_24h,MES_like,MES and AP-1,NPC markers,-1.9242013138409675e-07,3,24,6,0,3
+scgenept_mmd,11,1week_vs_24h,MES_like,NPC markers,Cell cycle,5.74895708875071e-06,3,24,6,3,0
+scgenept_mmd,11,1week_vs_24h,MES_like,NPC markers,Interferon and PD-L1,-7.229270811611362e-08,3,24,6,0,3
+scgenept_mmd,11,1week_vs_24h,MES_like,NPC markers,MES and AP-1,-1.1016125659087568e-06,3,24,6,0,3
+scgenept_mmd,11,1week_vs_24h,MES_like,NPC markers,NPC markers,-2.515104948012474e-07,3,24,6,0,3
+scgenept_mmd,11,1week_vs_24h,NPC_like,Cell cycle,Cell cycle,5.238693347564549e-06,4,63,15,4,0
+scgenept_mmd,11,1week_vs_24h,NPC_like,Cell cycle,Interferon and PD-L1,-8.665056405732231e-08,4,63,15,0,4
+scgenept_mmd,11,1week_vs_24h,NPC_like,Cell cycle,MES and AP-1,-8.118473573404117e-07,4,63,15,0,4
+scgenept_mmd,11,1week_vs_24h,NPC_like,Cell cycle,NPC markers,-1.3426307710062702e-07,4,63,15,0,4
+scgenept_mmd,11,1week_vs_24h,NPC_like,Interferon and PD-L1,Cell cycle,5.3769695114169735e-06,4,63,15,4,0
+scgenept_mmd,11,1week_vs_24h,NPC_like,Interferon and PD-L1,Interferon and PD-L1,-1.057368823609295e-07,4,63,15,0,4
+scgenept_mmd,11,1week_vs_24h,NPC_like,Interferon and PD-L1,MES and AP-1,-9.954825372915366e-07,4,63,15,0,4
+scgenept_mmd,11,1week_vs_24h,NPC_like,Interferon and PD-L1,NPC markers,-1.6090995735851268e-07,4,63,15,0,4
+scgenept_mmd,11,1week_vs_24h,NPC_like,MES and AP-1,Cell cycle,5.284870780997153e-06,4,63,15,4,0
+scgenept_mmd,11,1week_vs_24h,NPC_like,MES and AP-1,Interferon and PD-L1,-8.672293994038684e-08,4,63,15,0,4
+scgenept_mmd,11,1week_vs_24h,NPC_like,MES and AP-1,MES and AP-1,-8.031806260078156e-07,4,63,15,0,4
+scgenept_mmd,11,1week_vs_24h,NPC_like,MES and AP-1,NPC markers,-1.34755447689372e-07,4,63,15,0,4
+scgenept_mmd,11,1week_vs_24h,NPC_like,NPC markers,Cell cycle,5.350615651877888e-06,4,63,15,4,0
+scgenept_mmd,11,1week_vs_24h,NPC_like,NPC markers,Interferon and PD-L1,-9.951209634095903e-08,4,63,15,0,4
+scgenept_mmd,11,1week_vs_24h,NPC_like,NPC markers,MES and AP-1,-9.595679557605763e-07,4,63,15,0,4
+scgenept_mmd,11,1week_vs_24h,NPC_like,NPC markers,NPC markers,-1.7735529311835307e-07,4,63,15,0,4
+scgenept_mmd,11,1week_vs_24h,OPC_like,Cell cycle,Cell cycle,2.298108910281371e-06,4,21,3,3,1
+scgenept_mmd,11,1week_vs_24h,OPC_like,Cell cycle,Interferon and PD-L1,-9.124225108791963e-08,4,21,3,0,4
+scgenept_mmd,11,1week_vs_24h,OPC_like,Cell cycle,MES and AP-1,-1.6773834801142584e-06,4,21,3,0,4
+scgenept_mmd,11,1week_vs_24h,OPC_like,Cell cycle,NPC markers,-1.7695922238658568e-07,4,21,3,0,4
+scgenept_mmd,11,1week_vs_24h,OPC_like,Interferon and PD-L1,Cell cycle,2.3047102502005146e-06,4,21,3,3,1
+scgenept_mmd,11,1week_vs_24h,OPC_like,Interferon and PD-L1,Interferon and PD-L1,-1.114885677111488e-07,4,21,3,0,4
+scgenept_mmd,11,1week_vs_24h,OPC_like,Interferon and PD-L1,MES and AP-1,-1.9120666081562376e-06,4,21,3,0,4
+scgenept_mmd,11,1week_vs_24h,OPC_like,Interferon and PD-L1,NPC markers,-2.1145013917589497e-07,4,21,3,0,4
+scgenept_mmd,11,1week_vs_24h,OPC_like,MES and AP-1,Cell cycle,2.324449837942666e-06,4,21,3,3,1
+scgenept_mmd,11,1week_vs_24h,OPC_like,MES and AP-1,Interferon and PD-L1,-9.148254065394212e-08,4,21,3,0,4
+scgenept_mmd,11,1week_vs_24h,OPC_like,MES and AP-1,MES and AP-1,-1.6856657936159536e-06,4,21,3,0,4
+scgenept_mmd,11,1week_vs_24h,OPC_like,MES and AP-1,NPC markers,-1.7787741057873066e-07,4,21,3,0,4
+scgenept_mmd,11,1week_vs_24h,OPC_like,NPC markers,Cell cycle,2.3113393012863526e-06,4,21,3,3,1
+scgenept_mmd,11,1week_vs_24h,OPC_like,NPC markers,Interferon and PD-L1,-1.0386982829402315e-07,4,21,3,0,4
+scgenept_mmd,11,1week_vs_24h,OPC_like,NPC markers,MES and AP-1,-1.8492075923859375e-06,4,21,3,0,4
+scgenept_mmd,11,1week_vs_24h,OPC_like,NPC markers,NPC markers,-2.3043055463745077e-07,4,21,3,0,4
+scgenept_mmd,11,1week_vs_24h,all,Cell cycle,Cell cycle,4.869877898272534e-06,4,128,32,4,0
+scgenept_mmd,11,1week_vs_24h,all,Cell cycle,Interferon and PD-L1,-7.71543557931409e-08,4,128,32,0,4
+scgenept_mmd,11,1week_vs_24h,all,Cell cycle,MES and AP-1,-9.353824310665004e-07,4,128,32,0,4
+scgenept_mmd,11,1week_vs_24h,all,Cell cycle,NPC markers,-1.60642294133595e-07,4,128,32,0,4
+scgenept_mmd,11,1week_vs_24h,all,Interferon and PD-L1,Cell cycle,4.975888202807255e-06,4,128,32,4,0
+scgenept_mmd,11,1week_vs_24h,all,Interferon and PD-L1,Interferon and PD-L1,-9.466073080943715e-08,4,128,32,0,4
+scgenept_mmd,11,1week_vs_24h,all,Interferon and PD-L1,MES and AP-1,-1.1354202911206812e-06,4,128,32,0,4
+scgenept_mmd,11,1week_vs_24h,all,Interferon and PD-L1,NPC markers,-1.941248939374418e-07,4,128,32,0,4
+scgenept_mmd,11,1week_vs_24h,all,MES and AP-1,Cell cycle,4.913369821224478e-06,4,128,32,4,0
+scgenept_mmd,11,1week_vs_24h,all,MES and AP-1,Interferon and PD-L1,-7.76247404132846e-08,4,128,32,0,4
+scgenept_mmd,11,1week_vs_24h,all,MES and AP-1,MES and AP-1,-9.384985304450311e-07,4,128,32,0,4
+scgenept_mmd,11,1week_vs_24h,all,MES and AP-1,NPC markers,-1.6239837208331664e-07,4,128,32,0,4
+scgenept_mmd,11,1week_vs_24h,all,NPC markers,Cell cycle,4.956033080816269e-06,4,128,32,4,0
+scgenept_mmd,11,1week_vs_24h,all,NPC markers,Interferon and PD-L1,-8.862483902305485e-08,4,128,32,0,4
+scgenept_mmd,11,1week_vs_24h,all,NPC markers,MES and AP-1,-1.087917794961868e-06,4,128,32,0,4
+scgenept_mmd,11,1week_vs_24h,all,NPC markers,NPC markers,-2.121679649746966e-07,4,128,32,0,4
+scgenept_mmd,11,1week_vs_ctrl,AC_like,Cell cycle,Cell cycle,4.777828223723191e-06,4,18,3,4,0
+scgenept_mmd,11,1week_vs_ctrl,AC_like,Cell cycle,Interferon and PD-L1,-5.8470077224370704e-08,4,18,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,AC_like,Cell cycle,MES and AP-1,-1.0138837467366102e-06,4,18,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,AC_like,Cell cycle,NPC markers,-2.1951169060230316e-07,4,18,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,AC_like,Interferon and PD-L1,Cell cycle,4.8598016348933015e-06,4,18,3,4,0
+scgenept_mmd,11,1week_vs_ctrl,AC_like,Interferon and PD-L1,Interferon and PD-L1,-7.2804397177606e-08,4,18,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,AC_like,Interferon and PD-L1,MES and AP-1,-1.2255292176632793e-06,4,18,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,AC_like,Interferon and PD-L1,NPC markers,-2.66725173503346e-07,4,18,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,AC_like,MES and AP-1,Cell cycle,4.82119912703638e-06,4,18,3,4,0
+scgenept_mmd,11,1week_vs_ctrl,AC_like,MES and AP-1,Interferon and PD-L1,-5.969806815553369e-08,4,18,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,AC_like,MES and AP-1,MES and AP-1,-1.0272261050658926e-06,4,18,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,AC_like,MES and AP-1,NPC markers,-2.231794589135916e-07,4,18,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,AC_like,NPC markers,Cell cycle,4.8497266789127025e-06,4,18,3,4,0
+scgenept_mmd,11,1week_vs_ctrl,AC_like,NPC markers,Interferon and PD-L1,-6.721216494476323e-08,4,18,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,AC_like,NPC markers,MES and AP-1,-1.153756571170561e-06,4,18,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,AC_like,NPC markers,NPC markers,-2.8696317855292364e-07,4,18,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,MES_like,Cell cycle,Cell cycle,5.67145480090403e-06,3,24,6,3,0
+scgenept_mmd,11,1week_vs_ctrl,MES_like,Cell cycle,Interferon and PD-L1,-6.233862374453263e-08,3,24,6,0,3
+scgenept_mmd,11,1week_vs_ctrl,MES_like,Cell cycle,MES and AP-1,-9.280138897338475e-07,3,24,6,1,2
+scgenept_mmd,11,1week_vs_ctrl,MES_like,Cell cycle,NPC markers,-1.8749736341305834e-07,3,24,6,0,3
+scgenept_mmd,11,1week_vs_ctrl,MES_like,Interferon and PD-L1,Cell cycle,5.770931693405146e-06,3,24,6,3,0
+scgenept_mmd,11,1week_vs_ctrl,MES_like,Interferon and PD-L1,Interferon and PD-L1,-7.783563304997189e-08,3,24,6,0,3
+scgenept_mmd,11,1week_vs_ctrl,MES_like,Interferon and PD-L1,MES and AP-1,-1.1620143520000663e-06,3,24,6,0,3
+scgenept_mmd,11,1week_vs_ctrl,MES_like,Interferon and PD-L1,NPC markers,-2.311083022732419e-07,3,24,6,0,3
+scgenept_mmd,11,1week_vs_ctrl,MES_like,MES and AP-1,Cell cycle,5.717268398560312e-06,3,24,6,3,0
+scgenept_mmd,11,1week_vs_ctrl,MES_like,MES and AP-1,Interferon and PD-L1,-6.361484257884817e-08,3,24,6,0,3
+scgenept_mmd,11,1week_vs_ctrl,MES_like,MES and AP-1,MES and AP-1,-9.560136291497656e-07,3,24,6,1,2
+scgenept_mmd,11,1week_vs_ctrl,MES_like,MES and AP-1,NPC markers,-1.9237895780103523e-07,3,24,6,0,3
+scgenept_mmd,11,1week_vs_ctrl,MES_like,NPC markers,Cell cycle,5.749180900238571e-06,3,24,6,3,0
+scgenept_mmd,11,1week_vs_ctrl,MES_like,NPC markers,Interferon and PD-L1,-7.228325434501433e-08,3,24,6,0,3
+scgenept_mmd,11,1week_vs_ctrl,MES_like,NPC markers,MES and AP-1,-1.1014224246726674e-06,3,24,6,0,3
+scgenept_mmd,11,1week_vs_ctrl,MES_like,NPC markers,NPC markers,-2.514600320561537e-07,3,24,6,0,3
+scgenept_mmd,11,1week_vs_ctrl,NPC_like,Cell cycle,Cell cycle,5.238795893092174e-06,4,63,15,4,0
+scgenept_mmd,11,1week_vs_ctrl,NPC_like,Cell cycle,Interferon and PD-L1,-8.664253314805137e-08,4,63,15,0,4
+scgenept_mmd,11,1week_vs_ctrl,NPC_like,Cell cycle,MES and AP-1,-8.117109899785646e-07,4,63,15,0,4
+scgenept_mmd,11,1week_vs_ctrl,NPC_like,Cell cycle,NPC markers,-1.34240712768019e-07,4,63,15,0,4
+scgenept_mmd,11,1week_vs_ctrl,NPC_like,Interferon and PD-L1,Cell cycle,5.377088086788717e-06,4,63,15,4,0
+scgenept_mmd,11,1week_vs_ctrl,NPC_like,Interferon and PD-L1,Interferon and PD-L1,-1.0572722430879368e-07,4,63,15,0,4
+scgenept_mmd,11,1week_vs_ctrl,NPC_like,Interferon and PD-L1,MES and AP-1,-9.953322148703592e-07,4,63,15,0,4
+scgenept_mmd,11,1week_vs_ctrl,NPC_like,Interferon and PD-L1,NPC markers,-1.608828501531434e-07,4,63,15,0,4
+scgenept_mmd,11,1week_vs_ctrl,NPC_like,MES and AP-1,Cell cycle,5.284979238240339e-06,4,63,15,4,0
+scgenept_mmd,11,1week_vs_ctrl,NPC_like,MES and AP-1,Interferon and PD-L1,-8.671517193192813e-08,4,63,15,0,4
+scgenept_mmd,11,1week_vs_ctrl,NPC_like,MES and AP-1,MES and AP-1,-8.030434202055403e-07,4,63,15,0,4
+scgenept_mmd,11,1week_vs_ctrl,NPC_like,MES and AP-1,NPC markers,-1.3473241722294915e-07,4,63,15,0,4
+scgenept_mmd,11,1week_vs_ctrl,NPC_like,NPC markers,Cell cycle,5.350729850306379e-06,4,63,15,4,0
+scgenept_mmd,11,1week_vs_ctrl,NPC_like,NPC markers,Interferon and PD-L1,-9.950360890798039e-08,4,63,15,0,4
+scgenept_mmd,11,1week_vs_ctrl,NPC_like,NPC markers,MES and AP-1,-9.594310768079595e-07,4,63,15,0,4
+scgenept_mmd,11,1week_vs_ctrl,NPC_like,NPC markers,NPC markers,-1.7732781287804755e-07,4,63,15,0,4
+scgenept_mmd,11,1week_vs_ctrl,OPC_like,Cell cycle,Cell cycle,2.2982448797392863e-06,4,21,3,3,1
+scgenept_mmd,11,1week_vs_ctrl,OPC_like,Cell cycle,Interferon and PD-L1,-9.123234789853997e-08,4,21,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,OPC_like,Cell cycle,MES and AP-1,-1.67730256350751e-06,4,21,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,OPC_like,Cell cycle,NPC markers,-1.7692565634774837e-07,4,21,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,OPC_like,Interferon and PD-L1,Cell cycle,2.304862874780156e-06,4,21,3,3,1
+scgenept_mmd,11,1week_vs_ctrl,OPC_like,Interferon and PD-L1,Interferon and PD-L1,-1.1147709244596626e-07,4,21,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,OPC_like,Interferon and PD-L1,MES and AP-1,-1.9119726459848607e-06,4,21,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,OPC_like,Interferon and PD-L1,NPC markers,-2.114111481432701e-07,4,21,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,OPC_like,MES and AP-1,Cell cycle,2.3245821410000644e-06,4,21,3,3,1
+scgenept_mmd,11,1week_vs_ctrl,OPC_like,MES and AP-1,Interferon and PD-L1,-9.14730122758556e-08,4,21,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,OPC_like,MES and AP-1,MES and AP-1,-1.6855785389680022e-06,4,21,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,OPC_like,MES and AP-1,NPC markers,-1.778441180988466e-07,4,21,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,OPC_like,NPC markers,Cell cycle,2.311482177219659e-06,4,21,3,3,1
+scgenept_mmd,11,1week_vs_ctrl,OPC_like,NPC markers,Interferon and PD-L1,-1.0385956805691876e-07,4,21,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,OPC_like,NPC markers,MES and AP-1,-1.8491165860723413e-06,4,21,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,OPC_like,NPC markers,NPC markers,-2.3039090635279535e-07,4,21,3,0,4
+scgenept_mmd,11,1week_vs_ctrl,all,Cell cycle,Cell cycle,4.870015118285664e-06,4,128,32,4,0
+scgenept_mmd,11,1week_vs_ctrl,all,Cell cycle,Interferon and PD-L1,-7.714579375317498e-08,4,128,32,0,4
+scgenept_mmd,11,1week_vs_ctrl,all,Cell cycle,MES and AP-1,-9.352367413839602e-07,4,128,32,0,4
+scgenept_mmd,11,1week_vs_ctrl,all,Cell cycle,NPC markers,-1.606115915819828e-07,4,128,32,0,4
+scgenept_mmd,11,1week_vs_ctrl,all,Interferon and PD-L1,Cell cycle,4.976044806426216e-06,4,128,32,4,0
+scgenept_mmd,11,1week_vs_ctrl,all,Interferon and PD-L1,Interferon and PD-L1,-9.465031247657409e-08,4,128,32,0,4
+scgenept_mmd,11,1week_vs_ctrl,all,Interferon and PD-L1,MES and AP-1,-1.1352620390425727e-06,4,128,32,0,4
+scgenept_mmd,11,1week_vs_ctrl,all,Interferon and PD-L1,NPC markers,-1.9408840756796053e-07,4,128,32,0,4
+scgenept_mmd,11,1week_vs_ctrl,all,MES and AP-1,Cell cycle,4.9135101107822265e-06,4,128,32,4,0
+scgenept_mmd,11,1week_vs_ctrl,all,MES and AP-1,Interferon and PD-L1,-7.761635423264579e-08,4,128,32,0,4
+scgenept_mmd,11,1week_vs_ctrl,all,MES and AP-1,MES and AP-1,-9.38355427138049e-07,4,128,32,0,4
+scgenept_mmd,11,1week_vs_ctrl,all,MES and AP-1,NPC markers,-1.623674776851658e-07,4,128,32,0,4
+scgenept_mmd,11,1week_vs_ctrl,all,NPC markers,Cell cycle,4.956180532644794e-06,4,128,32,4,0
+scgenept_mmd,11,1week_vs_ctrl,all,NPC markers,Interferon and PD-L1,-8.86154865042954e-08,4,128,32,0,4
+scgenept_mmd,11,1week_vs_ctrl,all,NPC markers,MES and AP-1,-1.0877704568201807e-06,4,128,32,0,4
+scgenept_mmd,11,1week_vs_ctrl,all,NPC markers,NPC markers,-2.1213065082292817e-07,4,128,32,0,4
+scgenept_mmd,11,24h_vs_ctrl,AC_like,Cell cycle,Cell cycle,1.4923333575833642e-10,4,18,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,AC_like,Cell cycle,Interferon and PD-L1,7.776715930290015e-12,4,18,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,AC_like,Cell cycle,MES and AP-1,1.6773609064213432e-10,4,18,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,AC_like,Cell cycle,NPC markers,4.099355924158665e-11,4,18,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,AC_like,Interferon and PD-L1,Cell cycle,1.682969527627698e-10,4,18,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,AC_like,Interferon and PD-L1,Interferon and PD-L1,1.023856458057422e-11,4,18,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,AC_like,Interferon and PD-L1,MES and AP-1,1.8841914486977807e-10,4,18,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,AC_like,Interferon and PD-L1,NPC markers,4.7633074568009803e-11,4,18,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,AC_like,MES and AP-1,Cell cycle,1.4848260815325531e-10,4,18,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,AC_like,MES and AP-1,Interferon and PD-L1,8.084965477054423e-12,4,18,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,AC_like,MES and AP-1,MES and AP-1,1.607011477014475e-10,4,18,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,AC_like,MES and AP-1,NPC markers,3.991132814865072e-11,4,18,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,AC_like,NPC markers,Cell cycle,1.488655847897702e-10,4,18,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,AC_like,NPC markers,Interferon and PD-L1,9.697611556011912e-12,4,18,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,AC_like,NPC markers,MES and AP-1,1.624281811482553e-10,4,18,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,AC_like,NPC markers,NPC markers,4.9073700832125144e-11,4,18,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,MES_like,Cell cycle,Cell cycle,2.0467808466613965e-10,3,24,6,3,0
+scgenept_mmd,11,24h_vs_ctrl,MES_like,Cell cycle,Interferon and PD-L1,8.29910084520121e-12,3,24,6,3,0
+scgenept_mmd,11,24h_vs_ctrl,MES_like,Cell cycle,MES and AP-1,1.881064910317735e-10,3,24,6,3,0
+scgenept_mmd,11,24h_vs_ctrl,MES_like,Cell cycle,NPC markers,4.1778186812835294e-11,3,24,6,3,0
+scgenept_mmd,11,24h_vs_ctrl,MES_like,Interferon and PD-L1,Cell cycle,2.3387625169846155e-10,3,24,6,3,0
+scgenept_mmd,11,24h_vs_ctrl,MES_like,Interferon and PD-L1,Interferon and PD-L1,1.0538493544256141e-11,3,24,6,3,0
+scgenept_mmd,11,24h_vs_ctrl,MES_like,Interferon and PD-L1,MES and AP-1,1.9018518704339016e-10,3,24,6,3,0
+scgenept_mmd,11,24h_vs_ctrl,MES_like,Interferon and PD-L1,NPC markers,4.9010352489350005e-11,3,24,6,3,0
+scgenept_mmd,11,24h_vs_ctrl,MES_like,MES and AP-1,Cell cycle,2.09067966642588e-10,3,24,6,3,0
+scgenept_mmd,11,24h_vs_ctrl,MES_like,MES and AP-1,Interferon and PD-L1,8.21702543970145e-12,3,24,6,3,0
+scgenept_mmd,11,24h_vs_ctrl,MES_like,MES and AP-1,MES and AP-1,1.714566821853225e-10,3,24,6,3,0
+scgenept_mmd,11,24h_vs_ctrl,MES_like,MES and AP-1,NPC markers,4.11564046731705e-11,3,24,6,3,0
+scgenept_mmd,11,24h_vs_ctrl,MES_like,NPC markers,Cell cycle,2.2390130490398027e-10,3,24,6,3,0
+scgenept_mmd,11,24h_vs_ctrl,MES_like,NPC markers,Interferon and PD-L1,9.450617516569096e-12,3,24,6,3,0
+scgenept_mmd,11,24h_vs_ctrl,MES_like,NPC markers,MES and AP-1,1.9009424358692092e-10,3,24,6,3,0
+scgenept_mmd,11,24h_vs_ctrl,MES_like,NPC markers,NPC markers,5.0469239898376366e-11,3,24,6,3,0
+scgenept_mmd,11,24h_vs_ctrl,NPC_like,Cell cycle,Cell cycle,1.0277819220694261e-10,4,63,15,4,0
+scgenept_mmd,11,24h_vs_ctrl,NPC_like,Cell cycle,Interferon and PD-L1,8.03327955371802e-12,4,63,15,4,0
+scgenept_mmd,11,24h_vs_ctrl,NPC_like,Cell cycle,MES and AP-1,1.363930426934168e-10,4,63,15,4,0
+scgenept_mmd,11,24h_vs_ctrl,NPC_like,Cell cycle,NPC markers,2.2360658463727034e-11,4,63,15,4,0
+scgenept_mmd,11,24h_vs_ctrl,NPC_like,Interferon and PD-L1,Cell cycle,1.1856534677667785e-10,4,63,15,4,0
+scgenept_mmd,11,24h_vs_ctrl,NPC_like,Interferon and PD-L1,Interferon and PD-L1,9.662094692039491e-12,4,63,15,4,0
+scgenept_mmd,11,24h_vs_ctrl,NPC_like,Interferon and PD-L1,MES and AP-1,1.503329787044816e-10,4,63,15,4,0
+scgenept_mmd,11,24h_vs_ctrl,NPC_like,Interferon and PD-L1,NPC markers,2.7107260446718184e-11,4,63,15,4,0
+scgenept_mmd,11,24h_vs_ctrl,NPC_like,MES and AP-1,Cell cycle,1.0847308641592779e-10,4,63,15,4,0
+scgenept_mmd,11,24h_vs_ctrl,NPC_like,MES and AP-1,Interferon and PD-L1,7.770302738914492e-12,4,63,15,4,0
+scgenept_mmd,11,24h_vs_ctrl,NPC_like,MES and AP-1,MES and AP-1,1.3729041341281611e-10,4,63,15,4,0
+scgenept_mmd,11,24h_vs_ctrl,NPC_like,MES and AP-1,NPC markers,2.3023020989665355e-11,4,63,15,4,0
+scgenept_mmd,11,24h_vs_ctrl,NPC_like,NPC markers,Cell cycle,1.1420479145707318e-10,4,63,15,4,0
+scgenept_mmd,11,24h_vs_ctrl,NPC_like,NPC markers,Interferon and PD-L1,8.490899389840267e-12,4,63,15,4,0
+scgenept_mmd,11,24h_vs_ctrl,NPC_like,NPC markers,MES and AP-1,1.3693537276315837e-10,4,63,15,4,0
+scgenept_mmd,11,24h_vs_ctrl,NPC_like,NPC markers,NPC markers,2.7474708706037854e-11,4,63,15,4,0
+scgenept_mmd,11,24h_vs_ctrl,OPC_like,Cell cycle,Cell cycle,1.3604392005289734e-10,4,21,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,OPC_like,Cell cycle,Interferon and PD-L1,9.901828055408624e-12,4,21,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,OPC_like,Cell cycle,MES and AP-1,8.08995534408094e-11,4,21,3,3,1
+scgenept_mmd,11,24h_vs_ctrl,OPC_like,Cell cycle,NPC markers,3.357297773121104e-11,4,21,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,OPC_like,Interferon and PD-L1,Cell cycle,1.5266064454233508e-10,4,21,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,OPC_like,Interferon and PD-L1,Interferon and PD-L1,1.14773953145339e-11,4,21,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,OPC_like,Interferon and PD-L1,MES and AP-1,9.398184140640975e-11,4,21,3,3,1
+scgenept_mmd,11,24h_vs_ctrl,OPC_like,Interferon and PD-L1,NPC markers,3.8995668673325046e-11,4,21,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,OPC_like,MES and AP-1,Cell cycle,1.3245494067878893e-10,4,21,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,OPC_like,MES and AP-1,Interferon and PD-L1,9.52982397856017e-12,4,21,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,OPC_like,MES and AP-1,MES and AP-1,8.721354888274745e-11,4,21,3,3,1
+scgenept_mmd,11,24h_vs_ctrl,OPC_like,MES and AP-1,NPC markers,3.329408667165912e-11,4,21,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,OPC_like,NPC markers,Cell cycle,1.429614916031996e-10,4,21,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,OPC_like,NPC markers,Interferon and PD-L1,1.0261683592704268e-11,4,21,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,OPC_like,NPC markers,MES and AP-1,9.107400044620212e-11,4,21,3,3,1
+scgenept_mmd,11,24h_vs_ctrl,OPC_like,NPC markers,NPC markers,3.96439387394254e-11,4,21,3,4,0
+scgenept_mmd,11,24h_vs_ctrl,all,Cell cycle,Cell cycle,1.3711034217711582e-10,4,128,32,4,0
+scgenept_mmd,11,24h_vs_ctrl,all,Cell cycle,Interferon and PD-L1,8.55653460411776e-12,4,128,32,4,0
+scgenept_mmd,11,24h_vs_ctrl,all,Cell cycle,MES and AP-1,1.4561181947703172e-10,4,128,32,4,0
+scgenept_mmd,11,24h_vs_ctrl,all,Cell cycle,NPC markers,3.0722779355285557e-11,4,128,32,4,0
+scgenept_mmd,11,24h_vs_ctrl,all,Interferon and PD-L1,Cell cycle,1.5676996506508445e-10,4,128,32,4,0
+scgenept_mmd,11,24h_vs_ctrl,all,Interferon and PD-L1,Interferon and PD-L1,1.0401644172722269e-11,4,128,32,4,0
+scgenept_mmd,11,24h_vs_ctrl,all,Interferon and PD-L1,MES and AP-1,1.5832516547797937e-10,4,128,32,4,0
+scgenept_mmd,11,24h_vs_ctrl,all,Interferon and PD-L1,NPC markers,3.6462460221292625e-11,4,128,32,4,0
+scgenept_mmd,11,24h_vs_ctrl,all,MES and AP-1,Cell cycle,1.4037697219915213e-10,4,128,32,4,0
+scgenept_mmd,11,24h_vs_ctrl,all,MES and AP-1,Interferon and PD-L1,8.381372527434261e-12,4,128,32,4,0
+scgenept_mmd,11,24h_vs_ctrl,all,MES and AP-1,MES and AP-1,1.431085163566825e-10,4,128,32,4,0
+scgenept_mmd,11,24h_vs_ctrl,all,MES and AP-1,NPC markers,3.088017255098441e-11,4,128,32,4,0
+scgenept_mmd,11,24h_vs_ctrl,all,NPC markers,Cell cycle,1.4782607082874932e-10,4,128,32,4,0
+scgenept_mmd,11,24h_vs_ctrl,all,NPC markers,Interferon and PD-L1,9.34854786898559e-12,4,128,32,4,0
+scgenept_mmd,11,24h_vs_ctrl,all,NPC markers,MES and AP-1,1.4726590259750427e-10,4,128,32,4,0
+scgenept_mmd,11,24h_vs_ctrl,all,NPC markers,NPC markers,3.733885900122913e-11,4,128,32,4,0
+scgpt_mmd,0,1week_vs_24h,AC_like,Cell cycle,Cell cycle,-9.629200725669307e-08,4,18,3,0,4
+scgpt_mmd,0,1week_vs_24h,AC_like,Cell cycle,Interferon and PD-L1,-8.948141605458205e-08,4,18,3,0,4
+scgpt_mmd,0,1week_vs_24h,AC_like,Cell cycle,MES and AP-1,-7.561594905780566e-08,4,18,3,0,4
+scgpt_mmd,0,1week_vs_24h,AC_like,Cell cycle,NPC markers,-5.27501002878239e-08,4,18,3,0,4
+scgpt_mmd,0,1week_vs_24h,AC_like,Interferon and PD-L1,Cell cycle,1.8927742928553928e-07,4,18,3,4,0
+scgpt_mmd,0,1week_vs_24h,AC_like,Interferon and PD-L1,Interferon and PD-L1,2.3239168456257175e-07,4,18,3,4,0
+scgpt_mmd,0,1week_vs_24h,AC_like,Interferon and PD-L1,MES and AP-1,3.0660098104817735e-07,4,18,3,4,0
+scgpt_mmd,0,1week_vs_24h,AC_like,Interferon and PD-L1,NPC markers,1.4774417422813713e-07,4,18,3,4,0
+scgpt_mmd,0,1week_vs_24h,AC_like,MES and AP-1,Cell cycle,3.5045053969895434e-08,4,18,3,4,0
+scgpt_mmd,0,1week_vs_24h,AC_like,MES and AP-1,Interferon and PD-L1,8.551237051790395e-08,4,18,3,4,0
+scgpt_mmd,0,1week_vs_24h,AC_like,MES and AP-1,MES and AP-1,6.459200392328057e-07,4,18,3,4,0
+scgpt_mmd,0,1week_vs_24h,AC_like,MES and AP-1,NPC markers,7.523338574344507e-08,4,18,3,4,0
+scgpt_mmd,0,1week_vs_24h,AC_like,NPC markers,Cell cycle,-2.9591106454063265e-08,4,18,3,0,4
+scgpt_mmd,0,1week_vs_24h,AC_like,NPC markers,Interferon and PD-L1,-2.3190351861046565e-08,4,18,3,0,4
+scgpt_mmd,0,1week_vs_24h,AC_like,NPC markers,MES and AP-1,-2.352780459347059e-08,4,18,3,0,4
+scgpt_mmd,0,1week_vs_24h,AC_like,NPC markers,NPC markers,-4.406355014197061e-08,4,18,3,0,4
+scgpt_mmd,0,1week_vs_24h,MES_like,Cell cycle,Cell cycle,-6.814307932737999e-08,3,24,6,0,3
+scgpt_mmd,0,1week_vs_24h,MES_like,Cell cycle,Interferon and PD-L1,-7.954880487659467e-08,3,24,6,0,3
+scgpt_mmd,0,1week_vs_24h,MES_like,Cell cycle,MES and AP-1,-5.387879298268672e-08,3,24,6,0,3
+scgpt_mmd,0,1week_vs_24h,MES_like,Cell cycle,NPC markers,-4.292321520438236e-08,3,24,6,0,3
+scgpt_mmd,0,1week_vs_24h,MES_like,Interferon and PD-L1,Cell cycle,2.1297828804260158e-07,3,24,6,3,0
+scgpt_mmd,0,1week_vs_24h,MES_like,Interferon and PD-L1,Interferon and PD-L1,2.4504755439617537e-07,3,24,6,3,0
+scgpt_mmd,0,1week_vs_24h,MES_like,Interferon and PD-L1,MES and AP-1,2.9739962315034063e-07,3,24,6,3,0
+scgpt_mmd,0,1week_vs_24h,MES_like,Interferon and PD-L1,NPC markers,1.1131051754394623e-07,3,24,6,3,0
+scgpt_mmd,0,1week_vs_24h,MES_like,MES and AP-1,Cell cycle,4.419489840756796e-08,3,24,6,3,0
+scgpt_mmd,0,1week_vs_24h,MES_like,MES and AP-1,Interferon and PD-L1,9.681425675959569e-08,3,24,6,3,0
+scgpt_mmd,0,1week_vs_24h,MES_like,MES and AP-1,MES and AP-1,6.818270321673481e-07,3,24,6,3,0
+scgpt_mmd,0,1week_vs_24h,MES_like,MES and AP-1,NPC markers,7.493307426405713e-08,3,24,6,3,0
+scgpt_mmd,0,1week_vs_24h,MES_like,NPC markers,Cell cycle,-3.76828997635433e-08,3,24,6,0,3
+scgpt_mmd,0,1week_vs_24h,MES_like,NPC markers,Interferon and PD-L1,-2.4284712907274297e-08,3,24,6,0,3
+scgpt_mmd,0,1week_vs_24h,MES_like,NPC markers,MES and AP-1,-2.6558555650998034e-08,3,24,6,0,3
+scgpt_mmd,0,1week_vs_24h,MES_like,NPC markers,NPC markers,-4.308254434685447e-08,3,24,6,0,3
+scgpt_mmd,0,1week_vs_24h,NPC_like,Cell cycle,Cell cycle,-1.3601652071315584e-07,4,63,15,0,4
+scgpt_mmd,0,1week_vs_24h,NPC_like,Cell cycle,Interferon and PD-L1,-6.63345947060634e-08,4,63,15,0,4
+scgpt_mmd,0,1week_vs_24h,NPC_like,Cell cycle,MES and AP-1,-7.523252687491322e-08,4,63,15,0,4
+scgpt_mmd,0,1week_vs_24h,NPC_like,Cell cycle,NPC markers,-4.6907690176567485e-08,4,63,15,0,4
+scgpt_mmd,0,1week_vs_24h,NPC_like,Interferon and PD-L1,Cell cycle,1.665544999696067e-07,4,63,15,4,0
+scgpt_mmd,0,1week_vs_24h,NPC_like,Interferon and PD-L1,Interferon and PD-L1,3.5928172792409896e-07,4,63,15,4,0
+scgpt_mmd,0,1week_vs_24h,NPC_like,Interferon and PD-L1,MES and AP-1,3.300253226257155e-07,4,63,15,4,0
+scgpt_mmd,0,1week_vs_24h,NPC_like,Interferon and PD-L1,NPC markers,1.274022753960935e-07,4,63,15,4,0
+scgpt_mmd,0,1week_vs_24h,NPC_like,MES and AP-1,Cell cycle,4.13410248256696e-08,4,63,15,4,0
+scgpt_mmd,0,1week_vs_24h,NPC_like,MES and AP-1,Interferon and PD-L1,1.3265372444948298e-07,4,63,15,4,0
+scgpt_mmd,0,1week_vs_24h,NPC_like,MES and AP-1,MES and AP-1,7.609664152141704e-07,4,63,15,4,0
+scgpt_mmd,0,1week_vs_24h,NPC_like,MES and AP-1,NPC markers,7.997126694192502e-08,4,63,15,4,0
+scgpt_mmd,0,1week_vs_24h,NPC_like,NPC markers,Cell cycle,-2.9751127339494587e-08,4,63,15,0,4
+scgpt_mmd,0,1week_vs_24h,NPC_like,NPC markers,Interferon and PD-L1,-2.454670644524981e-08,4,63,15,0,4
+scgpt_mmd,0,1week_vs_24h,NPC_like,NPC markers,MES and AP-1,-3.008533511206224e-08,4,63,15,0,4
+scgpt_mmd,0,1week_vs_24h,NPC_like,NPC markers,NPC markers,-3.1155814372851864e-08,4,63,15,0,4
+scgpt_mmd,0,1week_vs_24h,OPC_like,Cell cycle,Cell cycle,-1.2417904926564916e-07,4,21,3,0,4
+scgpt_mmd,0,1week_vs_24h,OPC_like,Cell cycle,Interferon and PD-L1,-6.966652943418694e-08,4,21,3,0,4
+scgpt_mmd,0,1week_vs_24h,OPC_like,Cell cycle,MES and AP-1,-7.746559749222115e-08,4,21,3,0,4
+scgpt_mmd,0,1week_vs_24h,OPC_like,Cell cycle,NPC markers,-4.5115560176611786e-08,4,21,3,0,4
+scgpt_mmd,0,1week_vs_24h,OPC_like,Interferon and PD-L1,Cell cycle,1.6476630904094236e-07,4,21,3,4,0
+scgpt_mmd,0,1week_vs_24h,OPC_like,Interferon and PD-L1,Interferon and PD-L1,3.202360545628835e-07,4,21,3,4,0
+scgpt_mmd,0,1week_vs_24h,OPC_like,Interferon and PD-L1,MES and AP-1,3.2497444379941953e-07,4,21,3,4,0
+scgpt_mmd,0,1week_vs_24h,OPC_like,Interferon and PD-L1,NPC markers,1.3148123834128e-07,4,21,3,4,0
+scgpt_mmd,0,1week_vs_24h,OPC_like,MES and AP-1,Cell cycle,3.937300796508226e-08,4,21,3,4,0
+scgpt_mmd,0,1week_vs_24h,OPC_like,MES and AP-1,Interferon and PD-L1,1.1418228318404999e-07,4,21,3,4,0
+scgpt_mmd,0,1week_vs_24h,OPC_like,MES and AP-1,MES and AP-1,7.298588400317385e-07,4,21,3,4,0
+scgpt_mmd,0,1week_vs_24h,OPC_like,MES and AP-1,NPC markers,8.123912653701383e-08,4,21,3,4,0
+scgpt_mmd,0,1week_vs_24h,OPC_like,NPC markers,Cell cycle,-2.9320178285274785e-08,4,21,3,0,4
+scgpt_mmd,0,1week_vs_24h,OPC_like,NPC markers,Interferon and PD-L1,-2.7558580750763895e-08,4,21,3,0,4
+scgpt_mmd,0,1week_vs_24h,OPC_like,NPC markers,MES and AP-1,-2.702111601138313e-08,4,21,3,0,4
+scgpt_mmd,0,1week_vs_24h,OPC_like,NPC markers,NPC markers,-3.8827372428329454e-08,4,21,3,0,4
+scgpt_mmd,0,1week_vs_24h,all,Cell cycle,Cell cycle,-1.1317382586639724e-07,4,128,32,0,4
+scgpt_mmd,0,1week_vs_24h,all,Cell cycle,Interferon and PD-L1,-7.327157192094091e-08,4,128,32,0,4
+scgpt_mmd,0,1week_vs_24h,all,Cell cycle,MES and AP-1,-7.158906178972302e-08,4,128,32,0,4
+scgpt_mmd,0,1week_vs_24h,all,Cell cycle,NPC markers,-4.636798056623093e-08,4,128,32,0,4
+scgpt_mmd,0,1week_vs_24h,all,Interferon and PD-L1,Cell cycle,1.7927008144624779e-07,4,128,32,4,0
+scgpt_mmd,0,1week_vs_24h,all,Interferon and PD-L1,Interferon and PD-L1,3.1519940080215747e-07,4,128,32,4,0
+scgpt_mmd,0,1week_vs_24h,all,Interferon and PD-L1,MES and AP-1,3.1993035776167744e-07,4,128,32,4,0
+scgpt_mmd,0,1week_vs_24h,all,Interferon and PD-L1,NPC markers,1.2647905656137937e-07,4,128,32,4,0
+scgpt_mmd,0,1week_vs_24h,all,MES and AP-1,Cell cycle,4.039539813760484e-08,4,128,32,4,0
+scgpt_mmd,0,1week_vs_24h,all,MES and AP-1,Interferon and PD-L1,1.1631029295244844e-07,4,128,32,4,0
+scgpt_mmd,0,1week_vs_24h,all,MES and AP-1,MES and AP-1,7.216012392063931e-07,4,128,32,4,0
+scgpt_mmd,0,1week_vs_24h,all,MES and AP-1,NPC markers,7.771343213391903e-08,4,128,32,4,0
+scgpt_mmd,0,1week_vs_24h,all,NPC markers,Cell cycle,-3.197566433854604e-08,4,128,32,0,4
+scgpt_mmd,0,1week_vs_24h,all,NPC markers,Interferon and PD-L1,-2.5427551175738472e-08,4,128,32,0,4
+scgpt_mmd,0,1week_vs_24h,all,NPC markers,MES and AP-1,-2.8433651433346085e-08,4,128,32,0,4
+scgpt_mmd,0,1week_vs_24h,all,NPC markers,NPC markers,-3.619669319832042e-08,4,128,32,0,4
+scgpt_mmd,0,1week_vs_ctrl,AC_like,Cell cycle,Cell cycle,-1.1426803858682888e-07,4,18,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,AC_like,Cell cycle,Interferon and PD-L1,-9.992051985818762e-08,4,18,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,AC_like,Cell cycle,MES and AP-1,-8.155815400812118e-08,4,18,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,AC_like,Cell cycle,NPC markers,-1.6805394409402652e-08,4,18,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,AC_like,Interferon and PD-L1,Cell cycle,-1.7236085625427222e-07,4,18,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,AC_like,Interferon and PD-L1,Interferon and PD-L1,-1.4097694656101112e-07,4,18,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,AC_like,Interferon and PD-L1,MES and AP-1,-1.4778818879790379e-07,4,18,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,AC_like,Interferon and PD-L1,NPC markers,-1.7078635217160354e-07,4,18,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,AC_like,MES and AP-1,Cell cycle,-8.512587190701026e-09,4,18,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,AC_like,MES and AP-1,Interferon and PD-L1,9.433002268188773e-09,4,18,3,4,0
+scgpt_mmd,0,1week_vs_ctrl,AC_like,MES and AP-1,MES and AP-1,-7.594054096671243e-08,4,18,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,AC_like,MES and AP-1,NPC markers,2.4319168900888154e-10,4,18,3,2,2
+scgpt_mmd,0,1week_vs_ctrl,AC_like,NPC markers,Cell cycle,-3.762992406564081e-08,4,18,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,AC_like,NPC markers,Interferon and PD-L1,-2.5692390881459918e-08,4,18,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,AC_like,NPC markers,MES and AP-1,-2.6046180323646695e-08,4,18,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,AC_like,NPC markers,NPC markers,2.3265385618032042e-08,4,18,3,4,0
+scgpt_mmd,0,1week_vs_ctrl,MES_like,Cell cycle,Cell cycle,-8.727597133884046e-08,3,24,6,0,3
+scgpt_mmd,0,1week_vs_ctrl,MES_like,Cell cycle,Interferon and PD-L1,-9.327338545972452e-08,3,24,6,0,3
+scgpt_mmd,0,1week_vs_ctrl,MES_like,Cell cycle,MES and AP-1,-8.031839371369642e-08,3,24,6,0,3
+scgpt_mmd,0,1week_vs_ctrl,MES_like,Cell cycle,NPC markers,-1.934301193292261e-08,3,24,6,0,3
+scgpt_mmd,0,1week_vs_ctrl,MES_like,Interferon and PD-L1,Cell cycle,-2.107988166244468e-07,3,24,6,0,3
+scgpt_mmd,0,1week_vs_ctrl,MES_like,Interferon and PD-L1,Interferon and PD-L1,-1.6833610061439686e-07,3,24,6,0,3
+scgpt_mmd,0,1week_vs_ctrl,MES_like,Interferon and PD-L1,MES and AP-1,-1.5316880800734603e-07,3,24,6,0,3
+scgpt_mmd,0,1week_vs_ctrl,MES_like,Interferon and PD-L1,NPC markers,-1.6407696534770366e-07,3,24,6,0,3
+scgpt_mmd,0,1week_vs_ctrl,MES_like,MES and AP-1,Cell cycle,-1.3409982457801561e-08,3,24,6,0,3
+scgpt_mmd,0,1week_vs_ctrl,MES_like,MES and AP-1,Interferon and PD-L1,6.408378420511933e-09,3,24,6,3,0
+scgpt_mmd,0,1week_vs_ctrl,MES_like,MES and AP-1,MES and AP-1,-8.355783857420344e-08,3,24,6,0,3
+scgpt_mmd,0,1week_vs_ctrl,MES_like,MES and AP-1,NPC markers,1.1142218999301197e-09,3,24,6,2,1
+scgpt_mmd,0,1week_vs_ctrl,MES_like,NPC markers,Cell cycle,-4.690485392681391e-08,3,24,6,0,3
+scgpt_mmd,0,1week_vs_ctrl,MES_like,NPC markers,Interferon and PD-L1,-2.6443002454357156e-08,3,24,6,0,3
+scgpt_mmd,0,1week_vs_ctrl,MES_like,NPC markers,MES and AP-1,-2.967944941663821e-08,3,24,6,0,3
+scgpt_mmd,0,1week_vs_ctrl,MES_like,NPC markers,NPC markers,1.2858169233057973e-08,3,24,6,3,0
+scgpt_mmd,0,1week_vs_ctrl,NPC_like,Cell cycle,Cell cycle,-1.5535836261904024e-07,4,63,15,0,4
+scgpt_mmd,0,1week_vs_ctrl,NPC_like,Cell cycle,Interferon and PD-L1,-7.363088982970112e-08,4,63,15,0,4
+scgpt_mmd,0,1week_vs_ctrl,NPC_like,Cell cycle,MES and AP-1,-7.486931963285315e-08,4,63,15,0,4
+scgpt_mmd,0,1week_vs_ctrl,NPC_like,Cell cycle,NPC markers,-1.5902384298271954e-08,4,63,15,0,4
+scgpt_mmd,0,1week_vs_ctrl,NPC_like,Interferon and PD-L1,Cell cycle,-2.186450522856376e-07,4,63,15,0,4
+scgpt_mmd,0,1week_vs_ctrl,NPC_like,Interferon and PD-L1,Interferon and PD-L1,-3.3241711605569435e-07,4,63,15,0,4
+scgpt_mmd,0,1week_vs_ctrl,NPC_like,Interferon and PD-L1,MES and AP-1,-2.100900999835176e-07,4,63,15,0,4
+scgpt_mmd,0,1week_vs_ctrl,NPC_like,Interferon and PD-L1,NPC markers,-2.3181174668707172e-07,4,63,15,0,4
+scgpt_mmd,0,1week_vs_ctrl,NPC_like,MES and AP-1,Cell cycle,-7.251395151008921e-09,4,63,15,0,4
+scgpt_mmd,0,1week_vs_ctrl,NPC_like,MES and AP-1,Interferon and PD-L1,-5.431032734648511e-09,4,63,15,0,4
+scgpt_mmd,0,1week_vs_ctrl,NPC_like,MES and AP-1,MES and AP-1,-8.74173053944105e-08,4,63,15,0,4
+scgpt_mmd,0,1week_vs_ctrl,NPC_like,MES and AP-1,NPC markers,2.4929648345661803e-09,4,63,15,3,1
+scgpt_mmd,0,1week_vs_ctrl,NPC_like,NPC markers,Cell cycle,-3.825041350324909e-08,4,63,15,0,4
+scgpt_mmd,0,1week_vs_ctrl,NPC_like,NPC markers,Interferon and PD-L1,-2.2067724980701087e-08,4,63,15,0,4
+scgpt_mmd,0,1week_vs_ctrl,NPC_like,NPC markers,MES and AP-1,-3.468585552113269e-08,4,63,15,0,4
+scgpt_mmd,0,1week_vs_ctrl,NPC_like,NPC markers,NPC markers,1.2271032523436531e-08,4,63,15,3,1
+scgpt_mmd,0,1week_vs_ctrl,OPC_like,Cell cycle,Cell cycle,-1.429075453529549e-07,4,21,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,OPC_like,Cell cycle,Interferon and PD-L1,-7.686586478428126e-08,4,21,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,OPC_like,Cell cycle,MES and AP-1,-6.90694132998715e-08,4,21,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,OPC_like,Cell cycle,NPC markers,-1.3875998794432576e-08,4,21,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,OPC_like,Interferon and PD-L1,Cell cycle,-2.089520272363643e-07,4,21,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,OPC_like,Interferon and PD-L1,Interferon and PD-L1,-2.6314803491800376e-07,4,21,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,OPC_like,Interferon and PD-L1,MES and AP-1,-2.0309522952288717e-07,4,21,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,OPC_like,Interferon and PD-L1,NPC markers,-2.4388922525986345e-07,4,21,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,OPC_like,MES and AP-1,Cell cycle,-7.186047756846392e-09,4,21,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,OPC_like,MES and AP-1,Interferon and PD-L1,-4.317886048710307e-10,4,21,3,3,1
+scgpt_mmd,0,1week_vs_ctrl,OPC_like,MES and AP-1,MES and AP-1,-8.539749529745678e-08,4,21,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,OPC_like,MES and AP-1,NPC markers,6.895057858002931e-10,4,21,3,2,2
+scgpt_mmd,0,1week_vs_ctrl,OPC_like,NPC markers,Cell cycle,-3.737385734225995e-08,4,21,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,OPC_like,NPC markers,Interferon and PD-L1,-2.5770648948153507e-08,4,21,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,OPC_like,NPC markers,MES and AP-1,-2.9211912000448592e-08,4,21,3,0,4
+scgpt_mmd,0,1week_vs_ctrl,OPC_like,NPC markers,NPC markers,1.953814623978367e-08,4,21,3,2,2
+scgpt_mmd,0,1week_vs_ctrl,all,Cell cycle,Cell cycle,-1.3219013617060682e-07,4,128,32,0,4
+scgpt_mmd,0,1week_vs_ctrl,all,Cell cycle,Interferon and PD-L1,-8.229635106715705e-08,4,128,32,0,4
+scgpt_mmd,0,1week_vs_ctrl,all,Cell cycle,MES and AP-1,-7.660238310336355e-08,4,128,32,0,4
+scgpt_mmd,0,1week_vs_ctrl,all,Cell cycle,NPC markers,-1.6610058217736423e-08,4,128,32,0,4
+scgpt_mmd,0,1week_vs_ctrl,all,Interferon and PD-L1,Cell cycle,-2.0692497670893317e-07,4,128,32,0,4
+scgpt_mmd,0,1week_vs_ctrl,all,Interferon and PD-L1,Interferon and PD-L1,-2.6039752043516273e-07,4,128,32,0,4
+scgpt_mmd,0,1week_vs_ctrl,all,Interferon and PD-L1,MES and AP-1,-1.8831027048804574e-07,4,128,32,0,4
+scgpt_mmd,0,1week_vs_ctrl,all,Interferon and PD-L1,NPC markers,-2.0510837472897947e-07,4,128,32,0,4
+scgpt_mmd,0,1week_vs_ctrl,all,MES and AP-1,Cell cycle,-8.57346638127865e-09,4,128,32,0,4
+scgpt_mmd,0,1week_vs_ctrl,all,MES and AP-1,Interferon and PD-L1,-5.402878144877832e-11,4,128,32,3,1
+scgpt_mmd,0,1week_vs_ctrl,all,MES and AP-1,MES and AP-1,-8.364830783591515e-08,4,128,32,0,4
+scgpt_mmd,0,1week_vs_ctrl,all,MES and AP-1,NPC markers,2.049563407879873e-09,4,128,32,3,1
+scgpt_mmd,0,1week_vs_ctrl,all,NPC markers,Cell cycle,-4.06856122125987e-08,4,128,32,0,4
+scgpt_mmd,0,1week_vs_ctrl,all,NPC markers,Interferon and PD-L1,-2.4748685767406187e-08,4,128,32,0,4
+scgpt_mmd,0,1week_vs_ctrl,all,NPC markers,MES and AP-1,-3.217683053335918e-08,4,128,32,0,4
+scgpt_mmd,0,1week_vs_ctrl,all,NPC markers,NPC markers,1.415349215605488e-08,4,128,32,4,0
+scgpt_mmd,0,24h_vs_ctrl,AC_like,Cell cycle,Cell cycle,-1.797602999786818e-08,4,18,3,0,4
+scgpt_mmd,0,24h_vs_ctrl,AC_like,Cell cycle,Interferon and PD-L1,-1.0439104358717088e-08,4,18,3,0,4
+scgpt_mmd,0,24h_vs_ctrl,AC_like,Cell cycle,MES and AP-1,-5.9422003984010985e-09,4,18,3,1,3
+scgpt_mmd,0,24h_vs_ctrl,AC_like,Cell cycle,NPC markers,3.5944706322510456e-08,4,18,3,4,0
+scgpt_mmd,0,24h_vs_ctrl,AC_like,Interferon and PD-L1,Cell cycle,-3.616382997506662e-07,4,18,3,0,4
+scgpt_mmd,0,24h_vs_ctrl,AC_like,Interferon and PD-L1,Interferon and PD-L1,-3.733686106954792e-07,4,18,3,0,4
+scgpt_mmd,0,24h_vs_ctrl,AC_like,Interferon and PD-L1,MES and AP-1,-4.543891876096495e-07,4,18,3,0,4
+scgpt_mmd,0,24h_vs_ctrl,AC_like,Interferon and PD-L1,NPC markers,-3.185305459396659e-07,4,18,3,0,4
+scgpt_mmd,0,24h_vs_ctrl,AC_like,MES and AP-1,Cell cycle,-4.355764060548495e-08,4,18,3,0,4
+scgpt_mmd,0,24h_vs_ctrl,AC_like,MES and AP-1,Interferon and PD-L1,-7.607936769460366e-08,4,18,3,0,4
+scgpt_mmd,0,24h_vs_ctrl,AC_like,MES and AP-1,MES and AP-1,-7.218606015158002e-07,4,18,3,0,4
+scgpt_mmd,0,24h_vs_ctrl,AC_like,MES and AP-1,NPC markers,-7.49901900576333e-08,4,18,3,0,4
+scgpt_mmd,0,24h_vs_ctrl,AC_like,NPC markers,Cell cycle,-8.038820276112801e-09,4,18,3,0,4
+scgpt_mmd,0,24h_vs_ctrl,AC_like,NPC markers,Interferon and PD-L1,-2.5020374105899634e-09,4,18,3,1,3
+scgpt_mmd,0,24h_vs_ctrl,AC_like,NPC markers,MES and AP-1,-2.5183755636426497e-09,4,18,3,0,4
+scgpt_mmd,0,24h_vs_ctrl,AC_like,NPC markers,NPC markers,6.732893620409186e-08,4,18,3,4,0
+scgpt_mmd,0,24h_vs_ctrl,MES_like,Cell cycle,Cell cycle,-1.913288312967628e-08,3,24,6,0,3
+scgpt_mmd,0,24h_vs_ctrl,MES_like,Cell cycle,Interferon and PD-L1,-1.3724581767367757e-08,3,24,6,0,3
+scgpt_mmd,0,24h_vs_ctrl,MES_like,Cell cycle,MES and AP-1,-2.6439592441344455e-08,3,24,6,0,3
+scgpt_mmd,0,24h_vs_ctrl,MES_like,Cell cycle,NPC markers,2.3580205047816587e-08,3,24,6,3,0
+scgpt_mmd,0,24h_vs_ctrl,MES_like,Interferon and PD-L1,Cell cycle,-4.237771141409515e-07,3,24,6,0,3
+scgpt_mmd,0,24h_vs_ctrl,MES_like,Interferon and PD-L1,Interferon and PD-L1,-4.133836360627659e-07,3,24,6,0,3
+scgpt_mmd,0,24h_vs_ctrl,MES_like,Interferon and PD-L1,MES and AP-1,-4.5056841220988037e-07,3,24,6,0,3
+scgpt_mmd,0,24h_vs_ctrl,MES_like,Interferon and PD-L1,NPC markers,-2.7538749236555304e-07,3,24,6,0,3
+scgpt_mmd,0,24h_vs_ctrl,MES_like,MES and AP-1,Cell cycle,-5.760488264172637e-08,3,24,6,0,3
+scgpt_mmd,0,24h_vs_ctrl,MES_like,MES and AP-1,Interferon and PD-L1,-9.040588603663006e-08,3,24,6,0,3
+scgpt_mmd,0,24h_vs_ctrl,MES_like,MES and AP-1,MES and AP-1,-7.653848494252694e-07,3,24,6,0,3
+scgpt_mmd,0,24h_vs_ctrl,MES_like,MES and AP-1,NPC markers,-7.381885088382964e-08,3,24,6,0,3
+scgpt_mmd,0,24h_vs_ctrl,MES_like,NPC markers,Cell cycle,-9.221954755389561e-09,3,24,6,0,3
+scgpt_mmd,0,24h_vs_ctrl,MES_like,NPC markers,Interferon and PD-L1,-2.158288066785493e-09,3,24,6,0,3
+scgpt_mmd,0,24h_vs_ctrl,MES_like,NPC markers,MES and AP-1,-3.1208940987070832e-09,3,24,6,0,3
+scgpt_mmd,0,24h_vs_ctrl,MES_like,NPC markers,NPC markers,5.594071221063738e-08,3,24,6,3,0
+scgpt_mmd,0,24h_vs_ctrl,NPC_like,Cell cycle,Cell cycle,-1.9341830803654148e-08,4,63,15,0,4
+scgpt_mmd,0,24h_vs_ctrl,NPC_like,Cell cycle,Interferon and PD-L1,-7.2962949015931144e-09,4,63,15,0,4
+scgpt_mmd,0,24h_vs_ctrl,NPC_like,Cell cycle,MES and AP-1,3.632067979708617e-10,4,63,15,2,2
+scgpt_mmd,0,24h_vs_ctrl,NPC_like,Cell cycle,NPC markers,3.100530632238474e-08,4,63,15,4,0
+scgpt_mmd,0,24h_vs_ctrl,NPC_like,Interferon and PD-L1,Cell cycle,-3.8519955580795795e-07,4,63,15,0,4
+scgpt_mmd,0,24h_vs_ctrl,NPC_like,Interferon and PD-L1,Interferon and PD-L1,-6.916988297689386e-07,4,63,15,0,4
+scgpt_mmd,0,24h_vs_ctrl,NPC_like,Interferon and PD-L1,MES and AP-1,-5.401154652417972e-07,4,63,15,0,4
+scgpt_mmd,0,24h_vs_ctrl,NPC_like,Interferon and PD-L1,NPC markers,-3.5921403451766315e-07,4,63,15,0,4
+scgpt_mmd,0,24h_vs_ctrl,NPC_like,MES and AP-1,Cell cycle,-4.859242164201306e-08,4,63,15,0,4
+scgpt_mmd,0,24h_vs_ctrl,NPC_like,MES and AP-1,Interferon and PD-L1,-1.380847578502653e-07,4,63,15,0,4
+scgpt_mmd,0,24h_vs_ctrl,NPC_like,MES and AP-1,MES and AP-1,-8.483836779760168e-07,4,63,15,0,4
+scgpt_mmd,0,24h_vs_ctrl,NPC_like,MES and AP-1,NPC markers,-7.74783046608718e-08,4,63,15,0,4
+scgpt_mmd,0,24h_vs_ctrl,NPC_like,NPC markers,Cell cycle,-8.4992859417099e-09,4,63,15,0,4
+scgpt_mmd,0,24h_vs_ctrl,NPC_like,NPC markers,Interferon and PD-L1,2.4789813535264216e-09,4,63,15,4,0
+scgpt_mmd,0,24h_vs_ctrl,NPC_like,NPC markers,MES and AP-1,-4.6005205200927435e-09,4,63,15,0,4
+scgpt_mmd,0,24h_vs_ctrl,NPC_like,NPC markers,NPC markers,4.342684611913228e-08,4,63,15,4,0
+scgpt_mmd,0,24h_vs_ctrl,OPC_like,Cell cycle,Cell cycle,-1.8728500528197856e-08,4,21,3,0,4
+scgpt_mmd,0,24h_vs_ctrl,OPC_like,Cell cycle,Interferon and PD-L1,-7.199335017027408e-09,4,21,3,1,3
+scgpt_mmd,0,24h_vs_ctrl,OPC_like,Cell cycle,MES and AP-1,8.396187300974134e-09,4,21,3,2,2
+scgpt_mmd,0,24h_vs_ctrl,OPC_like,Cell cycle,NPC markers,3.123956338058065e-08,4,21,3,4,0
+scgpt_mmd,0,24h_vs_ctrl,OPC_like,Interferon and PD-L1,Cell cycle,-3.7371833627730666e-07,4,21,3,0,4
+scgpt_mmd,0,24h_vs_ctrl,OPC_like,Interferon and PD-L1,Interferon and PD-L1,-5.833840646118915e-07,4,21,3,0,4
+scgpt_mmd,0,24h_vs_ctrl,OPC_like,Interferon and PD-L1,MES and AP-1,-5.280696768750204e-07,4,21,3,0,4
+scgpt_mmd,0,24h_vs_ctrl,OPC_like,Interferon and PD-L1,NPC markers,-3.753704440612182e-07,4,21,3,0,4
+scgpt_mmd,0,24h_vs_ctrl,OPC_like,MES and AP-1,Cell cycle,-4.6559052613304175e-08,4,21,3,0,4
+scgpt_mmd,0,24h_vs_ctrl,OPC_like,MES and AP-1,Interferon and PD-L1,-1.1461407467550089e-07,4,21,3,0,4
+scgpt_mmd,0,24h_vs_ctrl,OPC_like,MES and AP-1,MES and AP-1,-8.152562998020585e-07,4,21,3,0,4
+scgpt_mmd,0,24h_vs_ctrl,OPC_like,MES and AP-1,NPC markers,-8.054962297165957e-08,4,21,3,0,4
+scgpt_mmd,0,24h_vs_ctrl,OPC_like,NPC markers,Cell cycle,-8.05367750267294e-09,4,21,3,0,4
+scgpt_mmd,0,24h_vs_ctrl,OPC_like,NPC markers,Interferon and PD-L1,1.7879318581215387e-09,4,21,3,4,0
+scgpt_mmd,0,24h_vs_ctrl,OPC_like,NPC markers,MES and AP-1,-2.1907947123089855e-09,4,21,3,1,3
+scgpt_mmd,0,24h_vs_ctrl,OPC_like,NPC markers,NPC markers,5.836552041671439e-08,4,21,3,4,0
+scgpt_mmd,0,24h_vs_ctrl,all,Cell cycle,Cell cycle,-1.9016311192388002e-08,4,128,32,0,4
+scgpt_mmd,0,24h_vs_ctrl,all,Cell cycle,Interferon and PD-L1,-9.024778702126923e-09,4,128,32,0,4
+scgpt_mmd,0,24h_vs_ctrl,all,Cell cycle,MES and AP-1,-5.013322867952753e-09,4,128,32,1,3
+scgpt_mmd,0,24h_vs_ctrl,all,Cell cycle,NPC markers,2.9757921460316084e-08,4,128,32,4,0
+scgpt_mmd,0,24h_vs_ctrl,all,Interferon and PD-L1,Cell cycle,-3.861950403916126e-07,4,128,32,0,4
+scgpt_mmd,0,24h_vs_ctrl,all,Interferon and PD-L1,Interferon and PD-L1,-5.755969425536023e-07,4,128,32,0,4
+scgpt_mmd,0,24h_vs_ctrl,all,Interferon and PD-L1,MES and AP-1,-5.082406175915821e-07,4,128,32,0,4
+scgpt_mmd,0,24h_vs_ctrl,all,Interferon and PD-L1,NPC markers,-3.31587429514002e-07,4,128,32,0,4
+scgpt_mmd,0,24h_vs_ctrl,all,MES and AP-1,Cell cycle,-4.896886540706191e-08,4,128,32,0,4
+scgpt_mmd,0,24h_vs_ctrl,all,MES and AP-1,Interferon and PD-L1,-1.1636432439843247e-07,4,128,32,0,4
+scgpt_mmd,0,24h_vs_ctrl,all,MES and AP-1,MES and AP-1,-8.052495132915283e-07,4,128,32,0,4
+scgpt_mmd,0,24h_vs_ctrl,all,MES and AP-1,NPC markers,-7.566386805990533e-08,4,128,32,0,4
+scgpt_mmd,0,24h_vs_ctrl,all,NPC markers,Cell cycle,-8.709949428364894e-09,4,128,32,0,4
+scgpt_mmd,0,24h_vs_ctrl,all,NPC markers,Interferon and PD-L1,6.78865796910344e-10,4,128,32,4,0
+scgpt_mmd,0,24h_vs_ctrl,all,NPC markers,MES and AP-1,-3.743179266546548e-09,4,128,32,0,4
+scgpt_mmd,0,24h_vs_ctrl,all,NPC markers,NPC markers,5.035018357801846e-08,4,128,32,4,0
+scgpt_mmd,5,1week_vs_24h,AC_like,Cell cycle,Cell cycle,-1.4054135590413352e-05,4,18,3,0,4
+scgpt_mmd,5,1week_vs_24h,AC_like,Cell cycle,Interferon and PD-L1,8.307485188652208e-08,4,18,3,3,1
+scgpt_mmd,5,1week_vs_24h,AC_like,Cell cycle,MES and AP-1,-7.238101460416146e-07,4,18,3,0,4
+scgpt_mmd,5,1week_vs_24h,AC_like,Cell cycle,NPC markers,1.3415591482157652e-07,4,18,3,4,0
+scgpt_mmd,5,1week_vs_24h,AC_like,Interferon and PD-L1,Cell cycle,6.766747873143686e-08,4,18,3,3,1
+scgpt_mmd,5,1week_vs_24h,AC_like,Interferon and PD-L1,Interferon and PD-L1,2.3782338303135475e-06,4,18,3,4,0
+scgpt_mmd,5,1week_vs_24h,AC_like,Interferon and PD-L1,MES and AP-1,-5.997970191629065e-07,4,18,3,0,4
+scgpt_mmd,5,1week_vs_24h,AC_like,Interferon and PD-L1,NPC markers,-2.8386111239342426e-08,4,18,3,2,2
+scgpt_mmd,5,1week_vs_24h,AC_like,MES and AP-1,Cell cycle,5.574371186867217e-09,4,18,3,1,3
+scgpt_mmd,5,1week_vs_24h,AC_like,MES and AP-1,Interferon and PD-L1,1.8957861946944377e-07,4,18,3,2,2
+scgpt_mmd,5,1week_vs_24h,AC_like,MES and AP-1,MES and AP-1,-1.709574206643083e-06,4,18,3,0,4
+scgpt_mmd,5,1week_vs_24h,AC_like,MES and AP-1,NPC markers,6.287569647156488e-07,4,18,3,4,0
+scgpt_mmd,5,1week_vs_24h,AC_like,NPC markers,Cell cycle,-2.2153104168864957e-06,4,18,3,0,4
+scgpt_mmd,5,1week_vs_24h,AC_like,NPC markers,Interferon and PD-L1,-1.6675922509534757e-07,4,18,3,1,3
+scgpt_mmd,5,1week_vs_24h,AC_like,NPC markers,MES and AP-1,-1.2049289921378659e-06,4,18,3,0,4
+scgpt_mmd,5,1week_vs_24h,AC_like,NPC markers,NPC markers,-5.7923443819169985e-11,4,18,3,2,2
+scgpt_mmd,5,1week_vs_24h,MES_like,Cell cycle,Cell cycle,-9.995875188906211e-06,3,24,6,0,3
+scgpt_mmd,5,1week_vs_24h,MES_like,Cell cycle,Interferon and PD-L1,4.2198482219646394e-07,3,24,6,3,0
+scgpt_mmd,5,1week_vs_24h,MES_like,Cell cycle,MES and AP-1,-5.53002934111646e-07,3,24,6,0,3
+scgpt_mmd,5,1week_vs_24h,MES_like,Cell cycle,NPC markers,-4.45455630900445e-08,3,24,6,2,1
+scgpt_mmd,5,1week_vs_24h,MES_like,Interferon and PD-L1,Cell cycle,-1.8990245109762327e-07,3,24,6,0,3
+scgpt_mmd,5,1week_vs_24h,MES_like,Interferon and PD-L1,Interferon and PD-L1,1.8131554118857214e-06,3,24,6,3,0
+scgpt_mmd,5,1week_vs_24h,MES_like,Interferon and PD-L1,MES and AP-1,-5.982216559156465e-07,3,24,6,0,3
+scgpt_mmd,5,1week_vs_24h,MES_like,Interferon and PD-L1,NPC markers,-6.112780207937859e-09,3,24,6,2,1
+scgpt_mmd,5,1week_vs_24h,MES_like,MES and AP-1,Cell cycle,-1.1823979188344917e-07,3,24,6,0,3
+scgpt_mmd,5,1week_vs_24h,MES_like,MES and AP-1,Interferon and PD-L1,8.562796575499003e-08,3,24,6,2,1
+scgpt_mmd,5,1week_vs_24h,MES_like,MES and AP-1,MES and AP-1,-1.7328092098978232e-06,3,24,6,0,3
+scgpt_mmd,5,1week_vs_24h,MES_like,MES and AP-1,NPC markers,7.231209148509757e-07,3,24,6,3,0
+scgpt_mmd,5,1week_vs_24h,MES_like,NPC markers,Cell cycle,-1.233903162756178e-06,3,24,6,0,3
+scgpt_mmd,5,1week_vs_24h,MES_like,NPC markers,Interferon and PD-L1,2.2738542308312997e-08,3,24,6,1,2
+scgpt_mmd,5,1week_vs_24h,MES_like,NPC markers,MES and AP-1,-1.527916992927203e-06,3,24,6,0,3
+scgpt_mmd,5,1week_vs_24h,MES_like,NPC markers,NPC markers,2.1227252962792895e-07,3,24,6,3,0
+scgpt_mmd,5,1week_vs_24h,NPC_like,Cell cycle,Cell cycle,-8.720148230167979e-06,4,63,15,0,4
+scgpt_mmd,5,1week_vs_24h,NPC_like,Cell cycle,Interferon and PD-L1,-3.024643717708386e-07,4,63,15,0,4
+scgpt_mmd,5,1week_vs_24h,NPC_like,Cell cycle,MES and AP-1,-6.658832347739008e-07,4,63,15,0,4
+scgpt_mmd,5,1week_vs_24h,NPC_like,Cell cycle,NPC markers,-9.394265276796433e-08,4,63,15,1,3
+scgpt_mmd,5,1week_vs_24h,NPC_like,Interferon and PD-L1,Cell cycle,-2.3731115206260256e-07,4,63,15,0,4
+scgpt_mmd,5,1week_vs_24h,NPC_like,Interferon and PD-L1,Interferon and PD-L1,1.7674891239494173e-06,4,63,15,4,0
+scgpt_mmd,5,1week_vs_24h,NPC_like,Interferon and PD-L1,MES and AP-1,-5.53351071630459e-07,4,63,15,0,4
+scgpt_mmd,5,1week_vs_24h,NPC_like,Interferon and PD-L1,NPC markers,-1.2409693539439104e-07,4,63,15,0,4
+scgpt_mmd,5,1week_vs_24h,NPC_like,MES and AP-1,Cell cycle,-4.951457910351564e-09,4,63,15,1,3
+scgpt_mmd,5,1week_vs_24h,NPC_like,MES and AP-1,Interferon and PD-L1,-1.8179339633661587e-07,4,63,15,0,4
+scgpt_mmd,5,1week_vs_24h,NPC_like,MES and AP-1,MES and AP-1,-8.380311768974025e-07,4,63,15,0,4
+scgpt_mmd,5,1week_vs_24h,NPC_like,MES and AP-1,NPC markers,4.745525288285535e-07,4,63,15,4,0
+scgpt_mmd,5,1week_vs_24h,NPC_like,NPC markers,Cell cycle,-1.1607111787270696e-06,4,63,15,0,4
+scgpt_mmd,5,1week_vs_24h,NPC_like,NPC markers,Interferon and PD-L1,1.2924701664474014e-07,4,63,15,3,1
+scgpt_mmd,5,1week_vs_24h,NPC_like,NPC markers,MES and AP-1,-1.7699385921332578e-06,4,63,15,0,4
+scgpt_mmd,5,1week_vs_24h,NPC_like,NPC markers,NPC markers,2.586196679033037e-07,4,63,15,4,0
+scgpt_mmd,5,1week_vs_24h,OPC_like,Cell cycle,Cell cycle,-9.245501814802992e-06,4,21,3,0,4
+scgpt_mmd,5,1week_vs_24h,OPC_like,Cell cycle,Interferon and PD-L1,3.5491195404802056e-07,4,21,3,2,2
+scgpt_mmd,5,1week_vs_24h,OPC_like,Cell cycle,MES and AP-1,-7.82768822205071e-07,4,21,3,0,4
+scgpt_mmd,5,1week_vs_24h,OPC_like,Cell cycle,NPC markers,5.463655661230862e-08,4,21,3,2,2
+scgpt_mmd,5,1week_vs_24h,OPC_like,Interferon and PD-L1,Cell cycle,-2.3775742974407876e-07,4,21,3,0,4
+scgpt_mmd,5,1week_vs_24h,OPC_like,Interferon and PD-L1,Interferon and PD-L1,2.1046043059413932e-06,4,21,3,4,0
+scgpt_mmd,5,1week_vs_24h,OPC_like,Interferon and PD-L1,MES and AP-1,-7.81361549684334e-07,4,21,3,0,4
+scgpt_mmd,5,1week_vs_24h,OPC_like,Interferon and PD-L1,NPC markers,-3.1687122259427276e-08,4,21,3,2,2
+scgpt_mmd,5,1week_vs_24h,OPC_like,MES and AP-1,Cell cycle,1.6567303262604585e-07,4,21,3,3,1
+scgpt_mmd,5,1week_vs_24h,OPC_like,MES and AP-1,Interferon and PD-L1,1.1240294028880271e-07,4,21,3,2,2
+scgpt_mmd,5,1week_vs_24h,OPC_like,MES and AP-1,MES and AP-1,-1.6933419715314812e-06,4,21,3,0,4
+scgpt_mmd,5,1week_vs_24h,OPC_like,MES and AP-1,NPC markers,3.6547034909517606e-07,4,21,3,4,0
+scgpt_mmd,5,1week_vs_24h,OPC_like,NPC markers,Cell cycle,-1.2635448030096084e-06,4,21,3,0,4
+scgpt_mmd,5,1week_vs_24h,OPC_like,NPC markers,Interferon and PD-L1,-2.5851250029518282e-08,4,21,3,3,1
+scgpt_mmd,5,1week_vs_24h,OPC_like,NPC markers,MES and AP-1,-1.746036133454254e-06,4,21,3,0,4
+scgpt_mmd,5,1week_vs_24h,OPC_like,NPC markers,NPC markers,1.9347464075281096e-07,4,21,3,3,1
+scgpt_mmd,5,1week_vs_24h,all,Cell cycle,Cell cycle,-9.955951782103512e-06,4,128,32,0,4
+scgpt_mmd,5,1week_vs_24h,all,Cell cycle,Interferon and PD-L1,-1.1794391241437558e-08,4,128,32,2,2
+scgpt_mmd,5,1week_vs_24h,all,Cell cycle,MES and AP-1,-6.680430146843719e-07,4,128,32,0,4
+scgpt_mmd,5,1week_vs_24h,all,Cell cycle,NPC markers,-4.9821085923440465e-08,4,128,32,2,2
+scgpt_mmd,5,1week_vs_24h,all,Interferon and PD-L1,Cell cycle,-1.7829612986020038e-07,4,128,32,0,4
+scgpt_mmd,5,1week_vs_24h,all,Interferon and PD-L1,Interferon and PD-L1,1.8913367512141122e-06,4,128,32,4,0
+scgpt_mmd,5,1week_vs_24h,all,Interferon and PD-L1,MES and AP-1,-6.180444671599616e-07,4,128,32,0,4
+scgpt_mmd,5,1week_vs_24h,all,Interferon and PD-L1,NPC markers,-6.6654941122124e-08,4,128,32,1,3
+scgpt_mmd,5,1week_vs_24h,all,MES and AP-1,Cell cycle,-6.474214941931671e-09,4,128,32,1,3
+scgpt_mmd,5,1week_vs_24h,all,MES and AP-1,Interferon and PD-L1,-3.006072901712286e-08,4,128,32,2,2
+scgpt_mmd,5,1week_vs_24h,all,MES and AP-1,MES and AP-1,-1.221812624407903e-06,4,128,32,0,4
+scgpt_mmd,5,1week_vs_24h,all,MES and AP-1,NPC markers,5.331846324452272e-07,4,128,32,4,0
+scgpt_mmd,5,1week_vs_24h,all,NPC markers,Cell cycle,-1.3499144415618503e-06,4,128,32,0,4
+scgpt_mmd,5,1week_vs_24h,all,NPC markers,Interferon and PD-L1,5.14409386198622e-08,4,128,32,3,1
+scgpt_mmd,5,1week_vs_24h,all,NPC markers,MES and AP-1,-1.6561376128265692e-06,4,128,32,0,4
+scgpt_mmd,5,1week_vs_24h,all,NPC markers,NPC markers,2.0575366477260104e-07,4,128,32,4,0
+scgpt_mmd,5,1week_vs_ctrl,AC_like,Cell cycle,Cell cycle,-7.386836955447507e-06,4,18,3,0,4
+scgpt_mmd,5,1week_vs_ctrl,AC_like,Cell cycle,Interferon and PD-L1,3.683973588408662e-07,4,18,3,4,0
+scgpt_mmd,5,1week_vs_ctrl,AC_like,Cell cycle,MES and AP-1,4.46916835983302e-07,4,18,3,4,0
+scgpt_mmd,5,1week_vs_ctrl,AC_like,Cell cycle,NPC markers,3.188519386299049e-07,4,18,3,4,0
+scgpt_mmd,5,1week_vs_ctrl,AC_like,Interferon and PD-L1,Cell cycle,8.936572442053147e-07,4,18,3,4,0
+scgpt_mmd,5,1week_vs_ctrl,AC_like,Interferon and PD-L1,Interferon and PD-L1,-1.5239641371067594e-07,4,18,3,1,3
+scgpt_mmd,5,1week_vs_ctrl,AC_like,Interferon and PD-L1,MES and AP-1,-9.928857469532204e-08,4,18,3,1,3
+scgpt_mmd,5,1week_vs_ctrl,AC_like,Interferon and PD-L1,NPC markers,3.9990798939015804e-07,4,18,3,4,0
+scgpt_mmd,5,1week_vs_ctrl,AC_like,MES and AP-1,Cell cycle,2.225694046842364e-07,4,18,3,4,0
+scgpt_mmd,5,1week_vs_ctrl,AC_like,MES and AP-1,Interferon and PD-L1,-2.4538956111541665e-07,4,18,3,0,4
+scgpt_mmd,5,1week_vs_ctrl,AC_like,MES and AP-1,MES and AP-1,4.0759069008799984e-08,4,18,3,2,2
+scgpt_mmd,5,1week_vs_ctrl,AC_like,MES and AP-1,NPC markers,-6.734847346478987e-09,4,18,3,1,3
+scgpt_mmd,5,1week_vs_ctrl,AC_like,NPC markers,Cell cycle,4.947016449818875e-07,4,18,3,4,0
+scgpt_mmd,5,1week_vs_ctrl,AC_like,NPC markers,Interferon and PD-L1,6.658781970259042e-07,4,18,3,4,0
+scgpt_mmd,5,1week_vs_ctrl,AC_like,NPC markers,MES and AP-1,1.703335179570331e-07,4,18,3,3,1
+scgpt_mmd,5,1week_vs_ctrl,AC_like,NPC markers,NPC markers,2.007915682611383e-07,4,18,3,4,0
+scgpt_mmd,5,1week_vs_ctrl,MES_like,Cell cycle,Cell cycle,-7.174452851662257e-06,3,24,6,0,3
+scgpt_mmd,5,1week_vs_ctrl,MES_like,Cell cycle,Interferon and PD-L1,4.208243069570017e-07,3,24,6,3,0
+scgpt_mmd,5,1week_vs_ctrl,MES_like,Cell cycle,MES and AP-1,4.964749393820966e-07,3,24,6,3,0
+scgpt_mmd,5,1week_vs_ctrl,MES_like,Cell cycle,NPC markers,2.0256241839433642e-07,3,24,6,3,0
+scgpt_mmd,5,1week_vs_ctrl,MES_like,Interferon and PD-L1,Cell cycle,7.106715429472388e-07,3,24,6,3,0
+scgpt_mmd,5,1week_vs_ctrl,MES_like,Interferon and PD-L1,Interferon and PD-L1,-2.7611229332554405e-07,3,24,6,0,3
+scgpt_mmd,5,1week_vs_ctrl,MES_like,Interferon and PD-L1,MES and AP-1,-1.5661647504809176e-07,3,24,6,0,3
+scgpt_mmd,5,1week_vs_ctrl,MES_like,Interferon and PD-L1,NPC markers,2.5911619635129074e-07,3,24,6,3,0
+scgpt_mmd,5,1week_vs_ctrl,MES_like,MES and AP-1,Cell cycle,2.6219170952875476e-07,3,24,6,3,0
+scgpt_mmd,5,1week_vs_ctrl,MES_like,MES and AP-1,Interferon and PD-L1,-4.812097529338644e-07,3,24,6,0,3
+scgpt_mmd,5,1week_vs_ctrl,MES_like,MES and AP-1,MES and AP-1,-1.8964732362292125e-07,3,24,6,1,2
+scgpt_mmd,5,1week_vs_ctrl,MES_like,MES and AP-1,NPC markers,-1.0568549531816036e-07,3,24,6,0,3
+scgpt_mmd,5,1week_vs_ctrl,MES_like,NPC markers,Cell cycle,4.49839556419344e-07,3,24,6,3,0
+scgpt_mmd,5,1week_vs_ctrl,MES_like,NPC markers,Interferon and PD-L1,5.219335813914464e-07,3,24,6,3,0
+scgpt_mmd,5,1week_vs_ctrl,MES_like,NPC markers,MES and AP-1,6.209933663588649e-08,3,24,6,2,1
+scgpt_mmd,5,1week_vs_ctrl,MES_like,NPC markers,NPC markers,2.6385548797710123e-07,3,24,6,3,0
+scgpt_mmd,5,1week_vs_ctrl,NPC_like,Cell cycle,Cell cycle,-3.9146782455645734e-06,4,63,15,0,4
+scgpt_mmd,5,1week_vs_ctrl,NPC_like,Cell cycle,Interferon and PD-L1,3.285042389222781e-07,4,63,15,4,0
+scgpt_mmd,5,1week_vs_ctrl,NPC_like,Cell cycle,MES and AP-1,5.299927039459362e-07,4,63,15,4,0
+scgpt_mmd,5,1week_vs_ctrl,NPC_like,Cell cycle,NPC markers,2.2982134950666477e-07,4,63,15,4,0
+scgpt_mmd,5,1week_vs_ctrl,NPC_like,Interferon and PD-L1,Cell cycle,4.0972872028532947e-07,4,63,15,4,0
+scgpt_mmd,5,1week_vs_ctrl,NPC_like,Interferon and PD-L1,Interferon and PD-L1,-3.044497987048089e-11,4,63,15,1,3
+scgpt_mmd,5,1week_vs_ctrl,NPC_like,Interferon and PD-L1,MES and AP-1,7.91584753301322e-08,4,63,15,4,0
+scgpt_mmd,5,1week_vs_ctrl,NPC_like,Interferon and PD-L1,NPC markers,1.6836551708365732e-07,4,63,15,4,0
+scgpt_mmd,5,1week_vs_ctrl,NPC_like,MES and AP-1,Cell cycle,1.8406958446348656e-07,4,63,15,4,0
+scgpt_mmd,5,1week_vs_ctrl,NPC_like,MES and AP-1,Interferon and PD-L1,-6.12464106097832e-07,4,63,15,0,4
+scgpt_mmd,5,1week_vs_ctrl,NPC_like,MES and AP-1,MES and AP-1,1.0641054970506048e-07,4,63,15,2,2
+scgpt_mmd,5,1week_vs_ctrl,NPC_like,MES and AP-1,NPC markers,-6.381478012684738e-08,4,63,15,1,3
+scgpt_mmd,5,1week_vs_ctrl,NPC_like,NPC markers,Cell cycle,4.856075861425779e-07,4,63,15,4,0
+scgpt_mmd,5,1week_vs_ctrl,NPC_like,NPC markers,Interferon and PD-L1,5.516038541486523e-07,4,63,15,4,0
+scgpt_mmd,5,1week_vs_ctrl,NPC_like,NPC markers,MES and AP-1,2.132118197550881e-07,4,63,15,4,0
+scgpt_mmd,5,1week_vs_ctrl,NPC_like,NPC markers,NPC markers,3.9080018865433885e-07,4,63,15,4,0
+scgpt_mmd,5,1week_vs_ctrl,OPC_like,Cell cycle,Cell cycle,-4.484230359480534e-06,4,21,3,0,4
+scgpt_mmd,5,1week_vs_ctrl,OPC_like,Cell cycle,Interferon and PD-L1,4.3176760300411843e-07,4,21,3,4,0
+scgpt_mmd,5,1week_vs_ctrl,OPC_like,Cell cycle,MES and AP-1,4.540235920558189e-07,4,21,3,4,0
+scgpt_mmd,5,1week_vs_ctrl,OPC_like,Cell cycle,NPC markers,1.841288241877237e-07,4,21,3,4,0
+scgpt_mmd,5,1week_vs_ctrl,OPC_like,Interferon and PD-L1,Cell cycle,4.6480942472726383e-07,4,21,3,4,0
+scgpt_mmd,5,1week_vs_ctrl,OPC_like,Interferon and PD-L1,Interferon and PD-L1,-9.807654421933877e-08,4,21,3,1,3
+scgpt_mmd,5,1week_vs_ctrl,OPC_like,Interferon and PD-L1,MES and AP-1,3.5439873258269465e-08,4,21,3,2,2
+scgpt_mmd,5,1week_vs_ctrl,OPC_like,Interferon and PD-L1,NPC markers,3.167218238786518e-07,4,21,3,4,0
+scgpt_mmd,5,1week_vs_ctrl,OPC_like,MES and AP-1,Cell cycle,2.081139029996848e-07,4,21,3,4,0
+scgpt_mmd,5,1week_vs_ctrl,OPC_like,MES and AP-1,Interferon and PD-L1,-5.559074907068862e-07,4,21,3,0,4
+scgpt_mmd,5,1week_vs_ctrl,OPC_like,MES and AP-1,MES and AP-1,2.1979209208211614e-07,4,21,3,3,1
+scgpt_mmd,5,1week_vs_ctrl,OPC_like,MES and AP-1,NPC markers,-5.5953144562082e-08,4,21,3,0,4
+scgpt_mmd,5,1week_vs_ctrl,OPC_like,NPC markers,Cell cycle,6.648033163969558e-07,4,21,3,4,0
+scgpt_mmd,5,1week_vs_ctrl,OPC_like,NPC markers,Interferon and PD-L1,5.693375584314708e-07,4,21,3,4,0
+scgpt_mmd,5,1week_vs_ctrl,OPC_like,NPC markers,MES and AP-1,2.996089349949216e-07,4,21,3,4,0
+scgpt_mmd,5,1week_vs_ctrl,OPC_like,NPC markers,NPC markers,3.61708394791549e-07,4,21,3,4,0
+scgpt_mmd,5,1week_vs_ctrl,all,Cell cycle,Cell cycle,-5.182510449230904e-06,4,128,32,0,4
+scgpt_mmd,5,1week_vs_ctrl,all,Cell cycle,Interferon and PD-L1,3.759368283340337e-07,4,128,32,4,0
+scgpt_mmd,5,1week_vs_ctrl,all,Cell cycle,MES and AP-1,4.994174034322896e-07,4,128,32,4,0
+scgpt_mmd,5,1week_vs_ctrl,all,Cell cycle,NPC markers,2.286384663818808e-07,4,128,32,4,0
+scgpt_mmd,5,1week_vs_ctrl,all,Interferon and PD-L1,Cell cycle,5.476829159078989e-07,4,128,32,4,0
+scgpt_mmd,5,1week_vs_ctrl,all,Interferon and PD-L1,Interferon and PD-L1,-9.736712769381484e-08,4,128,32,1,3
+scgpt_mmd,5,1week_vs_ctrl,all,Interferon and PD-L1,MES and AP-1,6.976032196348573e-09,4,128,32,2,2
+scgpt_mmd,5,1week_vs_ctrl,all,Interferon and PD-L1,NPC markers,2.3655663738963997e-07,4,128,32,4,0
+scgpt_mmd,5,1week_vs_ctrl,all,MES and AP-1,Cell cycle,2.016103053392726e-07,4,128,32,4,0
+scgpt_mmd,5,1week_vs_ctrl,all,MES and AP-1,Interferon and PD-L1,-5.272251542010054e-07,4,128,32,0,4
+scgpt_mmd,5,1week_vs_ctrl,all,MES and AP-1,MES and AP-1,5.565322069855939e-08,4,128,32,2,2
+scgpt_mmd,5,1week_vs_ctrl,all,MES and AP-1,NPC markers,-5.7431152278297766e-08,4,128,32,0,4
+scgpt_mmd,5,1week_vs_ctrl,all,NPC markers,Cell cycle,5.110292136123462e-07,4,128,32,4,0
+scgpt_mmd,5,1week_vs_ctrl,all,NPC markers,Interferon and PD-L1,5.768572748365841e-07,4,128,32,4,0
+scgpt_mmd,5,1week_vs_ctrl,all,NPC markers,MES and AP-1,2.0635171793514928e-07,4,128,32,4,0
+scgpt_mmd,5,1week_vs_ctrl,all,NPC markers,NPC markers,3.3604219140670466e-07,4,128,32,4,0
+scgpt_mmd,5,24h_vs_ctrl,AC_like,Cell cycle,Cell cycle,6.667299089713197e-06,4,18,3,4,0
+scgpt_mmd,5,24h_vs_ctrl,AC_like,Cell cycle,Interferon and PD-L1,2.8532257445590403e-07,4,18,3,3,1
+scgpt_mmd,5,24h_vs_ctrl,AC_like,Cell cycle,MES and AP-1,1.1707269322869251e-06,4,18,3,4,0
+scgpt_mmd,5,24h_vs_ctrl,AC_like,Cell cycle,NPC markers,1.8469602736104207e-07,4,18,3,4,0
+scgpt_mmd,5,24h_vs_ctrl,AC_like,Interferon and PD-L1,Cell cycle,8.259897015250317e-07,4,18,3,4,0
+scgpt_mmd,5,24h_vs_ctrl,AC_like,Interferon and PD-L1,Interferon and PD-L1,-2.530630183628091e-06,4,18,3,0,4
+scgpt_mmd,5,24h_vs_ctrl,AC_like,Interferon and PD-L1,MES and AP-1,5.005084915410407e-07,4,18,3,4,0
+scgpt_mmd,5,24h_vs_ctrl,AC_like,Interferon and PD-L1,NPC markers,4.282940935240731e-07,4,18,3,4,0
+scgpt_mmd,5,24h_vs_ctrl,AC_like,MES and AP-1,Cell cycle,2.1699503349736918e-07,4,18,3,3,1
+scgpt_mmd,5,24h_vs_ctrl,AC_like,MES and AP-1,Interferon and PD-L1,-4.34968196572072e-07,4,18,3,0,4
+scgpt_mmd,5,24h_vs_ctrl,AC_like,MES and AP-1,MES and AP-1,1.7503332401247462e-06,4,18,3,4,0
+scgpt_mmd,5,24h_vs_ctrl,AC_like,MES and AP-1,NPC markers,-6.354918085094141e-07,4,18,3,0,4
+scgpt_mmd,5,24h_vs_ctrl,AC_like,NPC markers,Cell cycle,2.710012040552101e-06,4,18,3,4,0
+scgpt_mmd,5,24h_vs_ctrl,AC_like,NPC markers,Interferon and PD-L1,8.326374683065296e-07,4,18,3,4,0
+scgpt_mmd,5,24h_vs_ctrl,AC_like,NPC markers,MES and AP-1,1.3752625278584674e-06,4,18,3,4,0
+scgpt_mmd,5,24h_vs_ctrl,AC_like,NPC markers,NPC markers,2.0084948459953011e-07,4,18,3,3,1
+scgpt_mmd,5,24h_vs_ctrl,MES_like,Cell cycle,Cell cycle,2.8214229435737557e-06,3,24,6,3,0
+scgpt_mmd,5,24h_vs_ctrl,MES_like,Cell cycle,Interferon and PD-L1,-1.1604785280875733e-09,3,24,6,2,1
+scgpt_mmd,5,24h_vs_ctrl,MES_like,Cell cycle,MES and AP-1,1.04947783559813e-06,3,24,6,3,0
+scgpt_mmd,5,24h_vs_ctrl,MES_like,Cell cycle,NPC markers,2.4710802411694505e-07,3,24,6,3,0
+scgpt_mmd,5,24h_vs_ctrl,MES_like,Interferon and PD-L1,Cell cycle,9.005739987818137e-07,3,24,6,3,0
+scgpt_mmd,5,24h_vs_ctrl,MES_like,Interferon and PD-L1,Interferon and PD-L1,-2.089267733632975e-06,3,24,6,0,3
+scgpt_mmd,5,24h_vs_ctrl,MES_like,Interferon and PD-L1,MES and AP-1,4.4160518086755474e-07,3,24,6,2,1
+scgpt_mmd,5,24h_vs_ctrl,MES_like,Interferon and PD-L1,NPC markers,2.652290239287443e-07,3,24,6,3,0
+scgpt_mmd,5,24h_vs_ctrl,MES_like,MES and AP-1,Cell cycle,3.804315061491556e-07,3,24,6,3,0
+scgpt_mmd,5,24h_vs_ctrl,MES_like,MES and AP-1,Interferon and PD-L1,-5.668377317154712e-07,3,24,6,0,3
+scgpt_mmd,5,24h_vs_ctrl,MES_like,MES and AP-1,MES and AP-1,1.5431619052227081e-06,3,24,6,3,0
+scgpt_mmd,5,24h_vs_ctrl,MES_like,MES and AP-1,NPC markers,-8.288064918815508e-07,3,24,6,0,3
+scgpt_mmd,5,24h_vs_ctrl,MES_like,NPC markers,Cell cycle,1.6837426528582e-06,3,24,6,3,0
+scgpt_mmd,5,24h_vs_ctrl,MES_like,NPC markers,Interferon and PD-L1,4.99195010661424e-07,3,24,6,3,0
+scgpt_mmd,5,24h_vs_ctrl,MES_like,NPC markers,MES and AP-1,1.5900163816695567e-06,3,24,6,3,0
+scgpt_mmd,5,24h_vs_ctrl,MES_like,NPC markers,NPC markers,5.1582958349172265e-08,3,24,6,2,1
+scgpt_mmd,5,24h_vs_ctrl,NPC_like,Cell cycle,Cell cycle,4.805470098290243e-06,4,63,15,4,0
+scgpt_mmd,5,24h_vs_ctrl,NPC_like,Cell cycle,Interferon and PD-L1,6.309686284566851e-07,4,63,15,4,0
+scgpt_mmd,5,24h_vs_ctrl,NPC_like,Cell cycle,MES and AP-1,1.195875938719837e-06,4,63,15,4,0
+scgpt_mmd,5,24h_vs_ctrl,NPC_like,Cell cycle,NPC markers,3.2376401470912697e-07,4,63,15,4,0
+scgpt_mmd,5,24h_vs_ctrl,NPC_like,Interferon and PD-L1,Cell cycle,6.470398687952184e-07,4,63,15,4,0
+scgpt_mmd,5,24h_vs_ctrl,NPC_like,Interferon and PD-L1,Interferon and PD-L1,-1.767519478335089e-06,4,63,15,0,4
+scgpt_mmd,5,24h_vs_ctrl,NPC_like,Interferon and PD-L1,MES and AP-1,6.325095256443092e-07,4,63,15,4,0
+scgpt_mmd,5,24h_vs_ctrl,NPC_like,Interferon and PD-L1,NPC markers,2.92462445372621e-07,4,63,15,4,0
+scgpt_mmd,5,24h_vs_ctrl,NPC_like,MES and AP-1,Cell cycle,1.890210512556223e-07,4,63,15,4,0
+scgpt_mmd,5,24h_vs_ctrl,NPC_like,MES and AP-1,Interferon and PD-L1,-4.3067070265578877e-07,4,63,15,0,4
+scgpt_mmd,5,24h_vs_ctrl,NPC_like,MES and AP-1,MES and AP-1,9.444417798931681e-07,4,63,15,4,0
+scgpt_mmd,5,24h_vs_ctrl,NPC_like,MES and AP-1,NPC markers,-5.383672885272972e-07,4,63,15,0,4
+scgpt_mmd,5,24h_vs_ctrl,NPC_like,NPC markers,Cell cycle,1.646318793291357e-06,4,63,15,4,0
+scgpt_mmd,5,24h_vs_ctrl,NPC_like,NPC markers,Interferon and PD-L1,4.223568410566259e-07,4,63,15,4,0
+scgpt_mmd,5,24h_vs_ctrl,NPC_like,NPC markers,MES and AP-1,1.9831504687317647e-06,4,63,15,4,0
+scgpt_mmd,5,24h_vs_ctrl,NPC_like,NPC markers,NPC markers,1.321805100928941e-07,4,63,15,4,0
+scgpt_mmd,5,24h_vs_ctrl,OPC_like,Cell cycle,Cell cycle,4.761272293762886e-06,4,21,3,4,0
+scgpt_mmd,5,24h_vs_ctrl,OPC_like,Cell cycle,Interferon and PD-L1,7.685565250881154e-08,4,21,3,3,1
+scgpt_mmd,5,24h_vs_ctrl,OPC_like,Cell cycle,MES and AP-1,1.236792456893454e-06,4,21,3,4,0
+scgpt_mmd,5,24h_vs_ctrl,OPC_like,Cell cycle,NPC markers,1.294922853389835e-07,4,21,3,2,2
+scgpt_mmd,5,24h_vs_ctrl,OPC_like,Interferon and PD-L1,Cell cycle,7.025668509186289e-07,4,21,3,4,0
+scgpt_mmd,5,24h_vs_ctrl,OPC_like,Interferon and PD-L1,Interferon and PD-L1,-2.2026809460840013e-06,4,21,3,0,4
+scgpt_mmd,5,24h_vs_ctrl,OPC_like,Interferon and PD-L1,MES and AP-1,8.168014460352424e-07,4,21,3,4,0
+scgpt_mmd,5,24h_vs_ctrl,OPC_like,Interferon and PD-L1,NPC markers,3.4840893192722433e-07,4,21,3,4,0
+scgpt_mmd,5,24h_vs_ctrl,OPC_like,MES and AP-1,Cell cycle,4.244087570270949e-08,4,21,3,2,2
+scgpt_mmd,5,24h_vs_ctrl,OPC_like,MES and AP-1,Interferon and PD-L1,-6.683104345484026e-07,4,21,3,0,4
+scgpt_mmd,5,24h_vs_ctrl,OPC_like,MES and AP-1,MES and AP-1,1.9131340422973153e-06,4,21,3,4,0
+scgpt_mmd,5,24h_vs_ctrl,OPC_like,MES and AP-1,NPC markers,-4.2142345790807667e-07,4,21,3,0,4
+scgpt_mmd,5,24h_vs_ctrl,OPC_like,NPC markers,Cell cycle,1.9283481407228464e-06,4,21,3,4,0
+scgpt_mmd,5,24h_vs_ctrl,OPC_like,NPC markers,Interferon and PD-L1,5.951887942501344e-07,4,21,3,4,0
+scgpt_mmd,5,24h_vs_ctrl,OPC_like,NPC markers,MES and AP-1,2.045645032922039e-06,4,21,3,4,0
+scgpt_mmd,5,24h_vs_ctrl,OPC_like,NPC markers,NPC markers,1.6823376114416538e-07,4,21,3,3,1
+scgpt_mmd,5,24h_vs_ctrl,all,Cell cycle,Cell cycle,4.773441673933121e-06,4,128,32,4,0
+scgpt_mmd,5,24h_vs_ctrl,all,Cell cycle,Interferon and PD-L1,3.877312124700439e-07,4,128,32,4,0
+scgpt_mmd,5,24h_vs_ctrl,all,Cell cycle,MES and AP-1,1.1674604252220888e-06,4,128,32,4,0
+scgpt_mmd,5,24h_vs_ctrl,all,Cell cycle,NPC markers,2.7845955585803495e-07,4,128,32,4,0
+scgpt_mmd,5,24h_vs_ctrl,all,Interferon and PD-L1,Cell cycle,7.259790493208129e-07,4,128,32,4,0
+scgpt_mmd,5,24h_vs_ctrl,all,Interferon and PD-L1,Interferon and PD-L1,-1.9887036728505336e-06,4,128,32,0,4
+scgpt_mmd,5,24h_vs_ctrl,all,Interferon and PD-L1,MES and AP-1,6.250205188962354e-07,4,128,32,4,0
+scgpt_mmd,5,24h_vs_ctrl,all,Interferon and PD-L1,NPC markers,3.032115856171913e-07,4,128,32,4,0
+scgpt_mmd,5,24h_vs_ctrl,all,MES and AP-1,Cell cycle,2.0808452916298847e-07,4,128,32,4,0
+scgpt_mmd,5,24h_vs_ctrl,all,MES and AP-1,Interferon and PD-L1,-4.971643932094594e-07,4,128,32,0,4
+scgpt_mmd,5,24h_vs_ctrl,all,MES and AP-1,MES and AP-1,1.277465827342894e-06,4,128,32,4,0
+scgpt_mmd,5,24h_vs_ctrl,all,MES and AP-1,NPC markers,-5.906157838353465e-07,4,128,32,0,4
+scgpt_mmd,5,24h_vs_ctrl,all,NPC markers,Cell cycle,1.860943683595906e-06,4,128,32,4,0
+scgpt_mmd,5,24h_vs_ctrl,all,NPC markers,Interferon and PD-L1,5.254163184531535e-07,4,128,32,4,0
+scgpt_mmd,5,24h_vs_ctrl,all,NPC markers,MES and AP-1,1.8624893982632784e-06,4,128,32,4,0
+scgpt_mmd,5,24h_vs_ctrl,all,NPC markers,NPC markers,1.3028853373953098e-07,4,128,32,4,0
+scgpt_mmd,11,1week_vs_24h,AC_like,Cell cycle,Cell cycle,-1.695103628662764e-05,4,18,3,0,4
+scgpt_mmd,11,1week_vs_24h,AC_like,Cell cycle,Interferon and PD-L1,4.532430193646426e-05,4,18,3,2,2
+scgpt_mmd,11,1week_vs_24h,AC_like,Cell cycle,MES and AP-1,2.90577497708e-06,4,18,3,2,2
+scgpt_mmd,11,1week_vs_24h,AC_like,Cell cycle,NPC markers,-6.091870091040619e-06,4,18,3,2,2
+scgpt_mmd,11,1week_vs_24h,AC_like,Interferon and PD-L1,Cell cycle,-8.492416327499029e-05,4,18,3,0,4
+scgpt_mmd,11,1week_vs_24h,AC_like,Interferon and PD-L1,Interferon and PD-L1,0.00017757637579046394,4,18,3,4,0
+scgpt_mmd,11,1week_vs_24h,AC_like,Interferon and PD-L1,MES and AP-1,1.689154396444792e-05,4,18,3,3,1
+scgpt_mmd,11,1week_vs_24h,AC_like,Interferon and PD-L1,NPC markers,2.960642541438574e-05,4,18,3,4,0
+scgpt_mmd,11,1week_vs_24h,AC_like,MES and AP-1,Cell cycle,-2.0965207795597962e-05,4,18,3,1,3
+scgpt_mmd,11,1week_vs_24h,AC_like,MES and AP-1,Interferon and PD-L1,5.773161956312022e-05,4,18,3,2,2
+scgpt_mmd,11,1week_vs_24h,AC_like,MES and AP-1,MES and AP-1,-7.9741109857423e-06,4,18,3,1,3
+scgpt_mmd,11,1week_vs_24h,AC_like,MES and AP-1,NPC markers,1.6035678527259717e-06,4,18,3,2,2
+scgpt_mmd,11,1week_vs_24h,AC_like,NPC markers,Cell cycle,-2.3692841068623238e-05,4,18,3,1,3
+scgpt_mmd,11,1week_vs_24h,AC_like,NPC markers,Interferon and PD-L1,0.0002076785949611282,4,18,3,3,1
+scgpt_mmd,11,1week_vs_24h,AC_like,NPC markers,MES and AP-1,-1.5232633813866414e-05,4,18,3,0,4
+scgpt_mmd,11,1week_vs_24h,AC_like,NPC markers,NPC markers,-2.356975505790615e-05,4,18,3,2,2
+scgpt_mmd,11,1week_vs_24h,MES_like,Cell cycle,Cell cycle,-3.685009687615093e-05,3,24,6,0,3
+scgpt_mmd,11,1week_vs_24h,MES_like,Cell cycle,Interferon and PD-L1,-2.1546710437784593e-05,3,24,6,1,2
+scgpt_mmd,11,1week_vs_24h,MES_like,Cell cycle,MES and AP-1,-4.021961558464682e-06,3,24,6,2,1
+scgpt_mmd,11,1week_vs_24h,MES_like,Cell cycle,NPC markers,-5.565325106241896e-06,3,24,6,1,2
+scgpt_mmd,11,1week_vs_24h,MES_like,Interferon and PD-L1,Cell cycle,-9.816553210838208e-05,3,24,6,0,3
+scgpt_mmd,11,1week_vs_24h,MES_like,Interferon and PD-L1,Interferon and PD-L1,0.00017596995652031144,3,24,6,3,0
+scgpt_mmd,11,1week_vs_24h,MES_like,Interferon and PD-L1,MES and AP-1,-6.106010914663784e-06,3,24,6,2,1
+scgpt_mmd,11,1week_vs_24h,MES_like,Interferon and PD-L1,NPC markers,1.6794821931389217e-05,3,24,6,1,2
+scgpt_mmd,11,1week_vs_24h,MES_like,MES and AP-1,Cell cycle,-6.173676350348008e-05,3,24,6,0,3
+scgpt_mmd,11,1week_vs_24h,MES_like,MES and AP-1,Interferon and PD-L1,4.076916229678318e-05,3,24,6,3,0
+scgpt_mmd,11,1week_vs_24h,MES_like,MES and AP-1,MES and AP-1,-2.7658864989158854e-05,3,24,6,1,2
+scgpt_mmd,11,1week_vs_24h,MES_like,MES and AP-1,NPC markers,-3.356564775458537e-06,3,24,6,2,1
+scgpt_mmd,11,1week_vs_24h,MES_like,NPC markers,Cell cycle,-5.9493394170810156e-05,3,24,6,0,3
+scgpt_mmd,11,1week_vs_24h,MES_like,NPC markers,Interferon and PD-L1,0.0002159911285464333,3,24,6,3,0
+scgpt_mmd,11,1week_vs_24h,MES_like,NPC markers,MES and AP-1,-3.566514472671164e-05,3,24,6,0,3
+scgpt_mmd,11,1week_vs_24h,MES_like,NPC markers,NPC markers,5.798910933661714e-05,3,24,6,2,1
+scgpt_mmd,11,1week_vs_24h,NPC_like,Cell cycle,Cell cycle,-2.8469852168200305e-05,4,63,15,1,3
+scgpt_mmd,11,1week_vs_24h,NPC_like,Cell cycle,Interferon and PD-L1,-1.3661917364521502e-05,4,63,15,3,1
+scgpt_mmd,11,1week_vs_24h,NPC_like,Cell cycle,MES and AP-1,8.009867087821478e-06,4,63,15,3,1
+scgpt_mmd,11,1week_vs_24h,NPC_like,Cell cycle,NPC markers,1.2215583410579713e-05,4,63,15,3,1
+scgpt_mmd,11,1week_vs_24h,NPC_like,Interferon and PD-L1,Cell cycle,-8.967824396674381e-05,4,63,15,0,4
+scgpt_mmd,11,1week_vs_24h,NPC_like,Interferon and PD-L1,Interferon and PD-L1,0.00031426464556709997,4,63,15,4,0
+scgpt_mmd,11,1week_vs_24h,NPC_like,Interferon and PD-L1,MES and AP-1,1.7900630609801738e-05,4,63,15,3,1
+scgpt_mmd,11,1week_vs_24h,NPC_like,Interferon and PD-L1,NPC markers,1.9107447315036552e-05,4,63,15,3,1
+scgpt_mmd,11,1week_vs_24h,NPC_like,MES and AP-1,Cell cycle,-1.87396308319876e-05,4,63,15,1,3
+scgpt_mmd,11,1week_vs_24h,NPC_like,MES and AP-1,Interferon and PD-L1,0.00015954649643387499,4,63,15,3,1
+scgpt_mmd,11,1week_vs_24h,NPC_like,MES and AP-1,MES and AP-1,6.6617153606784996e-06,4,63,15,3,1
+scgpt_mmd,11,1week_vs_24h,NPC_like,MES and AP-1,NPC markers,9.706047421786936e-06,4,63,15,3,1
+scgpt_mmd,11,1week_vs_24h,NPC_like,NPC markers,Cell cycle,-7.041631579340901e-05,4,63,15,0,4
+scgpt_mmd,11,1week_vs_24h,NPC_like,NPC markers,Interferon and PD-L1,0.000349669753632,4,63,15,4,0
+scgpt_mmd,11,1week_vs_24h,NPC_like,NPC markers,MES and AP-1,-3.748250310309231e-05,4,63,15,0,4
+scgpt_mmd,11,1week_vs_24h,NPC_like,NPC markers,NPC markers,5.912997971788768e-05,4,63,15,4,0
+scgpt_mmd,11,1week_vs_24h,OPC_like,Cell cycle,Cell cycle,-2.1302570985426428e-05,4,21,3,1,3
+scgpt_mmd,11,1week_vs_24h,OPC_like,Cell cycle,Interferon and PD-L1,6.998170374569982e-05,4,21,3,2,2
+scgpt_mmd,11,1week_vs_24h,OPC_like,Cell cycle,MES and AP-1,7.161612074924051e-06,4,21,3,3,1
+scgpt_mmd,11,1week_vs_24h,OPC_like,Cell cycle,NPC markers,1.1909009117516689e-05,4,21,3,3,1
+scgpt_mmd,11,1week_vs_24h,OPC_like,Interferon and PD-L1,Cell cycle,-7.678696601938816e-05,4,21,3,0,4
+scgpt_mmd,11,1week_vs_24h,OPC_like,Interferon and PD-L1,Interferon and PD-L1,0.000286278467683525,4,21,3,4,0
+scgpt_mmd,11,1week_vs_24h,OPC_like,Interferon and PD-L1,MES and AP-1,-2.9516530958062503e-05,4,21,3,0,4
+scgpt_mmd,11,1week_vs_24h,OPC_like,Interferon and PD-L1,NPC markers,-2.915178811235819e-06,4,21,3,2,2
+scgpt_mmd,11,1week_vs_24h,OPC_like,MES and AP-1,Cell cycle,-3.580504380806815e-05,4,21,3,0,4
+scgpt_mmd,11,1week_vs_24h,OPC_like,MES and AP-1,Interferon and PD-L1,0.00014801587803956644,4,21,3,3,1
+scgpt_mmd,11,1week_vs_24h,OPC_like,MES and AP-1,MES and AP-1,-2.8358106646919623e-05,4,21,3,0,4
+scgpt_mmd,11,1week_vs_24h,OPC_like,MES and AP-1,NPC markers,-1.717647910481901e-05,4,21,3,0,4
+scgpt_mmd,11,1week_vs_24h,OPC_like,NPC markers,Cell cycle,-6.470387779699237e-05,4,21,3,1,3
+scgpt_mmd,11,1week_vs_24h,OPC_like,NPC markers,Interferon and PD-L1,0.00021589138668782188,4,21,3,4,0
+scgpt_mmd,11,1week_vs_24h,OPC_like,NPC markers,MES and AP-1,-4.282569352653809e-05,4,21,3,0,4
+scgpt_mmd,11,1week_vs_24h,OPC_like,NPC markers,NPC markers,3.336636291350531e-05,4,21,3,2,2
+scgpt_mmd,11,1week_vs_24h,all,Cell cycle,Cell cycle,-2.806869588312111e-05,4,128,32,0,4
+scgpt_mmd,11,1week_vs_24h,all,Cell cycle,Interferon and PD-L1,3.1350973586251355e-06,4,128,32,2,2
+scgpt_mmd,11,1week_vs_24h,all,Cell cycle,MES and AP-1,6.151215984573355e-06,4,128,32,3,1
+scgpt_mmd,11,1week_vs_24h,all,Cell cycle,NPC markers,5.268169843475334e-06,4,128,32,3,1
+scgpt_mmd,11,1week_vs_24h,all,Interferon and PD-L1,Cell cycle,-9.009039786175686e-05,4,128,32,0,4
+scgpt_mmd,11,1week_vs_24h,all,Interferon and PD-L1,Interferon and PD-L1,0.000269628388195975,4,128,32,4,0
+scgpt_mmd,11,1week_vs_24h,all,Interferon and PD-L1,MES and AP-1,7.3460082603560295e-06,4,128,32,2,2
+scgpt_mmd,11,1week_vs_24h,all,Interferon and PD-L1,NPC markers,2.1661510118065053e-05,4,128,32,4,0
+scgpt_mmd,11,1week_vs_24h,all,MES and AP-1,Cell cycle,-2.9876180178689538e-05,4,128,32,1,3
+scgpt_mmd,11,1week_vs_24h,all,MES and AP-1,Interferon and PD-L1,0.00012072254139635448,4,128,32,3,1
+scgpt_mmd,11,1week_vs_24h,all,MES and AP-1,MES and AP-1,-5.929199460297241e-06,4,128,32,1,3
+scgpt_mmd,11,1week_vs_24h,all,MES and AP-1,NPC markers,3.6230776458978653e-06,4,128,32,2,2
+scgpt_mmd,11,1week_vs_24h,all,NPC markers,Cell cycle,-6.261892667680513e-05,4,128,32,0,4
+scgpt_mmd,11,1week_vs_24h,all,NPC markers,Interferon and PD-L1,0.00027573111219677496,4,128,32,4,0
+scgpt_mmd,11,1week_vs_24h,all,NPC markers,MES and AP-1,-3.470052524789935e-05,4,128,32,0,4
+scgpt_mmd,11,1week_vs_24h,all,NPC markers,NPC markers,3.950006066587923e-05,4,128,32,3,1
+scgpt_mmd,11,1week_vs_ctrl,AC_like,Cell cycle,Cell cycle,-0.0002174704723074432,4,18,3,1,3
+scgpt_mmd,11,1week_vs_ctrl,AC_like,Cell cycle,Interferon and PD-L1,7.637749604326316e-05,4,18,3,4,0
+scgpt_mmd,11,1week_vs_ctrl,AC_like,Cell cycle,MES and AP-1,-2.5009616365418205e-05,4,18,3,2,2
+scgpt_mmd,11,1week_vs_ctrl,AC_like,Cell cycle,NPC markers,-3.512620878608688e-05,4,18,3,1,3
+scgpt_mmd,11,1week_vs_ctrl,AC_like,Interferon and PD-L1,Cell cycle,3.984687282354571e-07,4,18,3,2,2
+scgpt_mmd,11,1week_vs_ctrl,AC_like,Interferon and PD-L1,Interferon and PD-L1,-1.3256189049563638e-05,4,18,3,3,1
+scgpt_mmd,11,1week_vs_ctrl,AC_like,Interferon and PD-L1,MES and AP-1,-7.738159865764311e-05,4,18,3,0,4
+scgpt_mmd,11,1week_vs_ctrl,AC_like,Interferon and PD-L1,NPC markers,-2.359591144339418e-05,4,18,3,2,2
+scgpt_mmd,11,1week_vs_ctrl,AC_like,MES and AP-1,Cell cycle,-1.339408572675893e-05,4,18,3,1,3
+scgpt_mmd,11,1week_vs_ctrl,AC_like,MES and AP-1,Interferon and PD-L1,8.021558460312084e-05,4,18,3,3,1
+scgpt_mmd,11,1week_vs_ctrl,AC_like,MES and AP-1,MES and AP-1,-6.912384378665593e-05,4,18,3,0,4
+scgpt_mmd,11,1week_vs_ctrl,AC_like,MES and AP-1,NPC markers,-2.8833670057792915e-05,4,18,3,1,3
+scgpt_mmd,11,1week_vs_ctrl,AC_like,NPC markers,Cell cycle,2.650563055794919e-05,4,18,3,3,1
+scgpt_mmd,11,1week_vs_ctrl,AC_like,NPC markers,Interferon and PD-L1,0.00015859810355321903,4,18,3,2,2
+scgpt_mmd,11,1week_vs_ctrl,AC_like,NPC markers,MES and AP-1,-7.372469281108351e-05,4,18,3,0,4
+scgpt_mmd,11,1week_vs_ctrl,AC_like,NPC markers,NPC markers,3.639921033027349e-05,4,18,3,3,1
+scgpt_mmd,11,1week_vs_ctrl,MES_like,Cell cycle,Cell cycle,-3.944334396994608e-05,3,24,6,1,2
+scgpt_mmd,11,1week_vs_ctrl,MES_like,Cell cycle,Interferon and PD-L1,-4.488983904592565e-05,3,24,6,1,2
+scgpt_mmd,11,1week_vs_ctrl,MES_like,Cell cycle,MES and AP-1,2.6875017586765654e-05,3,24,6,3,0
+scgpt_mmd,11,1week_vs_ctrl,MES_like,Cell cycle,NPC markers,-3.3647251257207245e-05,3,24,6,1,2
+scgpt_mmd,11,1week_vs_ctrl,MES_like,Interferon and PD-L1,Cell cycle,5.8302740702250354e-05,3,24,6,3,0
+scgpt_mmd,11,1week_vs_ctrl,MES_like,Interferon and PD-L1,Interferon and PD-L1,-0.00015948236371816853,3,24,6,2,1
+scgpt_mmd,11,1week_vs_ctrl,MES_like,Interferon and PD-L1,MES and AP-1,-4.025758486629153e-05,3,24,6,0,3
+scgpt_mmd,11,1week_vs_ctrl,MES_like,Interferon and PD-L1,NPC markers,-9.56571517841886e-05,3,24,6,1,2
+scgpt_mmd,11,1week_vs_ctrl,MES_like,MES and AP-1,Cell cycle,-2.4087396620113093e-05,3,24,6,1,2
+scgpt_mmd,11,1week_vs_ctrl,MES_like,MES and AP-1,Interferon and PD-L1,-2.8321846912143963e-05,3,24,6,2,1
+scgpt_mmd,11,1week_vs_ctrl,MES_like,MES and AP-1,MES and AP-1,-5.262781814963091e-05,3,24,6,0,3
+scgpt_mmd,11,1week_vs_ctrl,MES_like,MES and AP-1,NPC markers,-7.867137658949843e-05,3,24,6,1,2
+scgpt_mmd,11,1week_vs_ctrl,MES_like,NPC markers,Cell cycle,3.8624398560690075e-05,3,24,6,2,1
+scgpt_mmd,11,1week_vs_ctrl,MES_like,NPC markers,Interferon and PD-L1,9.651441844956667e-05,3,24,6,2,1
+scgpt_mmd,11,1week_vs_ctrl,MES_like,NPC markers,MES and AP-1,-4.8724689501492925e-05,3,24,6,0,3
+scgpt_mmd,11,1week_vs_ctrl,MES_like,NPC markers,NPC markers,4.3501071559138995e-05,3,24,6,1,2
+scgpt_mmd,11,1week_vs_ctrl,NPC_like,Cell cycle,Cell cycle,-0.00018095750056087523,4,63,15,0,4
+scgpt_mmd,11,1week_vs_ctrl,NPC_like,Cell cycle,Interferon and PD-L1,0.00016082452202677733,4,63,15,4,0
+scgpt_mmd,11,1week_vs_ctrl,NPC_like,Cell cycle,MES and AP-1,-6.560253268617089e-06,4,63,15,1,3
+scgpt_mmd,11,1week_vs_ctrl,NPC_like,Cell cycle,NPC markers,-4.517638444667682e-05,4,63,15,0,4
+scgpt_mmd,11,1week_vs_ctrl,NPC_like,Interferon and PD-L1,Cell cycle,1.7694037524051964e-05,4,63,15,2,2
+scgpt_mmd,11,1week_vs_ctrl,NPC_like,Interferon and PD-L1,Interferon and PD-L1,6.971680704734098e-05,4,63,15,2,2
+scgpt_mmd,11,1week_vs_ctrl,NPC_like,Interferon and PD-L1,MES and AP-1,5.071366649644915e-05,4,63,15,4,0
+scgpt_mmd,11,1week_vs_ctrl,NPC_like,Interferon and PD-L1,NPC markers,-1.2658988453040365e-05,4,63,15,2,2
+scgpt_mmd,11,1week_vs_ctrl,NPC_like,MES and AP-1,Cell cycle,2.900532740568451e-05,4,63,15,3,1
+scgpt_mmd,11,1week_vs_ctrl,NPC_like,MES and AP-1,Interferon and PD-L1,0.000173437263583725,4,63,15,4,0
+scgpt_mmd,11,1week_vs_ctrl,NPC_like,MES and AP-1,MES and AP-1,-1.7255105149160954e-05,4,63,15,0,4
+scgpt_mmd,11,1week_vs_ctrl,NPC_like,MES and AP-1,NPC markers,-3.130549885099754e-05,4,63,15,1,3
+scgpt_mmd,11,1week_vs_ctrl,NPC_like,NPC markers,Cell cycle,1.0954681783914566e-05,4,63,15,3,1
+scgpt_mmd,11,1week_vs_ctrl,NPC_like,NPC markers,Interferon and PD-L1,0.00030272946605685,4,63,15,4,0
+scgpt_mmd,11,1week_vs_ctrl,NPC_like,NPC markers,MES and AP-1,-1.2153862826380648e-05,4,63,15,1,3
+scgpt_mmd,11,1week_vs_ctrl,NPC_like,NPC markers,NPC markers,8.670103852633548e-06,4,63,15,2,2
+scgpt_mmd,11,1week_vs_ctrl,OPC_like,Cell cycle,Cell cycle,-0.00039307226734303324,4,21,3,1,3
+scgpt_mmd,11,1week_vs_ctrl,OPC_like,Cell cycle,Interferon and PD-L1,0.00021784077398477928,4,21,3,3,1
+scgpt_mmd,11,1week_vs_ctrl,OPC_like,Cell cycle,MES and AP-1,1.0566086984908907e-05,4,21,3,3,1
+scgpt_mmd,11,1week_vs_ctrl,OPC_like,Cell cycle,NPC markers,-5.269541225060314e-05,4,21,3,0,4
+scgpt_mmd,11,1week_vs_ctrl,OPC_like,Interferon and PD-L1,Cell cycle,6.657434732912796e-05,4,21,3,4,0
+scgpt_mmd,11,1week_vs_ctrl,OPC_like,Interferon and PD-L1,Interferon and PD-L1,0.0002556308500060595,4,21,3,3,1
+scgpt_mmd,11,1week_vs_ctrl,OPC_like,Interferon and PD-L1,MES and AP-1,3.272976255175308e-05,4,21,3,4,0
+scgpt_mmd,11,1week_vs_ctrl,OPC_like,Interferon and PD-L1,NPC markers,1.4443504824157571e-05,4,21,3,3,1
+scgpt_mmd,11,1week_vs_ctrl,OPC_like,MES and AP-1,Cell cycle,3.971536773404602e-05,4,21,3,3,1
+scgpt_mmd,11,1week_vs_ctrl,OPC_like,MES and AP-1,Interferon and PD-L1,0.00022704347429679014,4,21,3,4,0
+scgpt_mmd,11,1week_vs_ctrl,OPC_like,MES and AP-1,MES and AP-1,-2.365622276556678e-05,4,21,3,0,4
+scgpt_mmd,11,1week_vs_ctrl,OPC_like,MES and AP-1,NPC markers,-2.9970644845889183e-05,4,21,3,0,4
+scgpt_mmd,11,1week_vs_ctrl,OPC_like,NPC markers,Cell cycle,1.2125215789637878e-05,4,21,3,3,1
+scgpt_mmd,11,1week_vs_ctrl,OPC_like,NPC markers,Interferon and PD-L1,0.00019386697749719723,4,21,3,4,0
+scgpt_mmd,11,1week_vs_ctrl,OPC_like,NPC markers,MES and AP-1,-1.1879285239047022e-05,4,21,3,1,3
+scgpt_mmd,11,1week_vs_ctrl,OPC_like,NPC markers,NPC markers,2.7220245328855098e-05,4,21,3,2,2
+scgpt_mmd,11,1week_vs_ctrl,all,Cell cycle,Cell cycle,-0.00018133266712535,4,128,32,0,4
+scgpt_mmd,11,1week_vs_ctrl,all,Cell cycle,Interferon and PD-L1,0.00011478387386884906,4,128,32,4,0
+scgpt_mmd,11,1week_vs_ctrl,all,Cell cycle,MES and AP-1,-3.0228451350922114e-06,4,128,32,1,3
+scgpt_mmd,11,1week_vs_ctrl,all,Cell cycle,NPC markers,-4.088465720997192e-05,4,128,32,0,4
+scgpt_mmd,11,1week_vs_ctrl,all,Interferon and PD-L1,Cell cycle,2.9456419269990874e-05,4,128,32,4,0
+scgpt_mmd,11,1week_vs_ctrl,all,Interferon and PD-L1,Interferon and PD-L1,6.240191942195083e-05,4,128,32,3,1
+scgpt_mmd,11,1week_vs_ctrl,all,Interferon and PD-L1,MES and AP-1,1.0186006875301246e-05,4,128,32,3,1
+scgpt_mmd,11,1week_vs_ctrl,all,Interferon and PD-L1,NPC markers,-2.1181078409426846e-05,4,128,32,1,3
+scgpt_mmd,11,1week_vs_ctrl,all,MES and AP-1,Cell cycle,1.0022477681559394e-05,4,128,32,3,1
+scgpt_mmd,11,1week_vs_ctrl,all,MES and AP-1,Interferon and PD-L1,0.0001322875814366512,4,128,32,4,0
+scgpt_mmd,11,1week_vs_ctrl,all,MES and AP-1,MES and AP-1,-3.314508649054915e-05,4,128,32,0,4
+scgpt_mmd,11,1week_vs_ctrl,all,MES and AP-1,NPC markers,-3.889600475304178e-05,4,128,32,0,4
+scgpt_mmd,11,1week_vs_ctrl,all,NPC markers,Cell cycle,1.583054745424306e-05,4,128,32,3,1
+scgpt_mmd,11,1week_vs_ctrl,all,NPC markers,Interferon and PD-L1,0.00022912698295834998,4,128,32,4,0
+scgpt_mmd,11,1week_vs_ctrl,all,NPC markers,MES and AP-1,-3.068880869250279e-05,4,128,32,0,4
+scgpt_mmd,11,1week_vs_ctrl,all,NPC markers,NPC markers,2.121748707393641e-05,4,128,32,2,2
+scgpt_mmd,11,24h_vs_ctrl,AC_like,Cell cycle,Cell cycle,-0.00020051940646223097,4,18,3,2,2
+scgpt_mmd,11,24h_vs_ctrl,AC_like,Cell cycle,Interferon and PD-L1,3.105317364315089e-05,4,18,3,2,2
+scgpt_mmd,11,24h_vs_ctrl,AC_like,Cell cycle,MES and AP-1,-2.7915391456189884e-05,4,18,3,2,2
+scgpt_mmd,11,24h_vs_ctrl,AC_like,Cell cycle,NPC markers,-2.9034338012934313e-05,4,18,3,1,3
+scgpt_mmd,11,24h_vs_ctrl,AC_like,Interferon and PD-L1,Cell cycle,8.532263200320797e-05,4,18,3,4,0
+scgpt_mmd,11,24h_vs_ctrl,AC_like,Interferon and PD-L1,Interferon and PD-L1,-0.00019083254665015,4,18,3,1,3
+scgpt_mmd,11,24h_vs_ctrl,AC_like,Interferon and PD-L1,MES and AP-1,-9.427314307681801e-05,4,18,3,0,4
+scgpt_mmd,11,24h_vs_ctrl,AC_like,Interferon and PD-L1,NPC markers,-5.320234231473787e-05,4,18,3,1,3
+scgpt_mmd,11,24h_vs_ctrl,AC_like,MES and AP-1,Cell cycle,7.571122296212707e-06,4,18,3,3,1
+scgpt_mmd,11,24h_vs_ctrl,AC_like,MES and AP-1,Interferon and PD-L1,2.2483973225443724e-05,4,18,3,1,3
+scgpt_mmd,11,24h_vs_ctrl,AC_like,MES and AP-1,MES and AP-1,-6.114973348303465e-05,4,18,3,0,4
+scgpt_mmd,11,24h_vs_ctrl,AC_like,MES and AP-1,NPC markers,-3.0437237455771537e-05,4,18,3,2,2
+scgpt_mmd,11,24h_vs_ctrl,AC_like,NPC markers,Cell cycle,5.019846958020935e-05,4,18,3,4,0
+scgpt_mmd,11,24h_vs_ctrl,AC_like,NPC markers,Interferon and PD-L1,-4.908048413197595e-05,4,18,3,2,2
+scgpt_mmd,11,24h_vs_ctrl,AC_like,NPC markers,MES and AP-1,-5.8492057178227697e-05,4,18,3,0,4
+scgpt_mmd,11,24h_vs_ctrl,AC_like,NPC markers,NPC markers,5.996896197757451e-05,4,18,3,4,0
+scgpt_mmd,11,24h_vs_ctrl,MES_like,Cell cycle,Cell cycle,-2.5932519444381743e-06,3,24,6,2,1
+scgpt_mmd,11,24h_vs_ctrl,MES_like,Cell cycle,Interferon and PD-L1,-2.334312375748135e-05,3,24,6,2,1
+scgpt_mmd,11,24h_vs_ctrl,MES_like,Cell cycle,MES and AP-1,3.0896982934791595e-05,3,24,6,2,1
+scgpt_mmd,11,24h_vs_ctrl,MES_like,Cell cycle,NPC markers,-2.8081925241470646e-05,3,24,6,1,2
+scgpt_mmd,11,24h_vs_ctrl,MES_like,Interferon and PD-L1,Cell cycle,0.00015646826795996668,3,24,6,3,0
+scgpt_mmd,11,24h_vs_ctrl,MES_like,Interferon and PD-L1,Interferon and PD-L1,-0.0003354523190257941,3,24,6,0,3
+scgpt_mmd,11,24h_vs_ctrl,MES_like,Interferon and PD-L1,MES and AP-1,-3.4151576983276755e-05,3,24,6,0,3
+scgpt_mmd,11,24h_vs_ctrl,MES_like,Interferon and PD-L1,NPC markers,-0.00011245197795989428,3,24,6,1,2
+scgpt_mmd,11,24h_vs_ctrl,MES_like,MES and AP-1,Cell cycle,3.76493711276756e-05,3,24,6,2,1
+scgpt_mmd,11,24h_vs_ctrl,MES_like,MES and AP-1,Interferon and PD-L1,-6.909100678361098e-05,3,24,6,1,2
+scgpt_mmd,11,24h_vs_ctrl,MES_like,MES and AP-1,MES and AP-1,-2.4968954676296562e-05,3,24,6,1,2
+scgpt_mmd,11,24h_vs_ctrl,MES_like,MES and AP-1,NPC markers,-7.53148166647047e-05,3,24,6,1,2
+scgpt_mmd,11,24h_vs_ctrl,MES_like,NPC markers,Cell cycle,9.811779091247689e-05,3,24,6,3,0
+scgpt_mmd,11,24h_vs_ctrl,MES_like,NPC markers,Interferon and PD-L1,-0.00011947670039563777,3,24,6,1,2
+scgpt_mmd,11,24h_vs_ctrl,MES_like,NPC markers,MES and AP-1,-1.3059546593770696e-05,3,24,6,1,2
+scgpt_mmd,11,24h_vs_ctrl,MES_like,NPC markers,NPC markers,-1.4488028076205714e-05,3,24,6,1,2
+scgpt_mmd,11,24h_vs_ctrl,NPC_like,Cell cycle,Cell cycle,-0.00015248766430883776,4,63,15,0,4
+scgpt_mmd,11,24h_vs_ctrl,NPC_like,Cell cycle,Interferon and PD-L1,0.00017448646303814327,4,63,15,4,0
+scgpt_mmd,11,24h_vs_ctrl,NPC_like,Cell cycle,MES and AP-1,-1.4570117855328135e-05,4,63,15,2,2
+scgpt_mmd,11,24h_vs_ctrl,NPC_like,Cell cycle,NPC markers,-5.7391964219277725e-05,4,63,15,0,4
+scgpt_mmd,11,24h_vs_ctrl,NPC_like,Interferon and PD-L1,Cell cycle,0.00010737227967181154,4,63,15,4,0
+scgpt_mmd,11,24h_vs_ctrl,NPC_like,Interferon and PD-L1,Interferon and PD-L1,-0.0002445478457957,4,63,15,0,4
+scgpt_mmd,11,24h_vs_ctrl,NPC_like,Interferon and PD-L1,MES and AP-1,3.2813047710078536e-05,4,63,15,4,0
+scgpt_mmd,11,24h_vs_ctrl,NPC_like,Interferon and PD-L1,NPC markers,-3.176643713231897e-05,4,63,15,1,3
+scgpt_mmd,11,24h_vs_ctrl,NPC_like,MES and AP-1,Cell cycle,4.774495710080373e-05,4,63,15,4,0
+scgpt_mmd,11,24h_vs_ctrl,NPC_like,MES and AP-1,Interferon and PD-L1,1.3890752597958431e-05,4,63,15,1,3
+scgpt_mmd,11,24h_vs_ctrl,NPC_like,MES and AP-1,MES and AP-1,-2.3916822556202533e-05,4,63,15,0,4
+scgpt_mmd,11,24h_vs_ctrl,NPC_like,MES and AP-1,NPC markers,-4.101154081581626e-05,4,63,15,0,4
+scgpt_mmd,11,24h_vs_ctrl,NPC_like,NPC markers,Cell cycle,8.137100030578847e-05,4,63,15,4,0
+scgpt_mmd,11,24h_vs_ctrl,NPC_like,NPC markers,Interferon and PD-L1,-4.694026574723866e-05,4,63,15,1,3
+scgpt_mmd,11,24h_vs_ctrl,NPC_like,NPC markers,MES and AP-1,2.5328640958832693e-05,4,63,15,4,0
+scgpt_mmd,11,24h_vs_ctrl,NPC_like,NPC markers,NPC markers,-5.045987199990454e-05,4,63,15,0,4
+scgpt_mmd,11,24h_vs_ctrl,OPC_like,Cell cycle,Cell cycle,-0.0003717697200044999,4,21,3,1,3
+scgpt_mmd,11,24h_vs_ctrl,OPC_like,Cell cycle,Interferon and PD-L1,0.00014785907114853167,4,21,3,4,0
+scgpt_mmd,11,24h_vs_ctrl,OPC_like,Cell cycle,MES and AP-1,3.4044733183691295e-06,4,21,3,2,2
+scgpt_mmd,11,24h_vs_ctrl,OPC_like,Cell cycle,NPC markers,-6.460442796195114e-05,4,21,3,0,4
+scgpt_mmd,11,24h_vs_ctrl,OPC_like,Interferon and PD-L1,Cell cycle,0.00014336131971499677,4,21,3,4,0
+scgpt_mmd,11,24h_vs_ctrl,OPC_like,Interferon and PD-L1,Interferon and PD-L1,-3.0647621315452876e-05,4,21,3,1,3
+scgpt_mmd,11,24h_vs_ctrl,OPC_like,Interferon and PD-L1,MES and AP-1,6.224629669304704e-05,4,21,3,4,0
+scgpt_mmd,11,24h_vs_ctrl,OPC_like,Interferon and PD-L1,NPC markers,1.7358682271151338e-05,4,21,3,3,1
+scgpt_mmd,11,24h_vs_ctrl,OPC_like,MES and AP-1,Cell cycle,7.55204055167199e-05,4,21,3,4,0
+scgpt_mmd,11,24h_vs_ctrl,OPC_like,MES and AP-1,Interferon and PD-L1,7.902760626164748e-05,4,21,3,3,1
+scgpt_mmd,11,24h_vs_ctrl,OPC_like,MES and AP-1,MES and AP-1,4.701880243374035e-06,4,21,3,2,2
+scgpt_mmd,11,24h_vs_ctrl,OPC_like,MES and AP-1,NPC markers,-1.2794162785212393e-05,4,21,3,0,4
+scgpt_mmd,11,24h_vs_ctrl,OPC_like,NPC markers,Cell cycle,7.682909335922402e-05,4,21,3,4,0
+scgpt_mmd,11,24h_vs_ctrl,OPC_like,NPC markers,Interferon and PD-L1,-2.20243800868052e-05,4,21,3,1,3
+scgpt_mmd,11,24h_vs_ctrl,OPC_like,NPC markers,MES and AP-1,3.094640851486474e-05,4,21,3,4,0
+scgpt_mmd,11,24h_vs_ctrl,OPC_like,NPC markers,NPC markers,-6.146123723736665e-06,4,21,3,3,1
+scgpt_mmd,11,24h_vs_ctrl,all,Cell cycle,Cell cycle,-0.00015326399261534672,4,128,32,0,4
+scgpt_mmd,11,24h_vs_ctrl,all,Cell cycle,Interferon and PD-L1,0.00011164879015266983,4,128,32,4,0
+scgpt_mmd,11,24h_vs_ctrl,all,Cell cycle,MES and AP-1,-9.174060096484027e-06,4,128,32,2,2
+scgpt_mmd,11,24h_vs_ctrl,all,Cell cycle,NPC markers,-4.615281613951083e-05,4,128,32,0,4
+scgpt_mmd,11,24h_vs_ctrl,all,Interferon and PD-L1,Cell cycle,0.00011954680485355783,4,128,32,4,0
+scgpt_mmd,11,24h_vs_ctrl,all,Interferon and PD-L1,Interferon and PD-L1,-0.00020722649423985648,4,128,32,0,4
+scgpt_mmd,11,24h_vs_ctrl,all,Interferon and PD-L1,MES and AP-1,2.8399988423188915e-06,4,128,32,2,2
+scgpt_mmd,11,24h_vs_ctrl,all,Interferon and PD-L1,NPC markers,-4.284259830454688e-05,4,128,32,1,3
+scgpt_mmd,11,24h_vs_ctrl,all,MES and AP-1,Cell cycle,3.9898657632875256e-05,4,128,32,4,0
+scgpt_mmd,11,24h_vs_ctrl,all,MES and AP-1,Interferon and PD-L1,1.1565036402320518e-05,4,128,32,2,2
+scgpt_mmd,11,24h_vs_ctrl,all,MES and AP-1,MES and AP-1,-2.7215884074394125e-05,4,128,32,0,4
+scgpt_mmd,11,24h_vs_ctrl,all,MES and AP-1,NPC markers,-4.25190864916658e-05,4,128,32,0,4
+scgpt_mmd,11,24h_vs_ctrl,all,NPC markers,Cell cycle,7.844947504053422e-05,4,128,32,4,0
+scgpt_mmd,11,24h_vs_ctrl,all,NPC markers,Interferon and PD-L1,-4.660410741052472e-05,4,128,32,2,2
+scgpt_mmd,11,24h_vs_ctrl,all,NPC markers,MES and AP-1,4.011718829133315e-06,4,128,32,3,1
+scgpt_mmd,11,24h_vs_ctrl,all,NPC markers,NPC markers,-1.8282572000316577e-05,4,128,32,1,3

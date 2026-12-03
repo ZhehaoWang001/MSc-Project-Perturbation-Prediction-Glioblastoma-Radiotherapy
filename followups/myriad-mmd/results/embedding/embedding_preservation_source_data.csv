@@ -1,0 +1,8 @@
+comparison,branch,median_top30_jaccard,family
+noMMD vs MMD-selected,scGPT token,0.875,scGPT
+noMMD vs MMD-selected,scGenePT token,0.7647058823529411,scGenePT
+noMMD vs MMD-selected,scGenePT GO projection,0.1111111111111111,scGenePT
+noMMD vs MMD-selected,scGenePT static fusion,0.4634146341463415,scGenePT
+scGenePT epoch28 vs epoch57,Token,1.0,scGenePT
+scGenePT epoch28 vs epoch57,GO projection,0.7647058823529411,scGenePT
+scGenePT epoch28 vs epoch57,Static fusion,0.935483870967742,scGenePT

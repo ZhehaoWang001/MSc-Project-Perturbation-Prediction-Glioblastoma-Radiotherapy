@@ -1,0 +1,5 @@
+model,condition,n_graph_rows,n_features,native_graph_repeated_truth_variance_retained_percent
+scgenept_noreg,IR-24h,2265,2516,0.2941682604353997
+scgenept_mmd,IR-24h,2265,2516,1.7181174762971871
+scgenept_noreg,IR-1week,935,2516,0.13149480894925905
+scgenept_mmd,IR-1week,935,2516,1.4037689412642558
