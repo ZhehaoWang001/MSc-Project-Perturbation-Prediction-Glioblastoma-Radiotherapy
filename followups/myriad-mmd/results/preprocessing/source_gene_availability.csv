@@ -1,0 +1,12 @@
+human_gene,mouse_gene,mapped,expression_filter_pass,expressing_nuclei,in_scgpt_vocabulary,inherited_hvg,retained_common_axis,exclusion_reason
+STAT1,Stat1,True,True,14934,True,False,False,not_in_inherited_HVG_set
+ATM,Atm,True,True,9525,True,False,False,not_in_inherited_HVG_set
+PRKDC,Prkdc,True,True,7795,True,False,False,not_in_inherited_HVG_set
+CHEK1,Chek1,True,True,2316,True,False,False,not_in_inherited_HVG_set
+CDKN1A,Cdkn1a,True,True,3739,True,False,False,not_in_inherited_HVG_set
+STAT3,Stat3,True,True,13634,True,False,False,not_in_inherited_HVG_set
+RELA,Rela,True,True,2186,True,False,False,not_in_inherited_HVG_set
+IRF9,Irf9,True,True,6227,True,False,False,not_in_inherited_HVG_set
+NFKB1,Nfkb1,True,True,11005,True,False,False,not_in_inherited_HVG_set
+OSMR,Osmr,True,True,3567,True,True,True,retained
+ENTPD1,Entpd1,True,True,2021,True,True,True,retained

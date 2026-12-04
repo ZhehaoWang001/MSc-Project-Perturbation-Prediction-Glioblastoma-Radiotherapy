@@ -1,0 +1,109 @@
+panel,metric,model,label,condition,value
+a,PCC-delta,scgpt_noreg,scGPT · no MMD,IR-24h,0.7776064688859665
+a,PCC-delta,scgpt_noreg,scGPT · no MMD,IR-1week,0.8398672251093466
+a,PCC-delta,scgpt_mmd,scGPT · MMD 0.1,IR-24h,0.8881227608425006
+a,PCC-delta,scgpt_mmd,scGPT · MMD 0.1,IR-1week,0.8961763475051074
+a,PCC-delta,scgpt_mmd_floor,"scGPT · MMD 0.1, floored",IR-24h,0.8957001995356673
+a,PCC-delta,scgpt_mmd_floor,"scGPT · MMD 0.1, floored",IR-1week,0.8984004056681343
+a,PCC-delta,scgenept_noreg,scGenePT · no MMD,IR-24h,0.950812635101914
+a,PCC-delta,scgenept_noreg,scGenePT · no MMD,IR-1week,0.9509006537519008
+a,PCC-delta,scgenept_mmd,scGenePT · MMD 0.1,IR-24h,0.950083409269338
+a,PCC-delta,scgenept_mmd,scGenePT · MMD 0.1,IR-1week,0.952187347858069
+a,PCC-delta,seen_condition_mean,Train condition mean,IR-24h,0.9763563298112872
+a,PCC-delta,seen_condition_mean,Train condition mean,IR-1week,0.9737843212891972
+a,PCC-delta,train_mean_shift,Train mean shift,IR-24h,0.942962805842778
+a,PCC-delta,train_mean_shift,Train mean shift,IR-1week,0.9373055126580226
+a,PCC-delta,train_mean_shift_floor,"Train mean shift, floored",IR-24h,0.9068591705598544
+a,PCC-delta,train_mean_shift_floor,"Train mean shift, floored",IR-1week,0.903619292667296
+a,PCC-delta,train_condition_resample,Train condition resample,IR-24h,0.9526309486238916
+a,PCC-delta,train_condition_resample,Train condition resample,IR-1week,0.9484081742232524
+b,MSE,scgpt_noreg,scGPT · no MMD,IR-24h,0.0074225310854411
+b,MSE,scgpt_noreg,scGPT · no MMD,IR-1week,0.0084503126472198
+b,MSE,scgpt_mmd,scGPT · MMD 0.1,IR-24h,0.0035635736437711
+b,MSE,scgpt_mmd,scGPT · MMD 0.1,IR-1week,0.0055499389002614
+b,MSE,scgpt_mmd_floor,"scGPT · MMD 0.1, floored",IR-24h,0.0038814358211372
+b,MSE,scgpt_mmd_floor,"scGPT · MMD 0.1, floored",IR-1week,0.0065121120720547
+b,MSE,scgenept_noreg,scGenePT · no MMD,IR-24h,0.00127787025772
+b,MSE,scgenept_noreg,scGenePT · no MMD,IR-1week,0.0021266331929123
+b,MSE,scgenept_mmd,scGenePT · MMD 0.1,IR-24h,0.0018792052113252
+b,MSE,scgenept_mmd,scGenePT · MMD 0.1,IR-1week,0.0032989985805041
+b,MSE,seen_condition_mean,Train condition mean,IR-24h,0.0005989328285308
+b,MSE,seen_condition_mean,Train condition mean,IR-1week,0.0011481717765109
+b,MSE,train_mean_shift,Train mean shift,IR-24h,0.0014148249961597
+b,MSE,train_mean_shift,Train mean shift,IR-1week,0.0026276901298184
+b,MSE,train_mean_shift_floor,"Train mean shift, floored",IR-24h,0.0025408282966147
+b,MSE,train_mean_shift_floor,"Train mean shift, floored",IR-1week,0.0043135921575288
+b,MSE,train_condition_resample,Train condition resample,IR-24h,0.0012865572272199
+b,MSE,train_condition_resample,Train condition resample,IR-1week,0.0022480905363681
+c,E-distance,scgpt_noreg,scGPT · no MMD,IR-24h,9.0942589512155
+c,E-distance,scgpt_noreg,scGPT · no MMD,IR-1week,8.32903101988716
+c,E-distance,scgpt_mmd,scGPT · MMD 0.1,IR-24h,0.4543096198293668
+c,E-distance,scgpt_mmd,scGPT · MMD 0.1,IR-1week,0.821589838402403
+c,E-distance,scgpt_mmd_floor,"scGPT · MMD 0.1, floored",IR-24h,2.943992230973734
+c,E-distance,scgpt_mmd_floor,"scGPT · MMD 0.1, floored",IR-1week,3.3040937676343987
+c,E-distance,scgenept_noreg,scGenePT · no MMD,IR-24h,13.196547398938968
+c,E-distance,scgenept_noreg,scGenePT · no MMD,IR-1week,13.748094112853224
+c,E-distance,scgenept_mmd,scGenePT · MMD 0.1,IR-24h,10.80635496180929
+c,E-distance,scgenept_mmd,scGenePT · MMD 0.1,IR-1week,11.228771295388242
+c,E-distance,seen_condition_mean,Train condition mean,IR-24h,15.033264876608923
+c,E-distance,seen_condition_mean,Train condition mean,IR-1week,14.911210399700373
+c,E-distance,train_mean_shift,Train mean shift,IR-24h,0.215582153937035
+c,E-distance,train_mean_shift,Train mean shift,IR-1week,0.420426146764747
+c,E-distance,train_mean_shift_floor,"Train mean shift, floored",IR-24h,0.3076017542687097
+c,E-distance,train_mean_shift_floor,"Train mean shift, floored",IR-1week,0.5454565467902626
+c,E-distance,train_condition_resample,Train condition resample,IR-24h,0.1732408820846487
+c,E-distance,train_condition_resample,Train condition resample,IR-1week,0.3561062910904695
+d,Variance-retained-percent,scgpt_noreg,scGPT · no MMD,IR-24h,4.587059770053547
+d,Variance-retained-percent,scgpt_noreg,scGPT · no MMD,IR-1week,6.356478520658532
+d,Variance-retained-percent,scgpt_mmd,scGPT · MMD 0.1,IR-24h,81.62459836468257
+d,Variance-retained-percent,scgpt_mmd,scGPT · MMD 0.1,IR-1week,74.04537549265359
+d,Variance-retained-percent,scgpt_mmd_floor,"scGPT · MMD 0.1, floored",IR-24h,30.14424367324565
+d,Variance-retained-percent,scgpt_mmd_floor,"scGPT · MMD 0.1, floored",IR-1week,29.075672147777283
+d,Variance-retained-percent,scgenept_noreg,scGenePT · no MMD,IR-24h,0.2922589344987257
+d,Variance-retained-percent,scgenept_noreg,scGenePT · no MMD,IR-1week,0.1303506968318537
+d,Variance-retained-percent,scgenept_mmd,scGenePT · MMD 0.1,IR-24h,1.718547043386096
+d,Variance-retained-percent,scgenept_mmd,scGenePT · MMD 0.1,IR-1week,1.3971430280053896
+d,Variance-retained-percent,seen_condition_mean,Train condition mean,IR-24h,2.6675103786327672e-27
+d,Variance-retained-percent,seen_condition_mean,Train condition mean,IR-1week,5.29141218615753e-28
+d,Variance-retained-percent,train_mean_shift,Train mean shift,IR-24h,93.61039804419552
+d,Variance-retained-percent,train_mean_shift,Train mean shift,IR-1week,98.76006401972704
+d,Variance-retained-percent,train_mean_shift_floor,"Train mean shift, floored",IR-24h,89.02123268546478
+d,Variance-retained-percent,train_mean_shift_floor,"Train mean shift, floored",IR-1week,93.0437471973715
+d,Variance-retained-percent,train_condition_resample,Train condition resample,IR-24h,97.54235030769932
+d,Variance-retained-percent,train_condition_resample,Train condition resample,IR-1week,97.8501309089554
+e,pc20_variance_retained_percent,scgpt_noreg,scGPT · no MMD,IR-24h,1.6991903731054143
+e,pc20_variance_retained_percent,scgpt_noreg,scGPT · no MMD,IR-1week,4.185495353348871
+e,pc20_variance_retained_percent,scgpt_mmd,scGPT · MMD 0.1,IR-24h,54.80104521418594
+e,pc20_variance_retained_percent,scgpt_mmd,scGPT · MMD 0.1,IR-1week,46.21331217139031
+e,pc20_variance_retained_percent,scgpt_mmd_floor,"scGPT · MMD 0.1, floored",IR-24h,34.56022066453155
+e,pc20_variance_retained_percent,scgpt_mmd_floor,"scGPT · MMD 0.1, floored",IR-1week,31.70254635221392
+e,pc20_variance_retained_percent,scgenept_noreg,scGenePT · no MMD,IR-24h,0.2121032967310566
+e,pc20_variance_retained_percent,scgenept_noreg,scGenePT · no MMD,IR-1week,0.0557783963829494
+e,pc20_variance_retained_percent,scgenept_mmd,scGenePT · MMD 0.1,IR-24h,1.0479701375890758
+e,pc20_variance_retained_percent,scgenept_mmd,scGenePT · MMD 0.1,IR-1week,1.0296015342698852
+e,pc20_variance_retained_percent,seen_condition_mean,Train condition mean,IR-24h,2.2397153792108573e-28
+e,pc20_variance_retained_percent,seen_condition_mean,Train condition mean,IR-1week,9.169793594572903e-29
+e,pc20_variance_retained_percent,train_mean_shift,Train mean shift,IR-24h,120.15499625283108
+e,pc20_variance_retained_percent,train_mean_shift,Train mean shift,IR-1week,115.40113603864204
+e,pc20_variance_retained_percent,train_mean_shift_floor,"Train mean shift, floored",IR-24h,112.64947206411068
+e,pc20_variance_retained_percent,train_mean_shift_floor,"Train mean shift, floored",IR-1week,107.17816843900842
+e,pc20_variance_retained_percent,train_condition_resample,Train condition resample,IR-24h,97.44001215066
+e,pc20_variance_retained_percent,train_condition_resample,Train condition resample,IR-1week,98.7035687917853
+f,negative_value_fraction,scgpt_noreg,scGPT · no MMD,IR-24h,0.0148463141374
+f,negative_value_fraction,scgpt_noreg,scGPT · no MMD,IR-1week,0.12309312690794
+f,negative_value_fraction,scgpt_mmd,scGPT · MMD 0.1,IR-24h,8.24889492167685
+f,negative_value_fraction,scgpt_mmd,scGPT · MMD 0.1,IR-1week,6.1396710951649
+f,negative_value_fraction,scgpt_mmd_floor,"scGPT · MMD 0.1, floored",IR-24h,0.0
+f,negative_value_fraction,scgpt_mmd_floor,"scGPT · MMD 0.1, floored",IR-1week,0.0
+f,negative_value_fraction,scgenept_noreg,scGenePT · no MMD,IR-24h,0.0
+f,negative_value_fraction,scgenept_noreg,scGenePT · no MMD,IR-1week,0.0
+f,negative_value_fraction,scgenept_mmd,scGenePT · MMD 0.1,IR-24h,0.0
+f,negative_value_fraction,scgenept_mmd,scGenePT · MMD 0.1,IR-1week,0.0
+f,negative_value_fraction,seen_condition_mean,Train condition mean,IR-24h,0.0
+f,negative_value_fraction,seen_condition_mean,Train condition mean,IR-1week,0.0
+f,negative_value_fraction,train_mean_shift,Train mean shift,IR-24h,20.04066829622638
+f,negative_value_fraction,train_mean_shift,Train mean shift,IR-1week,22.778222578062447
+f,negative_value_fraction,train_mean_shift_floor,"Train mean shift, floored",IR-24h,0.0
+f,negative_value_fraction,train_mean_shift_floor,"Train mean shift, floored",IR-1week,0.0
+f,negative_value_fraction,train_condition_resample,Train condition resample,IR-24h,0.0
+f,negative_value_fraction,train_condition_resample,Train condition resample,IR-1week,0.0

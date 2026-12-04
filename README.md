@@ -8,6 +8,12 @@ The project scripts were run on the **UCL Myriad cluster**. The supplied batch
 jobs use Sun Grid Engine (`qsub`), UCL software modules and the recorded Python
 environments. Start with the [Myriad setup guide](docs/SETUP.md).
 
+## Myriad MMD follow-up
+
+The [MMD follow-up](followups/myriad-mmd/README.md) contains the revised
+scGPT and scGenePT code, separate 24-hour and one-week results, and
+the analysis instructions. The original MSc workflows are listed below.
+
 ## Project structure
 
 | Folder | Contents |

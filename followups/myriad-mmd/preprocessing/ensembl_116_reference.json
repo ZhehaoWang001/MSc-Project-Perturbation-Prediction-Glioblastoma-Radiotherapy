@@ -1,0 +1,30 @@
+{
+  "database": "ensembl_mart_116",
+  "release": "Ensembl Genes 116",
+  "retrieved_utc": "2026-10-13T22:00:19.849001+00:00",
+  "endpoint": "https://www.ensembl.org/biomart/martservice",
+  "dataset": "mmusculus_gene_ensembl",
+  "attributes": [
+    "ensembl_gene_id",
+    "external_gene_name",
+    "hsapiens_homolog_ensembl_gene",
+    "hsapiens_homolog_associated_gene_name",
+    "hsapiens_homolog_orthology_type",
+    "hsapiens_homolog_orthology_confidence",
+    "hsapiens_homolog_perc_id",
+    "hsapiens_homolog_perc_id_r1"
+  ],
+  "table_columns": [
+    "mouse_id",
+    "mouse_symbol",
+    "human_id",
+    "human_symbol",
+    "orthology_type",
+    "confidence",
+    "target_percent_identity",
+    "query_percent_identity"
+  ],
+  "table_relative_path": "ensembl_mart_116_20261013T220019Z/mouse_human_orthologues.tsv",
+  "table_sha256": "4accaa7ef84286606282565c26c5c28f773cdbda260512ff6df14887a2adc09d",
+  "query_sha256": "7e945ea92a2c660308610109fb698b57985eefa56c0ee48008c2306874cd81f1"
+}

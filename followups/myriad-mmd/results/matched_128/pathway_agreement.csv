@@ -1,0 +1,10 @@
+contrast,checkpoint,n_pathways,pearson_nes
+1week_vs_24h,scgpt_epoch14,366,0.6705711722283524
+1week_vs_24h,scgenept_epoch28,366,0.7359683606127592
+1week_vs_24h,scgenept_epoch57,366,0.6095711942835306
+1week_vs_ctrl,scgpt_epoch14,366,0.5684952746448879
+1week_vs_ctrl,scgenept_epoch28,366,0.6148779617934232
+1week_vs_ctrl,scgenept_epoch57,366,0.6935371980696136
+24h_vs_ctrl,scgpt_epoch14,366,0.12729004152577447
+24h_vs_ctrl,scgenept_epoch28,366,0.0620869058841909
+24h_vs_ctrl,scgenept_epoch57,366,0.026828879716614372

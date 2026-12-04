@@ -1,0 +1,13 @@
+condition,cell_type,mean_fraction,n_mice,n_mice_with_state,n_cells_total,split
+IR-1week,AC_like,0.15851272015655576,4,4,33,test
+IR-1week,MES_like,0.3433626875407697,4,4,72,test
+IR-1week,NPC_like,0.41402478799739073,4,4,66,test
+IR-1week,OPC_like,0.08409980430528376,4,3,16,test
+IR-24h,AC_like,0.13480570944674697,4,4,58,test
+IR-24h,MES_like,0.28633478683766517,4,4,128,test
+IR-24h,NPC_like,0.5028795006430155,4,4,233,test
+IR-24h,OPC_like,0.07598000307257238,4,4,34,test
+ctrl,AC_like,0.1216259107072009,4,4,160,test
+ctrl,MES_like,0.1586898711110613,4,4,160,test
+ctrl,NPC_like,0.613176998991625,4,4,792,test
+ctrl,OPC_like,0.1065072191901128,4,4,152,test

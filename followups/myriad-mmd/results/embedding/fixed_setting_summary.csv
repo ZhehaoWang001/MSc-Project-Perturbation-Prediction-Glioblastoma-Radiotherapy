@@ -1,0 +1,4 @@
+branch,checkpoint_epoch,n_genes,k,resolution,n_programs,median_program_size,max_program_size,min_program_size,medoid_seed,median_seed_ari,silhouette,global_ora_hits
+token,57,2471,30,1.5,17,117.0,411,8,19,0.6788424641247712,0.022277701646089554,193
+GO_all_projected,57,2471,30,1.5,15,158.0,337,30,73,0.517616289317608,0.12347184866666794,47
+fused_static_proxy,57,2471,30,1.5,15,122.0,290,56,19,0.5577556416853021,0.024958355352282524,151
