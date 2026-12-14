@@ -77,57 +77,45 @@ explain how the choice of control affects the interpretation.
 
 ### RNA pathway responses at 24 hours and one week
 
-Figures 14 and 15 compare both models with the same measured RNA responses.
-Here we changed the condition flag on the same 128 held-out control nuclei
-from four mice and subtracted each model's control prediction. The population
-benchmark above uses observed training controls. The measured contrasts in
-these figures compare separate groups of mice. The filled
-symbols mark pathways with a false discovery rate (FDR) below 0.05.
+We compared both models with the same observed RNA responses. For each of 128 held-out control nuclei from four mice, we changed the irradiation timepoint and subtracted the model’s control prediction. The observed contrasts compare separate groups of mice. Filled symbols indicate a false discovery rate (FDR) below 0.05.
 
-**Figure 14 · scGPT.** Both interferon programmes ranked positively at 24 hours.
-They reached significance in the predictions at one week.
+**scGPT.** At 24 hours, the observed interferon-alpha and interferon-gamma responses showed significant positive enrichment. scGPT predicted the same direction, although neither response passed the FDR threshold until one week. At one week, scGPT also predicted negative enrichment of E2F targets and the G2/M checkpoint, but neither reached significance.
 
-![Figure 14. Observed and scGPT-predicted Hallmark pathway enrichment at both timepoints](followups/myriad-mmd/results/matched_128/figures/14_scgpt_hallmark.png)
+![Observed and scGPT-predicted Hallmark pathway enrichment at 24 hours and one week](followups/myriad-mmd/results/matched_128/figures/14_scgpt_hallmark.png)
 
-**Figure 15 · scGenePT.** Predicted expression changed very little at 24 hours.
-At one week, E2F targets and the G2/M checkpoint showed significant negative
-enrichment. Neither interferon programme passed the FDR threshold in scGenePT.
+**scGenePT.** At 24 hours, changing the condition flag had little effect on predicted expression. At one week, scGenePT recovered the significant negative enrichment of E2F targets and the G2/M checkpoint. Both interferon responses showed positive enrichment but fell short of the FDR threshold.
 
-![Figure 15. Observed and scGenePT-predicted Hallmark pathway enrichment at both timepoints](followups/myriad-mmd/results/matched_128/figures/15_scgenept_hallmark.png)
+![Observed and scGenePT-predicted Hallmark pathway enrichment at 24 hours and one week](followups/myriad-mmd/results/matched_128/figures/15_scgenept_hallmark.png)
 
 ### Gene programmes from static embeddings
 
-**Figures 12 and 13.** Both models grouped the same 19 mitotic genes
-in scGPT programme P010 and scGenePT programme P011. Other programmes can
-contain different genes across models, even when their pathway labels agree.
-Enrichment here measures overlap with a gene set. It gives no direction of
-expression change after irradiation.
+The dot plots show which Hallmark and Reactome pathways were enriched in each group of genes identified from the embeddings. Dot size represents the proportion of genes in the programme that overlap the pathway. Colour indicates the strength of the enrichment evidence after FDR correction within each programme.
 
-![Figure 12. Pathway enrichment in scGPT gene programmes](followups/myriad-mmd/results/embedding/figures/12_scgpt_programmes.png)
+**scGPT gene embeddings.** Interferon response genes clustered separately from genes involved in mitosis. Of the 19 genes in the mitotic programme, 15 belonged to the G2/M checkpoint gene set and 11 to the E2F target gene set.
 
-![Figure 13. Pathway enrichment in scGenePT gene programmes](followups/myriad-mmd/results/embedding/figures/13_scgenept_programmes.png)
+![Hallmark and Reactome enrichment in gene programmes derived from scGPT embeddings](followups/myriad-mmd/results/embedding/figures/12_scgpt_programmes.png)
+
+**scGenePT gene and text embeddings.** scGenePT grouped the same 19 mitotic genes together. The interferon-related programmes differed in gene membership between models. These overlaps describe how the models grouped genes. They do not establish whether expression increased or decreased after irradiation.
+
+![Hallmark and Reactome enrichment in gene programmes derived from scGenePT static fusion embeddings](followups/myriad-mmd/results/embedding/figures/13_scgenept_programmes.png)
 
 ### Attention across gene groups and layers
 
-**Figure 5 · Gene groups at layer 11.** At 24 hours, the increase in scGPT
-attention from cell-cycle genes to interferon/PD-L1 genes depended on IFIT2.
-At one week, the increase remained after omitting any one key gene.
+**Attention between gene groups at layer 11.** At 24 hours, scGPT assigned more attention from cell-cycle genes to interferon and PD-L1 genes. Removing IFIT2 from the calculation reversed this average change. At one week, the increase persisted when we omitted each gene in turn.
 
-![Figure 5. Changes in attention between groups of query and key genes at layer 11](followups/myriad-mmd/results/attention/figures/05_panel_attention.png)
+![Changes in attention between groups of query and key genes at layer 11](followups/myriad-mmd/results/attention/figures/05_panel_attention.png)
 
-**Figures 23 and 8 · Layers 5 and 11.** At one week, the average absolute
-change across 342 directed gene pairs was larger in scGenePT at layer 5
-and in scGPT at layer 11. Each figure uses a common colour scale across
-models. The limits differ between layers.
+The heatmaps show changes in attention across 342 directed gene pairs. Rows represent query genes and columns represent key genes. Both models share a colour scale within each layer. The scale differs between layers.
 
-![Figure 23. Layer 5 attention changes on a shared scale for both models](followups/myriad-mmd/results/attention/figures/23_layer05_common_scale.png)
+**Layer 5.** At one week, the mean absolute change in attention was larger in scGenePT than in scGPT. In scGenePT, attention decreased for 324 of the 342 gene pairs. All 18 increases were directed towards UBE2C.
 
-![Figure 8. Layer 11 attention changes on a shared scale for both models](followups/myriad-mmd/results/attention/figures/08_layer11_common_scale.png)
+![Changes in attention between individual genes at layer 5 in scGPT and scGenePT](followups/myriad-mmd/results/attention/figures/23_layer05_common_scale.png)
 
-The four source mice agreed on this one-week pattern. The exploratory paired
-sign test gave **p = 0.125**. The gene pairs share inputs and cannot be counted
-as independent replicates. Attention alone cannot establish gene regulation
-or a mechanism of radioresistance.
+**Layer 11.** At one week, the mean absolute change was larger in scGPT. The largest increase between gene groups was in the attention that neural progenitor cell markers SOX11 and DCX assigned to interferon and PD-L1 genes.
+
+![Changes in attention between individual genes at layer 11 in scGPT and scGenePT](followups/myriad-mmd/results/attention/figures/08_layer11_common_scale.png)
+
+All four source mice showed this one-week pattern. The exploratory paired sign test gave **p = 0.125**. The gene pairs share inputs and cannot be counted as independent replicates. These changes in attention alone cannot establish gene regulation or a mechanism of radioresistance.
 
 ## Original MSc figures
 
@@ -146,8 +134,7 @@ the original workflows and stores the revised outputs separately.
 
 Raw and formatted study datasets, cell metadata and prediction arrays are
 excluded. Notebook execution outputs are cleared. See [data availability](DATA_AVAILABILITY.md).
-The package records describe the inspected Myriad model environments. A fresh
-installation has not been tested during repository preparation; the
+The package records describe the inspected Myriad model environments. The
 [environment guide](environments/README.md) explains their scope and the
 additional embedding-analysis requirements.
 
