@@ -37,7 +37,19 @@ checkpoint downloads and provenance).
 4. Submit the selected training or attention job with `qsub`. The embedding
    guides explain the analysis run order and path settings for Myriad.
 
-## Selected outputs
+
+## Research highlights
+
+This project was undertaken as part of my MSc in Physics and Engineering in Medicine (Radiation Physics) at University College London, followed by independent post-submission research.
+
+- Evaluated scGPT and scGenePT for predicting glioblastoma transcriptional responses following fractionated radiotherapy.
+- Developed HPC-based training and benchmarking workflows, including population-average, distributional and pathway-level evaluation.
+- Investigated limitations in cellular heterogeneity recovery and implemented condition-specific Maximum Mean Discrepancy (MMD) regularisation.
+- Improved scGPT's retention of observed gene-expression variance from 4.6% to 81.6% at 24 hours and from 6.4% to 74.0% at one week.
+
+These findings reflect within-dataset evaluation. Simpler statistical baselines remained competitive, and unconstrained expression predictions and incomplete biological-response recovery remain limitations.
+
+Detailed results and analysis workflows are available in the [MMD follow-up](followups/myriad-mmd/README.md).
 
 ### Observed and model pathway responses
 
