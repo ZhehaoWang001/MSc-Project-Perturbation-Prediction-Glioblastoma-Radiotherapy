@@ -1,6 +1,6 @@
 # Checkpoint files
 
-Model weights are available in the private [v0.1.0 release](https://github.com/ZhehaoWang001/MSc-Project-Perturbation-Prediction-Glioblastoma-Radiotherapy/releases/tag/v0.1.0). Sign in to a GitHub account with access to this repository to download them.
+Model weights are available in the [v0.1.0 release](https://github.com/ZhehaoWang001/MSc-Project-Perturbation-Prediction-Glioblastoma-Radiotherapy/releases/tag/v0.1.0). 
 
 Two saved runs are included:
 
