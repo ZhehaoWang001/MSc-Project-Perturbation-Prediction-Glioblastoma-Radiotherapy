@@ -7,7 +7,7 @@ not submit jobs or alter the existing Myriad installation.
 
 ## 1. Access and repository checkout
 
-Use an account with access to Myriad and this private GitHub repository. Follow
+Use an account with access to Myriad and this GitHub repository. Follow
 [UCL's Myriad access instructions](https://www.rc.ucl.ac.uk/docs/Clusters/Myriad/)
 for login and off-campus access. Submit substantial computation to the scheduler;
 the login node is for file preparation, lightweight checks and job submission.
