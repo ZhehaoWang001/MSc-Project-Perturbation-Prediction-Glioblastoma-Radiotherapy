@@ -12,6 +12,7 @@ import numpy as np
 import pandas as pd
 import scipy
 from scipy.stats import pearsonr, spearmanr
+from population_inputs import add_population_args, population_source
 
 
 RUNS = {
@@ -126,21 +127,23 @@ def unique_target_prediction(values, positions, meta):
     return pred, counts
 
 
-def collect_rankings(inputs, out):
+def collect_rankings(inputs, out, replay=None):
     metas, features, input_manifest = {}, {}, {}
+    predictions = {tag: population_source(run, replay) for tag, run in inputs.items()}
     for tag, run in inputs.items():
         metas[tag] = {split: read_metadata(run, split) for split in SPLITS}
         features[tag] = native_genes(run)
         ids = [set(metas[tag][split].cell_id) for split in SPLITS]
         assert all(not (ids[a] & ids[b]) for a, b in [(0, 1), (0, 2), (1, 2)])
-        selection = json.loads((run / "checkpoint_selection.json").read_text())
+        selection = json.loads((predictions[tag] / "checkpoint_selection.json").read_text())
         args = json.loads((run / "run_args.json").read_text())
         inputs_used = ["test_results.npz", "gene_names.json", "biological_gene_mask.npy",
                        "checkpoint_selection.json", "run_args.json"]
         inputs_used.extend(f"{split}_{suffix}" for split in SPLITS for suffix in ["metadata.csv", "expression.npy"])
         input_manifest[" / ".join(tag)] = {
             "run": run.name, "selection": selection, "mmd_weight": args["mmd_weight"],
-            "file_sha256": {name: sha256(run / name) for name in inputs_used},
+            "file_sha256": {name: sha256((predictions[tag] if name in ("test_results.npz", "checkpoint_selection.json") else run) / name)
+                            for name in inputs_used},
         }
     first_tag = next(iter(inputs))
     reference = metas[first_tag]
@@ -219,7 +222,7 @@ def collect_rankings(inputs, out):
         family, model = tag
         names, mask = features[tag]
         meta = metas[tag]["test"]
-        with np.load(run / "test_results.npz", allow_pickle=False) as export:
+        with np.load(predictions[tag] / "test_results.npz", allow_pickle=False) as export:
             condition = export["pert_cat"]
             truth = export["truth"]
             assert condition.ndim == 1 and len(condition) == len(truth)
@@ -481,10 +484,11 @@ def main():
     parser.add_argument("--input-dir", type=Path, required=True)
     parser.add_argument("--gmt-dir", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
+    add_population_args(parser)
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
     inputs = {tag: args.input_dir / name for tag, name in RUNS.items()}
-    rankings, common, input_manifest = collect_rankings(inputs, args.out)
+    rankings, common, input_manifest = collect_rankings(inputs, args.out, args.scgenept_mmd_export)
     print(f"Verified and wrote {len(rankings):,} gene rank rows across {len(common):,} common symbols.", flush=True)
     libraries = read_gene_sets(args.gmt_dir, common, args.out)
     metrics = summarise(run_gsea(rankings, libraries, args.out), rankings, args.out)

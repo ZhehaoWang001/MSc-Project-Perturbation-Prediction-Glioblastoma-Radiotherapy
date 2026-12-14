@@ -1,0 +1,5 @@
+model,directory,mmd_weight,selection_metric,selected_epoch,biological_columns,biological_symbols,common_columns,graph_rows,unique_treated_targets,source_ids_available,control_label_predictions
+scgpt_noreg,v13_regularise_34036,0.0,mmd,55,2498,2471,2498,1904,640,True,1264
+scgpt_mmd,v13_regularise_34037,0.1,mmd,14,2498,2471,2498,1904,640,True,1264
+scgenept_noreg,scGenePT_MMD_adamson_Nov02-001521_33999,0.0,pearson_delta,54,2516,2487,2498,3200,640,False,0
+scgenept_mmd,scGenePT_MMD_adamson_Nov02-051548_34000,0.1,mmd,57,2516,2487,2498,3200,640,False,0

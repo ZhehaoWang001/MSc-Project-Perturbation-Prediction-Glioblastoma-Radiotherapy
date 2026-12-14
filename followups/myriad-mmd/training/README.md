@@ -11,9 +11,11 @@ split design, batch sizes, MMD bandwidth scales and checkpoint selection.
 | scGPT v13 | 34036, 34037 | Minimum validation MMD² | 55, 14 |
 | scGenePT GO-all | 33999, 34000 | Maximum validation Pearson delta | 54, 28 |
 
-The scGenePT job 34000 also saved an MMD-selected checkpoint at epoch 57.
-Its epoch-28 checkpoint supplied the population exports. The latest matched
-embedding and attention comparisons use scGPT epoch 14 and scGenePT epoch 57.
+These are the original export settings. Job 34000 also saved
+`best_mmd_model.pt` at epoch 57. The [population analysis](../analysis/README.md)
+replays the original test draws with that checkpoint. The current population,
+embedding and attention results all use scGPT epoch 14 and scGenePT epoch 57
+for the regularised models. The archived epoch 28 export remains unchanged.
 The same-cohort cell split was used for the reported runs. scGenePT uses
 the prepared DE rankings for forced masking and does not supervise the
 all-zero control flag directly.

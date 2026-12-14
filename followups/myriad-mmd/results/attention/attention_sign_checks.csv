@@ -1,0 +1,10 @@
+contrast,layer,mean_scgenept_minus_scgpt_in_absolute_changes,positive_sources,negative_sources,nonzero_sources,exploratory_two_sided_sign_p
+1week_vs_24h,5,0.00034566780422948804,4,0,4,0.125
+1week_vs_24h,11,-0.00015311415226332137,0,4,4,0.125
+1week_vs_24h,5_minus_11,0.0004987819564928094,4,0,4,0.125
+1week_vs_ctrl,5,0.00034651061315221066,4,0,4,0.125
+1week_vs_ctrl,11,-0.0001674028076952345,0,4,4,0.125
+1week_vs_ctrl,5_minus_11,0.0005139134208474452,4,0,4,0.125
+24h_vs_ctrl,5,-1.642222725837328e-06,0,4,4,0.125
+24h_vs_ctrl,11,-0.00015770694167999822,0,4,4,0.125
+24h_vs_ctrl,5_minus_11,0.00015606471895416088,4,0,4,0.125

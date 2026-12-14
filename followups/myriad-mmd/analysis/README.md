@@ -7,14 +7,23 @@ Use Python 3.10 with the versions in [requirements.txt](requirements.txt). Comma
 - The four uncompressed Myriad run exports, in their original run subdirectories under one parent. Evaluating saved predictions uses the expression matrices, split metadata, biological feature masks, token IDs, checkpoint selection metadata and prediction archives associated with those exports.
 - The MSigDB 2026.1 human-symbol Hallmark and Reactome GMTs from the [MSigDB downloads](https://www.gsea-msigdb.org/gsea/downloads.jsp). Place h.all.v2026.1.Hs.symbols.gmt and c2.cp.reactome.v2026.1.Hs.symbols.gmt in the directory supplied to --gmt-dir.
 - For static graph extraction, supply each run's best_model.pt and the scGPT vocabulary. Supply scGenePT's separate best_mmd_model.pt for the epoch 57 analysis.
+- To regenerate the scGenePT population predictions, also use the [attention environment](../attention/README.md#environment-and-launch) and the original scGenePT run assets. The replay uses the same model loader as the attention analysis.
 - For matched analyses, generate two attention exports as described in the [attention README](../attention/README.md). Use the same seed, layers, sampling and inference settings for both. The older export selects scGenePT by Pearson Delta (epoch 28) and the newer export selects it by MMD (epoch 57). Both use scGPT epoch 14. The comparison checks the cohort and checkpoint provenance before scoring.
 
 ## Population and pathway evaluation
 
-The four-run benchmark uses the saved population predictions, so its scGenePT MMD entry is the Pearson Delta-selected epoch 28. The script aligns splits and biological features exactly across all four exports. scGenePT has repeated control draws for each target nucleus. Population scoring uses all saved draws and records separate equal-count sensitivity analyses. Match the directory names to the RUNS mapping in the scripts.
+The primary benchmark uses scGPT epoch 14 and scGenePT epoch 57 for the MMD arms. Both minimise validation MMD. The two weight-zero runs use their original checkpoints. Keep the four run directories under `$RUNS` with their original names. Set `$ATTENTION_57` to the completed MMD-selected 128-input export and `$WORK` to a private directory outside the repository and the run directories.
 
-    python run_evaluation.py --input "$RUNS" --output "$WORK/population"
-    python analyse_pathways.py --input-dir "$RUNS" --gmt-dir "$GMT" --out "$WORK/pathways"
+    python export_population_mmd.py --runs-root "$RUNS" --attention "$ATTENTION_57" \
+      --output "$WORK/export57" --device cuda --batch-size 2
+    python run_evaluation.py --input "$RUNS" --scgenept-mmd-export "$WORK/export57" \
+      --output "$WORK/population"
+    python analyse_pathways.py --input-dir "$RUNS" --gmt-dir "$GMT" \
+      --scgenept-mmd-export "$WORK/export57" --out "$WORK/pathways"
+
+The export step loads the saved weights without retraining. It reconstructs the original control sampling with seed 42, checks the target expression and order, predicts once per distinct control and condition, then restores the original five draws per target. It checks overlapping predictions against the Myriad attention export. Use `--device mps` to reproduce the local FP32 run or `--device cpu` without a GPU. The [replay record](../results/population/population_replay.json) gives the checkpoint hash and validation errors.
+
+The evaluation aligns splits and 2,498 shared feature positions. It retains all 3,200 draws for population scoring and computes equal-count sensitivity analyses separately. Pathway ranking averages the five predictions for each treated nucleus. For the historical Pearson Delta-selected scGenePT epoch 28 analysis, replace `--scgenept-mmd-export "$WORK/export57"` with `--original-exports` in both scoring commands and write to separate output directories.
 
 ## Static embeddings and timepoint overlays
 

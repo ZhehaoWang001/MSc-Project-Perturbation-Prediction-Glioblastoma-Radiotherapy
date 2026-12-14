@@ -18,6 +18,7 @@ from threadpoolctl import threadpool_limits
 
 import population_metrics as metric
 import pseudobulk_rf as rf
+from population_inputs import add_population_args, population_source
 
 METRIC_SOURCE = Path(metric.__file__)
 RF_SOURCE = Path(rf.__file__)
@@ -53,7 +54,7 @@ def write(out, name, rows):
     return frame
 
 
-def load_runs(root):
+def load_runs(root, replay=None):
     runs = {}
     for model, subdir in RUNS.items():
         path = root / subdir
@@ -65,7 +66,8 @@ def load_runs(root):
         assert all(meta[s].index.is_unique and observed[s].shape == (len(meta[s]), len(names)) for s in meta)
         assert not any(set(meta[a].index) & set(meta[b].index) for a, b in (('train', 'val'), ('train', 'test'), ('val', 'test')))
         assert len(names) == len(tokens)
-        with np.load(path / 'test_results.npz', allow_pickle=False) as z:
+        prediction_dir = population_source(path, replay)
+        with np.load(prediction_dir / 'test_results.npz', allow_pickle=False) as z:
             result = {key: z[key] for key in z.files}
         assert result['pred'].shape == result['truth'].shape
         assert result['pred'].shape[1] == len(names) and np.isfinite(result['pred']).all()
@@ -85,7 +87,7 @@ def load_runs(root):
             for c in CONDITIONS:
                 selected = result['pert_cat'] == c
                 assert np.array_equal(result['truth'][selected], np.repeat(observed['test'][condition == c], 5, axis=0))
-        runs[model] = SimpleNamespace(path=path, meta=meta, observed=observed, columns=columns,
+        runs[model] = SimpleNamespace(path=path, prediction_dir=prediction_dir, meta=meta, observed=observed, columns=columns,
                                       names=names, tokens=tokens, result=result, sources=positions)
     return runs
 
@@ -123,7 +125,7 @@ def align_runs(runs, out):
         if run.sources is not None:
             assert np.array_equal(run.sources, reference.sources)
         args = read_json(run.path / 'run_args.json')
-        selection = read_json(run.path / 'checkpoint_selection.json')
+        selection = read_json(run.prediction_dir / 'checkpoint_selection.json')
         run_rows.append(dict(model=key, directory=run.path.name, mmd_weight=args['mmd_weight'],
                              selection_metric=selection['selection_metric'], selected_epoch=selection['best_epochs'][selection['selection_metric']],
                              biological_columns=len(run.columns), biological_symbols=len(set(run.names[run.columns])),
@@ -282,14 +284,32 @@ def matched_response(predictions, q, meta, source_meta, source_pos, geometry, me
     write(out, 'matched_source_counts', audit_rows)
 
 
+def variance_sensitivity(runs, out):
+    """Recalculate total variance after clipping negative outputs on the same features."""
+    rows = []
+    for key in ('scgpt_mmd', 'scgenept_mmd'):
+        run = runs[key]
+        for condition in CONDITIONS:
+            p = run.result['pred'][run.result['pert_cat'] == condition][:, run.common].astype(float)
+            q = run.observed['test'][run.meta['test'].condition == condition][:, run.common].astype(float)
+            observed = q.var(axis=0, ddof=1).sum()
+            rows.append(dict(model=key, condition=condition, n_predicted=len(p), n_observed=len(q),
+                             negative_percent=100 * (p < 0).mean(),
+                             raw_variance_percent=100 * p.var(axis=0, ddof=1).sum() / observed,
+                             floored_variance_percent=100 * np.maximum(p, 0).var(axis=0, ddof=1).sum() / observed))
+    write(out, 'variance_sensitivity', rows)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--input', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
+    add_population_args(parser)
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
-    runs = load_runs(args.input)
+    runs = load_runs(args.input, args.scgenept_mmd_export)
     ref = align_runs(runs, args.output)
+    variance_sensitivity(runs, args.output)
     train = ref.observed['train'][:, ref.common]
     train_meta = ref.meta['train']
     test = ref.observed['test'][:, ref.common]
@@ -361,6 +381,10 @@ def main():
     write(args.output, 'scgenept_native_repeated_target_variance', native)
     source_files = {str(f.relative_to(args.input)): sha256(f) for r in runs.values()
                     for f in sorted(r.path.iterdir()) if f.suffix in ('.json', '.npy', '.npz', '.csv', '.py')}
+    if args.scgenept_mmd_export:
+        for name in ('test_results.npz', 'checkpoint_selection.json', 'population_replay.json'):
+            source_files.pop(f"{RUNS['scgenept_mmd']}/{name}", None)
+            source_files[f'scgenept_epoch57/{name}'] = sha256(args.scgenept_mmd_export / name)
     provenance = dict(metric_source_sha256=sha256(METRIC_SOURCE), baseline_RF_source_sha256=sha256(RF_SOURCE),
                       source_file_sha256=source_files, common_features=len(names), common_symbols=len(unique_names),
                       common_bandwidths=bandwidths, numpy_version=np.__version__, pandas_version=pd.__version__,

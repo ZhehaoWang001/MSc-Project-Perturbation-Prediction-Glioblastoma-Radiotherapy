@@ -22,11 +22,17 @@ their existing paths.
 
 | Result | scGPT | scGenePT |
 | --- | --- | --- |
-| Saved MMD population predictions | Epoch 14, minimum validation MMD | Epoch 28, maximum validation Pearson Delta |
+| Saved MMD population predictions | Epoch 14, minimum validation MMD | Epoch 57, minimum validation MMD |
 | MMD-selected static embeddings and attention | Epoch 14, minimum validation MMD | Epoch 57, minimum validation MMD |
 
-The four-run population comparison also includes the weight-zero arms. Both
-regularised models used MMD weight 0.1. The 128-input analysis used 32 held-out
+Both regularised models used MMD weight 0.1. For the population benchmark,
+we ran scGenePT again at epoch 57 on the original 3,200 test draws for 640
+treated nuclei. We kept the original weight-zero checkpoints, including
+scGenePT epoch 54 selected by Pearson Delta. The scGenePT comparison therefore
+varies both the training loss and checkpoint selection. See the
+[reproduction instructions](analysis/README.md) and [validation checks](results/population/population_replay.json).
+
+The separate 128-input analysis used 32 held-out
 control nuclei per mouse from four mice represented in training. Each input
 was reused under the control, 24-hour, and one-week flags. scGenePT's all-zero
 control flag was outside its directly supervised training configurations.
@@ -36,9 +42,10 @@ timepoint overlays use RNA effects with programme membership held fixed.
 
 ## Results
 
-[Open the results index](results/README.md) for the eight figures and aggregate
-CSV tables. The figures come from the archived analyses. The source tables
-retain the comparison and timepoint labels. For access to study inputs, see
+[Seven selected figures](results/selected_figures.md) compare RNA pathway
+responses, static gene programmes and attention at layers 5 and 11.
+The [full results index](results/README.md) also covers population scores,
+feature selection and the earlier checkpoint comparisons. For access to study inputs, see
 the repository's [data availability statement](../../DATA_AVAILABILITY.md).
 
 Study matrices, cell metadata, split assignments, predictions and checkpoint

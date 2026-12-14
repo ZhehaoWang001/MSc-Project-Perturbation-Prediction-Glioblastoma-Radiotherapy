@@ -235,7 +235,7 @@ class Run:
         self, labels: np.ndarray, rows: np.ndarray
     ) -> tuple[np.ndarray, np.ndarray]:
         # Reproduce the documented GEARS control draws across train, validation,
-        # and test in their original order. This replay is used only for parity.
+        # and test in their original order for parity and population rescoring.
         rng = np.random.RandomState(42)
         n_draws = int(self.run_args["graph_num_samples"])
         for split in ("train", "val", "test"):

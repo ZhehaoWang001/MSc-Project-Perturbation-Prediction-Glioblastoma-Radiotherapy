@@ -1,0 +1,38 @@
+{
+  "run": "scGenePT_MMD_adamson_Nov02-051548_34000",
+  "checkpoint": "best_mmd_model.pt",
+  "sha256": "e45e0f395ba05e87dcc3673cebf06d681d11f4d22edd0979a09adbaa7b87c738",
+  "selection_metric": "mmd",
+  "epoch": 57,
+  "mmd_weight": 0.1,
+  "reference_job": "24274",
+  "device": "mps",
+  "torch_version": "2.1.2",
+  "dtype": "float32",
+  "batch_size": 2,
+  "graph_seed": 42,
+  "draws_per_target": 5,
+  "validation": {
+    "IR-24h": {
+      "draws": 2265,
+      "unique_targets": 453,
+      "unique_sources": 1062,
+      "matched_sources": 106,
+      "checked_features": 2498,
+      "rmse": 1.867979097573541e-06,
+      "max_abs": 1.71661376953125e-05,
+      "min_pearson": 0.9999999999830633
+    },
+    "IR-1week": {
+      "draws": 935,
+      "unique_targets": 187,
+      "unique_sources": 657,
+      "matched_sources": 73,
+      "checked_features": 2498,
+      "rmse": 6.312202041550495e-05,
+      "max_abs": 0.001363515853881836,
+      "min_pearson": 0.9999999577901934
+    }
+  },
+  "predictions_sha256": "c533aaac6b0023d6bd657abb2f82f56f1d32e2c43fd994bd6bde56cedb4e3da7"
+}

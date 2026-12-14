@@ -11,7 +11,7 @@ Place the two archived run folders under the directory passed to `--runs-root`. 
 | scGPT | `v13_regularise_34037` | Epoch 14, `best_model.pt` | Epoch 14, `best_model.pt` |
 | scGenePT | `scGenePT_MMD_adamson_Nov02-051548_34000` | Epoch 57, `best_mmd_model.pt` | Epoch 28, `best_model.pt` |
 
-Use `--checkpoint-metric mmd` to reproduce the included current attention comparison. The `exported` setting uses the Pearson Delta checkpoint for scGenePT, which is also the source of its archived population evaluation. `--checkpoint-metric pearson_delta` selects the Pearson Delta checkpoint in each run, including the corresponding alternate checkpoint for scGPT.
+Use `--checkpoint-metric mmd` to reproduce the current attention comparison and the reference inputs for the [epoch 57 population analysis](../analysis/README.md). The `exported` setting reproduces the historical scGenePT epoch 28 comparison. `--checkpoint-metric pearson_delta` selects the Pearson Delta checkpoint in each run, including the corresponding alternate checkpoint for scGPT.
 
 The archived run inputs include `run_args.json`, `checkpoint_selection.json`, `gene_names.json`, `gene_ids.npy`, `biological_gene_mask.npy`, `test_metadata.csv` and `test_expression.npy`, plus the chosen checkpoint. scGPT also requires `args.json` and `vocab.json`. scGenePT needs `distribution_gene_mask.npy`. When the selected checkpoint has a native prediction export, the driver checks sample predictions against `test_results.npz`. The scGenePT epoch-28 check also reads `train_metadata.csv` and `val_metadata.csv` to replay the recorded control draws. Epoch 57 is checked against its own uninstrumented forward pass because the native prediction archive belongs to epoch 28.
 

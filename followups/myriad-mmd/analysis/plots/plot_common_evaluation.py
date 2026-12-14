@@ -24,11 +24,11 @@ MODELS = {
 }
 PANELS = (
     ('PCC-delta', 'Mean response correlation', 'Pearson r (higher is better)', 1., (.74, 1.005), [.75, .85, .95], False),
-    ('MSE', 'Mean expression error', 'MSE (lower is better)', 1., (.00047, .011), [.0005, .001, .002, .005, .01], True),
+    ('MSE', 'Mean expression error', 'MSE (lower is better)', 1., (.00045, .023), [.0005, .001, .002, .005, .01, .02], True),
     ('E-distance', 'Joint population discrepancy', 'E-distance (lower is better)', 1., (.13, 18), [.2, .5, 1, 3, 10], True),
     ('Variance-retained-percent', 'Total gene variance', 'Percentage of observed', 1., (-5, 124), [0, 25, 50, 75, 100], False),
-    ('pc20_variance_retained_percent', 'Variance along training PCs', 'Percentage of observed', 1., (-5, 129), [0, 25, 50, 75, 100, 125], False),
-    ('negative_value_fraction', 'Negative outputs', 'Percentage of predicted values', 100., (-1.4, 25), [0, 5, 10, 15, 20, 25], False),
+    ('pc20_variance_retained_percent', 'Variance along training PCs', 'Percentage of observed', 1., (-10, 255), [0, 50, 100, 150, 200, 250], False),
+    ('negative_value_fraction', 'Negative outputs', 'Percentage of predicted values', 100., (-1.4, 36), [0, 5, 10, 15, 20, 25, 30, 35], False),
 )
 
 
@@ -47,6 +47,8 @@ def plot(metrics, out):
     records = []
     for index, (ax, panel) in enumerate(zip(axes.flat, PANELS)):
         name, title, xlabel, scale, limits, ticks, log = panel
+        if not (data[name] * scale).between(*limits).all():
+            raise ValueError(f'Check plot limits for {name} before exporting')
         if log:
             assert np.all(data[name].to_numpy() > 0)
             ax.set_xscale('log')
